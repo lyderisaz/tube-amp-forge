@@ -1,0 +1,114 @@
+ERC report (2026-12-04T23:38:59, Encoding UTF8)
+Report includes: Errors, Warnings, Exclusions
+
+***** Sheet /
+[lib_symbol_issues]: The current configuration does not include the symbol library 'TAF'
+    ; warning
+    @(12.70 mm, 45.72 mm): Symbol J_MC_L [Terminal2]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'TAF'
+    ; warning
+    @(12.70 mm, 83.82 mm): Symbol J_MM_L [Terminal2]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'TAF'
+    ; warning
+    @(58.42 mm, 45.72 mm): Symbol T1 [LL1941_10PIN]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'TAF'
+    ; warning
+    @(101.60 mm, 63.50 mm): Symbol K_SRC_L [RelaySPDT]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'TAF'
+    ; warning
+    @(139.70 mm, 45.72 mm): Symbol R49_L [R2]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'TAF'
+    ; warning
+    @(139.70 mm, 66.04 mm): Symbol R12_L [R2]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'TAF'
+    ; warning
+    @(139.70 mm, 76.20 mm): Symbol R59_L [R2]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'TAF'
+    ; warning
+    @(139.70 mm, 86.36 mm): Symbol R147_L [R2]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'TAF'
+    ; warning
+    @(139.70 mm, 104.14 mm): Symbol C_SH_L [C2]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'TAF'
+    ; warning
+    @(139.70 mm, 119.38 mm): Symbol C_IN_L [C2]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'TAF'
+    ; warning
+    @(165.10 mm, 45.72 mm): Symbol K49_L [RelayContact]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'TAF'
+    ; warning
+    @(165.10 mm, 66.04 mm): Symbol K12_L [RelayContact]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'TAF'
+    ; warning
+    @(165.10 mm, 76.20 mm): Symbol K59_L [RelayContact]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'TAF'
+    ; warning
+    @(165.10 mm, 86.36 mm): Symbol K147_L [RelayContact]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'TAF'
+    ; warning
+    @(165.10 mm, 119.38 mm): Symbol R_GRID_L [R2]
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(190.50 mm, 167.64 mm): Label 'PHONO_SIG_GND_TRUNK'
+[lib_symbol_issues]: The current configuration does not include the symbol library 'TAF'
+    ; warning
+    @(195.58 mm, 119.38 mm): Symbol J_RIAA_L [Terminal2]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'TAF'
+    ; warning
+    @(198.12 mm, 165.10 mm): Symbol J_GND_BOUNDARY [Terminal2]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'TAF'
+    ; warning
+    @(203.20 mm, 45.72 mm): Symbol J_MC_R [Terminal2]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'TAF'
+    ; warning
+    @(203.20 mm, 83.82 mm): Symbol J_MM_R [Terminal2]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'TAF'
+    ; warning
+    @(248.92 mm, 45.72 mm): Symbol T2 [LL1941_10PIN]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'TAF'
+    ; warning
+    @(292.10 mm, 63.50 mm): Symbol K_SRC_R [RelaySPDT]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'TAF'
+    ; warning
+    @(330.20 mm, 45.72 mm): Symbol R49_R [R2]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'TAF'
+    ; warning
+    @(330.20 mm, 66.04 mm): Symbol R12_R [R2]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'TAF'
+    ; warning
+    @(330.20 mm, 76.20 mm): Symbol R59_R [R2]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'TAF'
+    ; warning
+    @(330.20 mm, 86.36 mm): Symbol R147_R [R2]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'TAF'
+    ; warning
+    @(330.20 mm, 104.14 mm): Symbol C_SH_R [C2]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'TAF'
+    ; warning
+    @(330.20 mm, 119.38 mm): Symbol C_IN_R [C2]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'TAF'
+    ; warning
+    @(355.60 mm, 45.72 mm): Symbol K49_R [RelayContact]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'TAF'
+    ; warning
+    @(355.60 mm, 66.04 mm): Symbol K12_R [RelayContact]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'TAF'
+    ; warning
+    @(355.60 mm, 76.20 mm): Symbol K59_R [RelayContact]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'TAF'
+    ; warning
+    @(355.60 mm, 86.36 mm): Symbol K147_R [RelayContact]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'TAF'
+    ; warning
+    @(355.60 mm, 119.38 mm): Symbol R_GRID_R [R2]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'TAF'
+    ; warning
+    @(386.08 mm, 119.38 mm): Symbol J_RIAA_R [Terminal2]
+
+ ** ERC messages: 34  Errors 0  Warnings 34
+
+ ** Ignored checks:
+    - Global label only appears once in the schematic
+    - Four connection points are joined together
+    - SPICE model issue
+    - Assigned footprint doesn't match footprint filters

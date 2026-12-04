@@ -4,7 +4,7 @@
 **Recorded:** 2026-12-03  
 **Status:** Pin-level functional net schedule corrected against Lundahl R101123; CAD/footprint release and system bond point remain HOLD  
 **Affected requirements:** IN-003, IN-006, PH-002, PH-003, PH-004; G2 OPEN  
-**Supersedes:** `docs/G2_LL1941_INPUT_SCHEMATIC_GROUNDING_INTEGRATION_REV0_1.md`
+**Supersedes:** `docs/archive/G2_LL1941_INPUT_SCHEMATIC_GROUNDING_INTEGRATION_REV0_1.md`
 
 ## 1. Objective and scope
 

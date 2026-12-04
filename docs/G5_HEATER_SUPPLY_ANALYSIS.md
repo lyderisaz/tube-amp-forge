@@ -204,7 +204,7 @@ These are datasheet-current × nominal-voltage sums only. The 5 V GZ34S winding 
 
 The exploratory G2 final-follower candidate adds one ECC99 per channel. Each ECC99 heater is 6.3 V / 0.8 A, so the stereo phono addition is 10.08 VA. The PHONO heater subtotal rises from 7.56 VA to **17.64 VA**. The system audio/indicator heater subtotal rises from 40.32 VA to **50.40 VA**. With the separate rectifier heater, the nominal total is 56.70 VA (EZ81 option) or 59.90 VA (GZ34S option).
 
-These are nominal V×I sums only, not transformer ratings. Heater winding RMS current, partition, regulation, temperature rise, startup, heater-to-cathode stress and safety remain open. See docs/G2_ECC99_PHONO_FOLLOWER_POWER_IMPACT_REV0_1.md. The ECC99 Q4 candidate is not yet approved or curve-validated.
+These are nominal V×I sums only, not transformer ratings. Heater winding RMS current, partition, regulation, temperature rise, startup, heater-to-cathode stress and safety remain open. See docs/archive/G2_ECC99_PHONO_FOLLOWER_POWER_IMPACT_REV0_1.md. The ECC99 Q4 candidate is not yet approved or curve-validated.
 
 
 ## ECC99 PHONO heater impact — unchanged by −7.5 V bias sweep — 2026-11-30T23:59:58+02:00

@@ -86,7 +86,7 @@ At these respective gains, both reference cartridges produce approximately 5.38 
 
 ## 6. SUT comparison implications
 
-The active-stage noise limits above can be compared with the first-order LL1941 loaded screen in `docs/G2_LL1941_LOADED_MC_SUT_SCREEN_REV0_1.md`. A SUT reduces the following tube stage's input-referred noise when referred back to the cartridge by approximately the turns ratio, while adding winding DCR and secondary-load noise. The 1:32 option gives 6.02 dB more transformation of the following stage's input noise than 1:16, but its reflected cartridge load and phono-stage signal level must remain acceptable.
+The active-stage noise limits above can be compared with the first-order LL1941 loaded screen in `docs/archive/G2_LL1941_LOADED_MC_SUT_SCREEN_REV0_1.md`. A SUT reduces the following tube stage's input-referred noise when referred back to the cartridge by approximately the turns ratio, while adding winding DCR and secondary-load noise. The 1:32 option gives 6.02 dB more transformation of the following stage's input noise than 1:16, but its reflected cartridge load and phono-stage signal level must remain acceptable.
 
 A fair comparison must integrate the cartridge's frequency-dependent impedance and the complete RIAA-weighted noise spectrum. The current flat-band resistive estimates are screening values only.
 
@@ -105,7 +105,7 @@ No LTspice/SPICE noise simulation, physical noise measurement, qualified safety 
 
 - Denon DL-103 official owner manual: https://www.denon.com/on/demandware.static/-/Library-Sites-denon_apac_shared/default/dw78e89003/downloads/dl-103-owners-manual-global.pdf
 - Ortofon MC Quintet Red official product page: https://ortofon.us/products/mc-quintet-red
-- Existing project gain and SUT analyses: `docs/G2_MM_PHONO_STAGE_ANALYSIS.md`, `docs/G2_MC_TOPOLOGY_COMPARISON.md`, `docs/G2_LL1941_LOADED_MC_SUT_SCREEN_REV0_1.md`.
+- Existing project gain and SUT analyses: `docs/G2_MM_PHONO_STAGE_ANALYSIS.md`, `docs/G2_MC_TOPOLOGY_COMPARISON.md`, `docs/archive/G2_LL1941_LOADED_MC_SUT_SCREEN_REV0_1.md`.
 
 **Evidence classification:** Cartridge specifications are manufacturer data. Thermal-noise and gain figures are analytical calculations. Source-resistance simplification and the 1 dB/3 dB added-noise limits are explicit assumptions/design screens. No tube noise or circuit performance is claimed.
 

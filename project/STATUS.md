@@ -688,7 +688,7 @@ This is document/equation cross-checking only. No integrated simulation, physica
 
 - [x] Inspected the G2 MM/MC analyses, RIAA synthesis, MM operating-point candidate, LTspice-compatible netlist, requirements and decision register after G1 approval (D-027).
 - [x] Independently reconstructed the buffered N1 network as a complex AC nodal model using the integrated candidate values and load. Reproduced −20.1518 dB absolute transfer at 1 kHz and 0.03718 dB maximum normalized error over 10 Hz–50 kHz. This is analytical cross-checking, not SPICE or measurement.
-- [x] Created `docs/G2_LL1941_LOADED_MC_SUT_SCREEN_REV0_1.md` and `analysis/phono/ll1941_loaded_screen.py`, including LL1941 primary/secondary winding DCR, reflected cartridge loading, loaded gain, reference phono/system levels and a limited thermal-noise screen.
+- [x] Created `docs/archive/G2_LL1941_LOADED_MC_SUT_SCREEN_REV0_1.md` and `analysis/phono/ll1941_loaded_screen.py`, including LL1941 primary/secondary winding DCR, reflected cartridge loading, loaded gain, reference phono/system levels and a limited thermal-noise screen.
 - [x] Corrected the prior ideal-ratio SUT gain estimates using LL1941 DCR. With 47 kΩ secondary load, the first-order effective cartridge loads are 186.0 Ω at 1:16 and 46.5 Ω at 1:32. The 1:16 case satisfies both cited cartridge loading recommendations; 1:32 is not suitable for the Denon DL-103's ≥100 Ω recommendation.
 - [x] Cross-checked the E88CC MM input Miller estimate against JJ typical capacitances (Cgk=3.1 pF, Cga=1.4 pF) and the third-party Koren model values (3.7 pF, 2.3 pF): first-order estimates are 31.24 pF and 49.93 pF respectively, or 81.2 pF / 99.9 pF including the candidate 50 pF fixed allowance. The earlier description of 99.9 pF as nominal was incorrect; it is the Koren-parameter estimate.
 - [ ] Complete MM input-capacitance allocation and validate the E88CC model over the operating/signal trajectory.
@@ -1102,7 +1102,7 @@ The official PDF was visually inspected via web rendering, but raw PDF acquisiti
 - [x] Revised PHONO rails: 14.1592 mA at 250 V and 24.0137 mA at 180 V; nominal PHONO DC power 7.8623 W.
 - [x] Revised system B+ candidate to 208.883–228.383 mA DC; 250 V rail 102.069–102.169 mA; 180 V rail 106.814–126.214 mA.
 - [x] Revised PHONO heater load to 17.64 VA and system audio/indicator heater load to 50.40 VA; rectifier-inclusive nominal heater sum 56.70 VA (EZ81) or 59.90 VA (GZ34S).
-- [x] Added docs/G2_ECC99_PHONO_FOLLOWER_POWER_IMPACT_REV0_1.md and updated the G5 B+ and heater planning records.
+- [x] Added docs/archive/G2_ECC99_PHONO_FOLLOWER_POWER_IMPACT_REV0_1.md and updated the G5 B+ and heater planning records.
 - [ ] Recalculate after ECC99 manufacturer-curve validation and final operating-point selection; include transformer winding RMS current, rectifier charging pulses, heater regulation, startup and thermal margins.
 
 These are conditional DC/heater planning sums only. No transformer, rectifier, winding, filter or heater topology is selected; G5 remains OPEN.

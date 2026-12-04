@@ -9,72 +9,12 @@ Engineering repository for a two-channel high-fidelity vacuum-tube preamplifier.
 
 ## Start here
 
-2. [Project instructions for ChatGPT](CHATGPT_PROJECT_INSTRUCTIONS.md)
-3. [Revised master design prompt](docs/MASTER_PROMPT.md)
-4. [Requirements and verification matrix](docs/REQUIREMENTS.md)
-5. [Engineering rules](docs/ENGINEERING_RULES.md)
-6. [Architecture and staged workflow](docs/ARCHITECTURE_AND_WORKFLOW.md)
-7. [Decision register](project/DECISIONS.md)
-8. [Project status](project/STATUS.md)
-9. [Research notes and source register](docs/RESEARCH_NOTES.md)
-10. [G1 system architecture proposal](docs/G1_SYSTEM_ARCHITECTURE.md)
-11. [G1 source and gain budget](docs/G1_SOURCE_AND_GAIN_BUDGET.md)
-12. [G1 remaining-work integrated review](docs/G1_REMAINING_WORK_REVIEW.md)
-13. [G1 quantitative circuit calculations](docs/G1_CIRCUIT_CALCULATIONS_REV0_1.md)
-14. [G1 XLR differential-driver calculations](docs/G1_XLR_DIFFERENTIAL_DRIVER_CALCULATIONS_REV0_1.md)
-15. [G1 differential output and power follow-on calculations](docs/G1_DIFFERENTIAL_OUTPUT_AND_POWER_FOLLOWON_CALCULATIONS_REV0_1.md)
-16. [G2 MM phono analysis](docs/G2_MM_PHONO_STAGE_ANALYSIS.md)
-17. [G2 MC topology comparison](docs/G2_MC_TOPOLOGY_COMPARISON.md)
-18. [G3 volume-control comparison](docs/G3_VOLUME_CONTROL_COMPARISON.md)
-19. [G3 passive tone-control analysis](docs/G3_PASSIVE_TONE_CONTROL_ANALYSIS.md)
-20. [G4 output-stage comparison](docs/G4_OUTPUT_STAGE_COMPARISON.md)
-21. [G3 dual 6E5 indicator analysis](docs/G3_6E5_INDICATOR_ANALYSIS.md)
-22. [G1 candidate tube complement and power budget](docs/G1_CANDIDATE_TUBE_COMPLEMENT_AND_POWER_BUDGET.md)
-23. [G5 B+ rectifier comparison](docs/G5_B_PLUS_RECTIFIER_COMPARISON.md)
-24. [G5 heater supply analysis](docs/G5_HEATER_SUPPLY_ANALYSIS.md)
-25. [G6 safety architecture and hazard register](docs/G6_SAFETY_ARCHITECTURE_AND_HAZARD_REGISTER.md)
-26. [G2 passive RIAA network synthesis](docs/G2_RIAA_NETWORK_SYNTHESIS.md)
-27. [T-pad volume tracking Monte Carlo script](analysis/volume_control/tpad_tracking_monte_carlo.py)
-28. [Passive RIAA analytical AC check](analysis/riaa/passive_riaa_ac_check.py)
-29. [Passive RIAA LTspice-compatible netlist](simulation/riaa/passive_riaa_candidate.cir)
-30. [G2 MM interstage-buffer comparison](docs/G2_MM_INTERSTAGE_BUFFER_COMPARISON.md)
-[Independent buffered N1 RIAA calculation audit](docs/G2_BUFFERED_N1_RIAA_INDEPENDENT_AUDIT_REV0_1.md)
-[ECC83S post-RIAA input-capacitance budget](docs/G2_ECC83S_POST_RIAA_INPUT_CAPACITANCE_BUDGET_REV0_1.md)
-31. [Buffered N1 RIAA AC and Monte Carlo analysis](analysis/riaa/buffered_n1_ac_monte_carlo.py)
-32. [Buffered N1 RIAA LTspice-compatible netlist](simulation/riaa/buffered_n1_candidate.cir)
-33. [G2 MM integrated operating-point analysis](docs/G2_MM_STAGE_OPERATING_POINT_PRELIMINARY.md)
-34. [MM phono analytical operating-point script](analysis/phono/mm_stage_operating_point.py)
-35. [MM phono LTspice-compatible netlist](simulation/phono/mm_phono_candidate.cir)
-36. [Curated JJ Koren triode models and provenance](simulation/models/README.md)
-37. [JJ Koren model analytical validation script](analysis/models/validate_jj_koren_models.py)
-38. [G1 line-stage operating-point candidate](docs/G1_LINE_STAGE_OPERATING_POINT_PRELIMINARY.md)
-39. [ECC83S line-stage LTspice-compatible netlist](simulation/line_stage/ecc83_line_stage_candidate.cir)
-40. [ECC83S line-stage quasi-static nonlinear analysis](analysis/line_stage/ecc83_line_stage_quasistatic.py)
-41. [ECC83S model curve and signal-level/load sweep](docs/G1_ECC83S_MODEL_CURVE_AND_LEVEL_SWEEP_REV0_1.md)
-42. [LL1970 loaded-output and flux calculations](docs/G1_LL1970_LOADED_OUTPUT_AND_FLUX_CALCULATIONS_REV0_1.md)
-43. [Active ECC88 differential model and headroom screen](docs/G1_ACTIVE_ECC88_DIFFERENTIAL_MODEL_AND_HEADROOM_SCREEN_REV0_1.md)
-44. [Active ECC88 differential proposed operating point](docs/G1_ACTIVE_ECC88_DIFFERENTIAL_PROPOSED_OPERATING_POINT_REV0_1.md)
-45. [ECC88 differential tail-source requirements](docs/G1_ECC88_DIFFERENTIAL_TAIL_SOURCE_REQUIREMENTS_REV0_1.md)
-46. [MPSA92 PNP tail-source candidate screen](docs/G1_MPSA92_PNP_TAIL_SOURCE_CANDIDATE_SCREEN_REV0_1.md)
-47. [ECC88 tail-sink polarity correction and NPN candidate screen](docs/G1_ECC88_TAIL_SINK_POLARITY_CORRECTION_AND_NPN_SCREEN_REV0_1.md)
-48. [MPSA42 model-based tail output-resistance screen](docs/G1_MPSA42_TAIL_SINK_MODEL_OUTPUT_RESISTANCE_SCREEN_REV0_1.md)
-49. [MPSA42 tail-sink bias tolerance and temperature screen](docs/G1_MPSA42_TAIL_SINK_BIAS_TOLERANCE_AND_TEMPERATURE_SCREEN_REV0_1.md)
-50. [Tail-sink reference noise, temperature tracking and regulated alternatives](docs/G1_TAIL_SINK_REFERENCE_NOISE_TEMPERATURE_AND_REGULATED_OPTIONS_REV0_1.md)
-51. [ECC88 differential-pair CMRR and mismatch screen](docs/G1_ECC88_DIFFERENTIAL_PAIR_CMrr_MISMATCH_SCREEN_REV0_1.md)
-52. [Reproducible ECC88 differential-pair mismatch calculation](analysis/xlr/ecc88_diff_pair_cmrr_mismatch.py)
-53. [Koren common-cathode voltage-reference correction](docs/G1_KOREN_COMMON_CATHODE_VOLTAGE_REFERENCE_CORRECTION_REV0_1.md)
-54. [Active ECC88 XLR nonlinear headroom and THD screen](docs/G1_ACTIVE_ECC88_XLR_NONLINEAR_HEADROOM_SCREEN_REV0_1.md)
-55. [Active ECC88 XLR nonlinear headroom calculation script](analysis/xlr/active_ecc88_nonlinear_headroom_screen.py)
-56. [Active ECC88 XLR nonlinear mismatch sensitivity](docs/G1_ACTIVE_ECC88_XLR_NONLINEAR_MISMATCH_SCREEN_REV0_1.md)
-57. [Active ECC88 XLR nonlinear mismatch calculation script](analysis/xlr/active_ecc88_nonlinear_mismatch_screen.py)
-58. [ECC88 Koren one-point normalization sensitivity](docs/G1_E88CC_KOREN_ONE_POINT_NORMALIZATION_SENSITIVITY_REV0_1.md)
-59. [ECC88 Koren one-point normalization calculation script](analysis/xlr/e88cc_koren_one_point_normalization.py)
-60. [ECC88 curve digitization and Koren validation protocol](docs/G1_E88CC_CURVE_DIGITIZATION_AND_KOREN_VALIDATION_PROTOCOL_REV0_1.md)
-61. [ECC88 Koren curve-fit validation utility](analysis/xlr/fit_e88cc_koren_from_digitized_curves.py)
-62. [JJ Electronic E88CC / 6922 datasheet Markdown transcription](docs/datasheets/JJ_E88CC_6922_DATASHEET_TRANSCRIPTION.md)
-63. [Active ECC88 XLR heater reference and startup H-K screen](docs/G1_ACTIVE_ECC88_XLR_HEATER_REFERENCE_STARTUP_SCREEN_REV0_1.md)
-64. [Active ECC88 XLR heater-reference single-fault envelope](docs/G1_ACTIVE_ECC88_XLR_HEATER_REFERENCE_FAULT_ENVELOPE_REV0_1.md)
-65. [ECC88 heater-reference fault-envelope calculation](analysis/xlr/ecc88_heater_reference_fault_envelope.py)
+1. [Document index v0.1](docs/INDEX_v0.1.md): every current document, grouped by gate. Start here for navigation.
+2. [Project status](project/STATUS.md) and [decision register](project/DECISIONS.md): what is approved, what is open.
+3. [Requirements baseline](docs/FINAL_REQUIREMENTS.md) and [engineering rules](docs/ENGINEERING_RULES.md).
+4. [Architecture and staged workflow](docs/ARCHITECTURE_AND_WORKFLOW.md).
+5. [Research notes and source register](docs/RESEARCH_NOTES.md).
+6. Superseded document revisions are kept for traceability in [docs/archive/](docs/archive/).
 
 ## Repository principles
 
@@ -86,7 +26,7 @@ Engineering repository for a two-channel high-fidelity vacuum-tube preamplifier.
 
 ## Status
 
-This repository was initialized from the user's Lithuanian source prompt and its English Deep Research review. The first commit establishes project governance and a reconciled English working prompt; it does not represent a completed circuit design, simulation, safety assessment, or hardware build.
+See [project/STATUS.md](project/STATUS.md) for the current gate state. Nothing in this repository is a completed circuit design, simulation result, safety assessment, or hardware build unless the status file says so.
 
 66. [ECC83S line-stage 5 V RMS internal-swing screen](docs/G1_ECC83S_LINE_STAGE_5V_INTERNAL_SWING_SCREEN_REV0_1.md)
 
@@ -186,7 +126,7 @@ This repository was initialized from the user's Lithuanian source prompt and its
 126. [G2 ECC99 curve digitization and Koren validation protocol](docs/G2_ECC99_CURVE_DIGITIZATION_AND_KOREN_VALIDATION_PROTOCOL_REV0_1.md)
 127. [Reproducible ECC99 Koren curve fitting utility](analysis/phono/fit_ecc99_koren_from_digitized_curves.py)
 
-128. [G2 ECC99 PHONO follower B+ and heater impact](docs/G2_ECC99_PHONO_FOLLOWER_POWER_IMPACT_REV0_1.md)
+128. [G2 ECC99 PHONO follower B+ and heater impact](docs/archive/G2_ECC99_PHONO_FOLLOWER_POWER_IMPACT_REV0_1.md)
 
 129. [G2 ECC99 phono follower bias sweep](docs/G2_ECC99_PARALLEL_PHONO_FOLLOWER_BIAS_SWEEP_REV0_1.md)
 
@@ -338,10 +278,10 @@ This repository was initialized from the user's Lithuanian source prompt and its
 
 [LL1941 low-voltage characterization fixture architecture proposal](docs/G2_LL1941_LOW_VOLTAGE_FIXTURE_ARCHITECTURE_PROPOSAL_REV0_1.md)
 
-[Corrected D-026/ECC99 cascade at phono source levels](docs/G2_G3_D026_ECC99_CORRECTED_SOURCE_CASCADE_REV0_1.md)
+[Corrected D-026/ECC99 cascade at phono source levels](docs/archive/G2_G3_D026_ECC99_CORRECTED_SOURCE_CASCADE_REV0_1.md)
 [Reproducible corrected D-026/ECC99 cascade calculation](analysis/phono/d026_ecc99_corrected_source_cascade.py)
 
-[LL1941 1:16 input schematic and grounding integration](docs/G2_LL1941_INPUT_SCHEMATIC_GROUNDING_INTEGRATION_REV0_1.md)
+[LL1941 1:16 input schematic and grounding integration](docs/archive/G2_LL1941_INPUT_SCHEMATIC_GROUNDING_INTEGRATION_REV0_1.md)
 
 [Corrected D-026/ECC99 cascade rerun — revision 0.2, including C4 model-domain diagnosis](docs/G2_G3_D026_ECC99_CORRECTED_SOURCE_CASCADE_REV0_2.md)
 [Corrected D-026/ECC99 reproducible phase-domain calculation](analysis/phono/d026_ecc99_corrected_source_cascade.py)

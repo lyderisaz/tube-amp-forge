@@ -243,11 +243,11 @@ The exploratory G2 redesign replaces the former ECC83S final phono follower with
 
 The system candidate therefore rises from 203.404–222.904 mA to **208.883–228.383 mA DC**, with a 250 V rail of 102.069–102.169 mA and 180 V rail of 106.814–126.214 mA. The upper current is 21.617 mA below the cited 250 mA GZ34S capacitor-input examples, but this is not a design margin. The optional 0D3/VR150 case would rise to approximately 258.27 mA and remains excluded.
 
-See docs/G2_ECC99_PHONO_FOLLOWER_POWER_IMPACT_REV0_1.md for the full conditional rail-by-rail calculation. The ECC99 Q-point is not yet validated against JJ curves; no rectifier or transformer selection follows from these DC sums.
+See docs/archive/G2_ECC99_PHONO_FOLLOWER_POWER_IMPACT_REV0_1.md for the full conditional rail-by-rail calculation. The ECC99 Q-point is not yet validated against JJ curves; no rectifier or transformer selection follows from these DC sums.
 
 
 ## G2 ECC99 PHONO follower bias-sweep correction — 2026-11-30T23:59:58+02:00
 
 The previous addendum used the initial −7.0 V ECC99 model point. The subsequent bias sweep carries −7.5 V as the provisional target. The stereo Q4 current is therefore 5.00496 mA, not 9.4973 mA. The revised system B+ candidate is **204.391–223.891 mA DC**, split as 97.577–97.677 mA at 250 V and 106.814–126.214 mA at 180 V. The revised PHONO rail currents are 9.66683 mA at 250 V and 24.01368 mA at 180 V, with 6.73917 W nominal PHONO DC power.
 
-Revision 0.1 of docs/G2_ECC99_PHONO_FOLLOWER_POWER_IMPACT_REV0_1.md is superseded by revision 0.2 at docs/G2_ECC99_PHONO_FOLLOWER_POWER_IMPACT_REV0_2.md. These remain conditional Koren-model DC sums; no rectifier or transformer selection follows.
+Revision 0.1 of docs/archive/G2_ECC99_PHONO_FOLLOWER_POWER_IMPACT_REV0_1.md is superseded by revision 0.2 at docs/G2_ECC99_PHONO_FOLLOWER_POWER_IMPACT_REV0_2.md. These remain conditional Koren-model DC sums; no rectifier or transformer selection follows.

@@ -40,31 +40,22 @@ jobs:
           done
           kicad-cli version | tee /tmp/kicad-version.txt
           grep -Fq "10.0.8" /tmp/kicad-version.txt
-          # Require KiCad 10 library packages, not Ubuntu 24.04 stock-version libraries.
           for package in kicad-symbols kicad-footprints kicad-templates kicad-packages3d; do
             installed_version="$(dpkg-query -W -f='${Version}' "$package")"
             test "$installed_version" = "$KICAD_DEB_VERSION"
           done
-          test -d /usr/share/kicad/symbols
-          test -d /usr/share/kicad/footprints
-          test -d /usr/share/kicad/template
-          test -d /usr/share/kicad/3dmodels
           dpkg-query -W -f='${binary:Package}=${Version}\n' 'kicad*' | sort | tee hardware-kicad-package-lock.txt
-      - name: Generate schematic and legacy cache
+      - name: Generate native KiCad schematic
         run: |
           python3 scripts/cad/generate_stereo_phono_input.py
-          test -s hardware/phono_input/stereo_phono_input-cache.lib
-          grep -q '^DEF TAF_LL1941_10PIN ' hardware/phono_input/stereo_phono_input-cache.lib
-      - name: Convert project symbol library to native format
-        run: |
-          kicad-cli sym upgrade hardware/phono_input/TAF.lib --output hardware/phono_input/TAF.kicad_sym
-          test -s hardware/phono_input/TAF.kicad_sym
+          test -s hardware/phono_input/stereo_phono_input.kicad_sch
+          grep -q '(kicad_sch' hardware/phono_input/stereo_phono_input.kicad_sch
       - name: Export KiCad netlist
-        run: kicad-cli sch export netlist --format kicadxml -o hardware/phono_input/stereo_phono_input.net hardware/phono_input/stereo_phono_input.sch
+        run: kicad-cli sch export netlist --format kicadxml -o hardware/phono_input/stereo_phono_input.net hardware/phono_input/stereo_phono_input.kicad_sch
       - name: Verify exported pin-level connectivity
         run: python3 scripts/cad/check_stereo_phono_netlist.py hardware/phono_input/stereo_phono_input.net
       - name: Run KiCad ERC
-        run: kicad-cli sch erc --exit-code-violations --severity-all -o hardware/phono_input/stereo_phono_input-erc.rpt hardware/phono_input/stereo_phono_input.sch
+        run: kicad-cli sch erc --exit-code-violations --severity-all -o hardware/phono_input/stereo_phono_input-erc.rpt hardware/phono_input/stereo_phono_input.kicad_sch
       - name: Commit generated CAD and reports
         run: |
           git config user.name "github-actions[bot]"
@@ -81,9 +72,5 @@ jobs:
           path: |
             hardware/phono_input/stereo_phono_input.net
             hardware/phono_input/stereo_phono_input-erc.rpt
-            hardware/phono_input/stereo_phono_input.sch
             hardware/phono_input/stereo_phono_input.kicad_sch
-            hardware/phono_input/TAF.lib
-            hardware/phono_input/TAF.kicad_sym
-            hardware/phono_input/stereo_phono_input-cache.lib
           if-no-files-found: warn

@@ -131,7 +131,7 @@ The second page contains two plots. The curves are reproduced in the source PDF,
 
 ### 8.3 Digitization status
 
-No pixel-to-axis calibration, curve-point extraction, uncertainty estimate or numerical fit is included here. Do not use visual estimates from the graph as exact operating-point data. The separate [G1 ECC88 curve-digitization and Koren-validation protocol](G1_E88CC_CURVE_DIGITIZATION_AND_KOREN_VALIDATION_PROTOCOL_REV0_1.md) defines the reproducible process for that work.
+No pixel-to-axis calibration, curve-point extraction, uncertainty estimate or numerical fit is included here. Do not use visual estimates from the graph as exact operating-point data. The separate [G1 ECC88 curve-digitization and Koren-validation protocol](../G1_E88CC_CURVE_DIGITIZATION_AND_KOREN_VALIDATION_PROTOCOL_REV0_1.md) defines the reproducible process for that work.
 
 ## 9. Engineering use in Tube Amp Forge
 

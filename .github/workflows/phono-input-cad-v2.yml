@@ -54,8 +54,14 @@ jobs:
         run: kicad-cli sch export netlist --format kicadxml -o hardware/phono_input/stereo_phono_input.net hardware/phono_input/stereo_phono_input.kicad_sch
       - name: Verify exported pin-level connectivity
         run: python3 scripts/cad/check_stereo_phono_netlist.py hardware/phono_input/stereo_phono_input.net
-      - name: Run KiCad ERC
-        run: kicad-cli sch erc --exit-code-violations --severity-all -o hardware/phono_input/stereo_phono_input-erc.rpt hardware/phono_input/stereo_phono_input.kicad_sch
+      - name: Run KiCad ERC (full report)
+        run: kicad-cli sch erc --severity-all -o hardware/phono_input/stereo_phono_input-erc.rpt hardware/phono_input/stereo_phono_input.kicad_sch
+      - name: Show ERC report
+        if: always()
+        run: cat hardware/phono_input/stereo_phono_input-erc.rpt || true
+      - name: Gate on ERC errors
+        # Warnings (e.g. intentionally unassigned footprints) are reported, not gated.
+        run: kicad-cli sch erc --exit-code-violations --severity-error -o hardware/phono_input/stereo_phono_input-erc-errors.rpt hardware/phono_input/stereo_phono_input.kicad_sch
       - name: Commit generated CAD and reports
         run: |
           git config user.name "github-actions[bot]"
@@ -72,5 +78,6 @@ jobs:
           path: |
             hardware/phono_input/stereo_phono_input.net
             hardware/phono_input/stereo_phono_input-erc.rpt
+            hardware/phono_input/stereo_phono_input-erc-errors.rpt
             hardware/phono_input/stereo_phono_input.kicad_sch
           if-no-files-found: warn

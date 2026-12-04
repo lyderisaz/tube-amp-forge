@@ -77,7 +77,10 @@ def monte_carlo(r_tol, c_tol, trials=5000, seed=20261129):
     cin = vary(C_INPUT_NOM, 0.05)
     cout = vary(C_OUTPUT_NOM, 0.05)
     rg = vary(R_GRID_NOM, 0.01)
-    # Total grid capacitance envelope: JJ-typical Miller estimate 117.386 pF\n    # through 204 pF (170 pF nominal plus the former +20% upper bound).\n    # The lower endpoint assumes zero added socket/layout capacitance.\n    cg = (117.386e-12 + rng.uniform(0.0, (204.0 - 117.386) * 1e-12, trials))[:, None]
+    # Total grid capacitance envelope: JJ-typical Miller estimate 117.386 pF
+    # through 204 pF (170 pF nominal plus the former +20% upper bound).
+    # The lower endpoint assumes zero added socket/layout capacitance.
+    cg = (117.386e-12 + rng.uniform(0.0, (204.0 - 117.386) * 1e-12, trials))[:, None]
 
     # Broadcasting across trials and the frequency vector.
     zc1 = 1.0 / (S[None, :] * c1)

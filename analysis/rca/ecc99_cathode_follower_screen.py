@@ -77,7 +77,7 @@ def waveform(grid_peak):
             ),
             60.0, 140.0
         )
-        out[index] = cathode - VKQ
+        out[index] = vk - VKQ
         current[index] = triode_current(BPLUS - vk, vg - vk)
     return out, grid, out + VKQ, current
 

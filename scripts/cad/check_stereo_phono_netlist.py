@@ -6,8 +6,10 @@ import xml.etree.ElementTree as ET
 root=ET.parse(sys.argv[1]).getroot()
 nets={}
 for net in root.findall(".//nets/net"):
-    name=net.get("name")
+    # KiCad prefixes root-sheet net names with "/"; the schedule uses bare names.
+    name=(net.get("name") or "").lstrip("/")
     nets[name]={(n.get("ref"),n.get("pin")) for n in net.findall("node")}
+print(f"Exported {len(nets)} nets")
 def require(net, *nodes):
     actual=nets.get(net,set())
     missing=set(nodes)-actual

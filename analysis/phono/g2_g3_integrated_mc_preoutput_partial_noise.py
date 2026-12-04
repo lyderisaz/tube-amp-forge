@@ -73,7 +73,7 @@ def main():
             input_spectra, _ = mc.calculate_input_noise(
                 rth, frequencies, OUTPUT_LOAD, secondary
             )
-            input_uV = [float(x[0] * 1e6) for x in input_spectra]
+            input_uV = [float(x * 1e6) for x in input_spectra]
             input_total = float(np.sqrt(sum(x*x for x in input_uV)))
             phono_noise = float(np.sqrt(
                 common[0]**2 + common[1]**2 + common[2]**2

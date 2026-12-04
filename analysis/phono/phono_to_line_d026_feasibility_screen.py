@@ -13,7 +13,7 @@ import numpy as np
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "line_stage"))
 import g3_d026_ecc99_independent_branch_nonlinear_cascade as cascade
-import mm_full_chain_selectable_load_1khz_screen as phono
+import mm_full_chain_selectable_load_1khz as phono
 from mm_full_chain_1khz_screen import evaluate, PHASE_COUNTS
 
 SAMPLES = 512

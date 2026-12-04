@@ -55,30 +55,16 @@ jobs:
           python3 scripts/cad/generate_stereo_phono_input.py
           test -s hardware/phono_input/stereo_phono_input-cache.lib
           grep -q '^DEF TAF_LL1941_10PIN ' hardware/phono_input/stereo_phono_input-cache.lib
-      - name: Convert legacy schematic with kicad-cli
-        run: |
-          set -euo pipefail
-          work="$RUNNER_TEMP/sch-upgrade"
-          rm -rf "$work"
-          mkdir -p "$work"
-          # Work on a copy: the original legacy files stay untouched.
-          cp -r hardware/phono_input/. "$work/"
-          kicad-cli sch upgrade --force "$work/stereo_phono_input.sch"
-          out="$(find "$work" -maxdepth 1 -name 'stereo_phono_input.kicad_sch' -print -quit)"
-          test -n "$out"
-          grep -q '(kicad_sch' "$out"
-          cp "$out" hardware/phono_input/stereo_phono_input.kicad_sch
-          test -s hardware/phono_input/stereo_phono_input.kicad_sch
       - name: Convert project symbol library to native format
         run: |
           kicad-cli sym upgrade hardware/phono_input/TAF.lib --output hardware/phono_input/TAF.kicad_sym
           test -s hardware/phono_input/TAF.kicad_sym
       - name: Export KiCad netlist
-        run: kicad-cli sch export netlist --format kicadxml -o hardware/phono_input/stereo_phono_input.net hardware/phono_input/stereo_phono_input.kicad_sch
+        run: kicad-cli sch export netlist --format kicadxml -o hardware/phono_input/stereo_phono_input.net hardware/phono_input/stereo_phono_input.sch
       - name: Verify exported pin-level connectivity
         run: python3 scripts/cad/check_stereo_phono_netlist.py hardware/phono_input/stereo_phono_input.net
       - name: Run KiCad ERC
-        run: kicad-cli sch erc --exit-code-violations --severity-all -o hardware/phono_input/stereo_phono_input-erc.rpt hardware/phono_input/stereo_phono_input.kicad_sch
+        run: kicad-cli sch erc --exit-code-violations --severity-all -o hardware/phono_input/stereo_phono_input-erc.rpt hardware/phono_input/stereo_phono_input.sch
       - name: Commit generated CAD and reports
         run: |
           git config user.name "github-actions[bot]"

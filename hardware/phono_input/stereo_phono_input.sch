@@ -1,0 +1,564 @@
+EESchema Schematic File Version 4
+LIBS:TAF
+EELAYER 29 0
+EELAYER END
+$Descr A3 16535 11693
+encoding utf-8
+Sheet 1 1
+Title "Tube Amp Forge — Stereo MM/MC Phono Input and LL1941 1:16"
+Date "2026-12-03"
+Rev "0.1"
+Comp "Tube Amp Forge"
+Comment1 "Functional stereo input capture; footprints intentionally unassigned pending hardware verification"
+Comment2 "IGND_IN isolated from PHONO_SIG_GND_TRUNK, chassis and PE at this boundary"
+Comment3 "Relay contacts are functional abstractions; coil/control implementation is outside this sheet"
+Comment4 "LL1941 pin numbers follow Lundahl R101123 component-side view"
+$EndDescr
+$Comp
+L TAF:Terminal2 J_MC_L
+U 1 1 00000001
+P 500 1800
+F 0 "J_MC_L" H 600 1550 50  0000 C CNN
+F 1 "MC RCA input" H 600 1650 50  0000 C CNN
+F 2 "" H 500 1800 50  0001 C CNN
+F 3 "" H 500 1800 50  0001 C CNN
+	1    500 1800
+	1 0 0 -1
+$EndComp
+Text Label 200 1700 0    40   ~ 0
+MC_HOT_L
+Text Label 200 1900 0    40   ~ 0
+IGND_IN
+$Comp
+L TAF:LL1941_10PIN T1
+U 1 1 00000002
+P 2300 1800
+F 0 "T1" H 2400 1550 50  0000 C CNN
+F 1 "LL1941 1:16" H 2400 1650 50  0000 C CNN
+F 2 "" H 2300 1800 50  0001 C CNN
+F 3 "" H 2300 1800 50  0001 C CNN
+	1    2300 1800
+	1 0 0 -1
+$EndComp
+Text Label 1600 1600 0    40   ~ 0
+T1_PRI_CT_L
+Text Label 1600 1700 0    40   ~ 0
+IGND_IN
+NoConn ~ 1600 1800
+Text Label 1600 1900 0    40   ~ 0
+T1_PRI_CT_L
+Text Label 1600 2000 0    40   ~ 0
+MC_HOT_L
+Text Label 3000 1600 0    40   ~ 0
+T1_SEC_HOT_L
+Text Label 3000 1700 0    40   ~ 0
+T1_SEC_LINK_L
+Text Label 3000 1800 0    40   ~ 0
+IGND_IN
+Text Label 3000 1900 0    40   ~ 0
+IGND_IN
+Text Label 3000 2000 0    40   ~ 0
+T1_SEC_LINK_L
+$Comp
+L TAF:Terminal2 J_MM_L
+U 1 1 00000003
+P 500 3300
+F 0 "J_MM_L" H 600 3050 50  0000 C CNN
+F 1 "MM RCA input" H 600 3150 50  0000 C CNN
+F 2 "" H 500 3300 50  0001 C CNN
+F 3 "" H 500 3300 50  0001 C CNN
+	1    500 3300
+	1 0 0 -1
+$EndComp
+Text Label 200 3200 0    40   ~ 0
+MM_HOT_L
+Text Label 200 3400 0    40   ~ 0
+IGND_IN
+$Comp
+L TAF:RelaySPDT K_SRC_L
+U 1 1 00000004
+P 4000 2500
+F 0 "K_SRC_L" H 4100 2250 50  0000 C CNN
+F 1 "MM / MC break-before-make" H 4100 2350 50  0000 C CNN
+F 2 "" H 4000 2500 50  0001 C CNN
+F 3 "" H 4000 2500 50  0001 C CNN
+	1    4000 2500
+	1 0 0 -1
+$EndComp
+Text Label 4500 2500 0    40   ~ 0
+INPUT_NODE_L
+Text Label 3500 2350 0    40   ~ 0
+T1_SEC_HOT_L
+Text Label 3500 2650 0    40   ~ 0
+MM_HOT_L
+$Comp
+L TAF:R2 R49_L
+U 1 1 00000005
+P 5500 1800
+F 0 "R49_L" H 5600 1550 50  0000 C CNN
+F 1 "49.3k" H 5600 1650 50  0000 C CNN
+F 2 "" H 5500 1800 50  0001 C CNN
+F 3 "" H 5500 1800 50  0001 C CNN
+	1    5500 1800
+	1 0 0 -1
+$EndComp
+Text Label 5200 1800 0    40   ~ 0
+INPUT_NODE_L
+Text Label 5800 1800 0    40   ~ 0
+R49_SW_L
+$Comp
+L TAF:RelayContact K49_L
+U 1 1 00000006
+P 6500 1800
+F 0 "K49_L" H 6600 1550 50  0000 C CNN
+F 1 "NC" H 6600 1650 50  0000 C CNN
+F 2 "" H 6500 1800 50  0001 C CNN
+F 3 "" H 6500 1800 50  0001 C CNN
+	1    6500 1800
+	1 0 0 -1
+$EndComp
+Text Label 6200 1800 0    40   ~ 0
+R49_SW_L
+Text Label 6800 1800 0    40   ~ 0
+IGND_IN
+$Comp
+L TAF:R2 R12_L
+U 1 1 00000007
+P 5500 2600
+F 0 "R12_L" H 5600 2350 50  0000 C CNN
+F 1 "12.1k" H 5600 2450 50  0000 C CNN
+F 2 "" H 5500 2600 50  0001 C CNN
+F 3 "" H 5500 2600 50  0001 C CNN
+	1    5500 2600
+	1 0 0 -1
+$EndComp
+Text Label 5200 2600 0    40   ~ 0
+INPUT_NODE_L
+Text Label 5800 2600 0    40   ~ 0
+R12_L_SW
+$Comp
+L TAF:RelayContact K12_L
+U 1 1 00000008
+P 6500 2600
+F 0 "K12_L" H 6600 2350 50  0000 C CNN
+F 1 "NO" H 6600 2450 50  0000 C CNN
+F 2 "" H 6500 2600 50  0001 C CNN
+F 3 "" H 6500 2600 50  0001 C CNN
+	1    6500 2600
+	1 0 0 -1
+$EndComp
+Text Label 6200 2600 0    40   ~ 0
+R12_L_SW
+Text Label 6800 2600 0    40   ~ 0
+IGND_IN
+$Comp
+L TAF:R2 R59_L
+U 1 1 00000009
+P 5500 3000
+F 0 "R59_L" H 5600 2750 50  0000 C CNN
+F 1 "59.0k" H 5600 2850 50  0000 C CNN
+F 2 "" H 5500 3000 50  0001 C CNN
+F 3 "" H 5500 3000 50  0001 C CNN
+	1    5500 3000
+	1 0 0 -1
+$EndComp
+Text Label 5200 3000 0    40   ~ 0
+INPUT_NODE_L
+Text Label 5800 3000 0    40   ~ 0
+R59_L_SW
+$Comp
+L TAF:RelayContact K59_L
+U 1 1 0000000A
+P 6500 3000
+F 0 "K59_L" H 6600 2750 50  0000 C CNN
+F 1 "NO" H 6600 2850 50  0000 C CNN
+F 2 "" H 6500 3000 50  0001 C CNN
+F 3 "" H 6500 3000 50  0001 C CNN
+	1    6500 3000
+	1 0 0 -1
+$EndComp
+Text Label 6200 3000 0    40   ~ 0
+R59_L_SW
+Text Label 6800 3000 0    40   ~ 0
+IGND_IN
+$Comp
+L TAF:R2 R147_L
+U 1 1 0000000B
+P 5500 3400
+F 0 "R147_L" H 5600 3150 50  0000 C CNN
+F 1 "147k" H 5600 3250 50  0000 C CNN
+F 2 "" H 5500 3400 50  0001 C CNN
+F 3 "" H 5500 3400 50  0001 C CNN
+	1    5500 3400
+	1 0 0 -1
+$EndComp
+Text Label 5200 3400 0    40   ~ 0
+INPUT_NODE_L
+Text Label 5800 3400 0    40   ~ 0
+R147_L_SW
+$Comp
+L TAF:RelayContact K147_L
+U 1 1 0000000C
+P 6500 3400
+F 0 "K147_L" H 6600 3150 50  0000 C CNN
+F 1 "NO" H 6600 3250 50  0000 C CNN
+F 2 "" H 6500 3400 50  0001 C CNN
+F 3 "" H 6500 3400 50  0001 C CNN
+	1    6500 3400
+	1 0 0 -1
+$EndComp
+Text Label 6200 3400 0    40   ~ 0
+R147_L_SW
+Text Label 6800 3400 0    40   ~ 0
+IGND_IN
+$Comp
+L TAF:C2 C_SH_L
+U 1 1 0000000D
+P 5500 4100
+F 0 "C_SH_L" H 5600 3850 50  0000 C CNN
+F 1 "50pF model allowance" H 5600 3950 50  0000 C CNN
+F 2 "" H 5500 4100 50  0001 C CNN
+F 3 "" H 5500 4100 50  0001 C CNN
+	1    5500 4100
+	1 0 0 -1
+$EndComp
+Text Label 5200 4100 0    40   ~ 0
+INPUT_NODE_L
+Text Label 5800 4100 0    40   ~ 0
+IGND_IN
+$Comp
+L TAF:C2 C_IN_L
+U 1 1 0000000E
+P 5500 4700
+F 0 "C_IN_L" H 5600 4450 50  0000 C CNN
+F 1 "2.2uF" H 5600 4550 50  0000 C CNN
+F 2 "" H 5500 4700 50  0001 C CNN
+F 3 "" H 5500 4700 50  0001 C CNN
+	1    5500 4700
+	1 0 0 -1
+$EndComp
+Text Label 5200 4700 0    40   ~ 0
+INPUT_NODE_L
+Text Label 5800 4700 0    40   ~ 0
+PHONO_RIAA_IN_L
+$Comp
+L TAF:R2 R_GRID_L
+U 1 1 0000000F
+P 6500 4700
+F 0 "R_GRID_L" H 6600 4450 50  0000 C CNN
+F 1 "1M" H 6600 4550 50  0000 C CNN
+F 2 "" H 6500 4700 50  0001 C CNN
+F 3 "" H 6500 4700 50  0001 C CNN
+	1    6500 4700
+	1 0 0 -1
+$EndComp
+Text Label 6200 4700 0    40   ~ 0
+PHONO_RIAA_IN_L
+Text Label 6800 4700 0    40   ~ 0
+IGND_IN
+$Comp
+L TAF:Terminal2 J_RIAA_L
+U 1 1 00000010
+P 7700 4700
+F 0 "J_RIAA_L" H 7800 4450 50  0000 C CNN
+F 1 "To existing E88CC MM / RIAA input" H 7800 4550 50  0000 C CNN
+F 2 "" H 7700 4700 50  0001 C CNN
+F 3 "" H 7700 4700 50  0001 C CNN
+	1    7700 4700
+	1 0 0 -1
+$EndComp
+Text Label 7400 4600 0    40   ~ 0
+PHONO_RIAA_IN_L
+Text Label 7400 4800 0    40   ~ 0
+IGND_IN
+$Comp
+L TAF:Terminal2 J_MC_R
+U 1 1 00000011
+P 8000 1800
+F 0 "J_MC_R" H 8100 1550 50  0000 C CNN
+F 1 "MC RCA input" H 8100 1650 50  0000 C CNN
+F 2 "" H 8000 1800 50  0001 C CNN
+F 3 "" H 8000 1800 50  0001 C CNN
+	1    8000 1800
+	1 0 0 -1
+$EndComp
+Text Label 7700 1700 0    40   ~ 0
+MC_HOT_R
+Text Label 7700 1900 0    40   ~ 0
+IGND_IN
+$Comp
+L TAF:LL1941_10PIN T2
+U 1 1 00000012
+P 9800 1800
+F 0 "T2" H 9900 1550 50  0000 C CNN
+F 1 "LL1941 1:16" H 9900 1650 50  0000 C CNN
+F 2 "" H 9800 1800 50  0001 C CNN
+F 3 "" H 9800 1800 50  0001 C CNN
+	1    9800 1800
+	1 0 0 -1
+$EndComp
+Text Label 9100 1600 0    40   ~ 0
+T1_PRI_CT_R
+Text Label 9100 1700 0    40   ~ 0
+IGND_IN
+NoConn ~ 9100 1800
+Text Label 9100 1900 0    40   ~ 0
+T1_PRI_CT_R
+Text Label 9100 2000 0    40   ~ 0
+MC_HOT_R
+Text Label 10500 1600 0    40   ~ 0
+T1_SEC_HOT_R
+Text Label 10500 1700 0    40   ~ 0
+T1_SEC_LINK_R
+Text Label 10500 1800 0    40   ~ 0
+IGND_IN
+Text Label 10500 1900 0    40   ~ 0
+IGND_IN
+Text Label 10500 2000 0    40   ~ 0
+T1_SEC_LINK_R
+$Comp
+L TAF:Terminal2 J_MM_R
+U 1 1 00000013
+P 8000 3300
+F 0 "J_MM_R" H 8100 3050 50  0000 C CNN
+F 1 "MM RCA input" H 8100 3150 50  0000 C CNN
+F 2 "" H 8000 3300 50  0001 C CNN
+F 3 "" H 8000 3300 50  0001 C CNN
+	1    8000 3300
+	1 0 0 -1
+$EndComp
+Text Label 7700 3200 0    40   ~ 0
+MM_HOT_R
+Text Label 7700 3400 0    40   ~ 0
+IGND_IN
+$Comp
+L TAF:RelaySPDT K_SRC_R
+U 1 1 00000014
+P 11500 2500
+F 0 "K_SRC_R" H 11600 2250 50  0000 C CNN
+F 1 "MM / MC break-before-make" H 11600 2350 50  0000 C CNN
+F 2 "" H 11500 2500 50  0001 C CNN
+F 3 "" H 11500 2500 50  0001 C CNN
+	1    11500 2500
+	1 0 0 -1
+$EndComp
+Text Label 12000 2500 0    40   ~ 0
+INPUT_NODE_R
+Text Label 11000 2350 0    40   ~ 0
+T1_SEC_HOT_R
+Text Label 11000 2650 0    40   ~ 0
+MM_HOT_R
+$Comp
+L TAF:R2 R49_R
+U 1 1 00000015
+P 13000 1800
+F 0 "R49_R" H 13100 1550 50  0000 C CNN
+F 1 "49.3k" H 13100 1650 50  0000 C CNN
+F 2 "" H 13000 1800 50  0001 C CNN
+F 3 "" H 13000 1800 50  0001 C CNN
+	1    13000 1800
+	1 0 0 -1
+$EndComp
+Text Label 12700 1800 0    40   ~ 0
+INPUT_NODE_R
+Text Label 13300 1800 0    40   ~ 0
+R49_SW_R
+$Comp
+L TAF:RelayContact K49_R
+U 1 1 00000016
+P 14000 1800
+F 0 "K49_R" H 14100 1550 50  0000 C CNN
+F 1 "NC" H 14100 1650 50  0000 C CNN
+F 2 "" H 14000 1800 50  0001 C CNN
+F 3 "" H 14000 1800 50  0001 C CNN
+	1    14000 1800
+	1 0 0 -1
+$EndComp
+Text Label 13700 1800 0    40   ~ 0
+R49_SW_R
+Text Label 14300 1800 0    40   ~ 0
+IGND_IN
+$Comp
+L TAF:R2 R12_R
+U 1 1 00000017
+P 13000 2600
+F 0 "R12_R" H 13100 2350 50  0000 C CNN
+F 1 "12.1k" H 13100 2450 50  0000 C CNN
+F 2 "" H 13000 2600 50  0001 C CNN
+F 3 "" H 13000 2600 50  0001 C CNN
+	1    13000 2600
+	1 0 0 -1
+$EndComp
+Text Label 12700 2600 0    40   ~ 0
+INPUT_NODE_R
+Text Label 13300 2600 0    40   ~ 0
+R12_R_SW
+$Comp
+L TAF:RelayContact K12_R
+U 1 1 00000018
+P 14000 2600
+F 0 "K12_R" H 14100 2350 50  0000 C CNN
+F 1 "NO" H 14100 2450 50  0000 C CNN
+F 2 "" H 14000 2600 50  0001 C CNN
+F 3 "" H 14000 2600 50  0001 C CNN
+	1    14000 2600
+	1 0 0 -1
+$EndComp
+Text Label 13700 2600 0    40   ~ 0
+R12_R_SW
+Text Label 14300 2600 0    40   ~ 0
+IGND_IN
+$Comp
+L TAF:R2 R59_R
+U 1 1 00000019
+P 13000 3000
+F 0 "R59_R" H 13100 2750 50  0000 C CNN
+F 1 "59.0k" H 13100 2850 50  0000 C CNN
+F 2 "" H 13000 3000 50  0001 C CNN
+F 3 "" H 13000 3000 50  0001 C CNN
+	1    13000 3000
+	1 0 0 -1
+$EndComp
+Text Label 12700 3000 0    40   ~ 0
+INPUT_NODE_R
+Text Label 13300 3000 0    40   ~ 0
+R59_R_SW
+$Comp
+L TAF:RelayContact K59_R
+U 1 1 0000001A
+P 14000 3000
+F 0 "K59_R" H 14100 2750 50  0000 C CNN
+F 1 "NO" H 14100 2850 50  0000 C CNN
+F 2 "" H 14000 3000 50  0001 C CNN
+F 3 "" H 14000 3000 50  0001 C CNN
+	1    14000 3000
+	1 0 0 -1
+$EndComp
+Text Label 13700 3000 0    40   ~ 0
+R59_R_SW
+Text Label 14300 3000 0    40   ~ 0
+IGND_IN
+$Comp
+L TAF:R2 R147_R
+U 1 1 0000001B
+P 13000 3400
+F 0 "R147_R" H 13100 3150 50  0000 C CNN
+F 1 "147k" H 13100 3250 50  0000 C CNN
+F 2 "" H 13000 3400 50  0001 C CNN
+F 3 "" H 13000 3400 50  0001 C CNN
+	1    13000 3400
+	1 0 0 -1
+$EndComp
+Text Label 12700 3400 0    40   ~ 0
+INPUT_NODE_R
+Text Label 13300 3400 0    40   ~ 0
+R147_R_SW
+$Comp
+L TAF:RelayContact K147_R
+U 1 1 0000001C
+P 14000 3400
+F 0 "K147_R" H 14100 3150 50  0000 C CNN
+F 1 "NO" H 14100 3250 50  0000 C CNN
+F 2 "" H 14000 3400 50  0001 C CNN
+F 3 "" H 14000 3400 50  0001 C CNN
+	1    14000 3400
+	1 0 0 -1
+$EndComp
+Text Label 13700 3400 0    40   ~ 0
+R147_R_SW
+Text Label 14300 3400 0    40   ~ 0
+IGND_IN
+$Comp
+L TAF:C2 C_SH_R
+U 1 1 0000001D
+P 13000 4100
+F 0 "C_SH_R" H 13100 3850 50  0000 C CNN
+F 1 "50pF model allowance" H 13100 3950 50  0000 C CNN
+F 2 "" H 13000 4100 50  0001 C CNN
+F 3 "" H 13000 4100 50  0001 C CNN
+	1    13000 4100
+	1 0 0 -1
+$EndComp
+Text Label 12700 4100 0    40   ~ 0
+INPUT_NODE_R
+Text Label 13300 4100 0    40   ~ 0
+IGND_IN
+$Comp
+L TAF:C2 C_IN_R
+U 1 1 0000001E
+P 13000 4700
+F 0 "C_IN_R" H 13100 4450 50  0000 C CNN
+F 1 "2.2uF" H 13100 4550 50  0000 C CNN
+F 2 "" H 13000 4700 50  0001 C CNN
+F 3 "" H 13000 4700 50  0001 C CNN
+	1    13000 4700
+	1 0 0 -1
+$EndComp
+Text Label 12700 4700 0    40   ~ 0
+INPUT_NODE_R
+Text Label 13300 4700 0    40   ~ 0
+PHONO_RIAA_IN_R
+$Comp
+L TAF:R2 R_GRID_R
+U 1 1 0000001F
+P 14000 4700
+F 0 "R_GRID_R" H 14100 4450 50  0000 C CNN
+F 1 "1M" H 14100 4550 50  0000 C CNN
+F 2 "" H 14000 4700 50  0001 C CNN
+F 3 "" H 14000 4700 50  0001 C CNN
+	1    14000 4700
+	1 0 0 -1
+$EndComp
+Text Label 13700 4700 0    40   ~ 0
+PHONO_RIAA_IN_R
+Text Label 14300 4700 0    40   ~ 0
+IGND_IN
+$Comp
+L TAF:Terminal2 J_RIAA_R
+U 1 1 00000020
+P 15200 4700
+F 0 "J_RIAA_R" H 15300 4450 50  0000 C CNN
+F 1 "To existing E88CC MM / RIAA input" H 15300 4550 50  0000 C CNN
+F 2 "" H 15200 4700 50  0001 C CNN
+F 3 "" H 15200 4700 50  0001 C CNN
+	1    15200 4700
+	1 0 0 -1
+$EndComp
+Text Label 14900 4600 0    40   ~ 0
+PHONO_RIAA_IN_R
+Text Label 14900 4800 0    40   ~ 0
+IGND_IN
+$Comp
+L TAF:Terminal2 J_GND_BOUNDARY
+U 1 1 00000021
+P 7800 6500
+F 0 "J_GND_BOUNDARY" H 7900 6250 50  0000 C CNN
+F 1 "IGND_IN / PHONO_SIG_GND_TRUNK separate terminals" H 7900 6350 50  0000 C CNN
+F 2 "" H 7800 6500 50  0001 C CNN
+F 3 "" H 7800 6500 50  0001 C CNN
+	1    7800 6500
+	1 0 0 -1
+$EndComp
+Text Label 7500 6400 0    40   ~ 0
+IGND_IN
+Text Label 7500 6600 0    40   ~ 0
+PHONO_SIG_GND_TRUNK
+Text Notes 1000 7600 0    60   ~ 0
+STEREO INPUT / SIGNAL-GROUND INTERFACE
+Text Notes 1000 7900 0    60   ~ 0
+LL1941 per channel: pins 1-4 series link; pins 10-7 series link; pin 5 cartridge hot; pin 2 coax return; pin 6 secondary hot.
+Text Notes 1000 8200 0    60   ~ 0
+Pins 8 (can/core) and 9 (secondary cold) return to IGND_IN. Pins 1+4 are NOT grounded. Pin 3 is NC.
+Text Notes 1000 8500 0    60   ~ 0
+K_SRC is break-before-make. K49 NC; K12/K59/K147 NO and mutually exclusive.
+Text Notes 1000 8800 0    60   ~ 0
+40 ohm label: K49 + K12. 100 ohm label: K49 + K59. 500 ohm label: K147 only (K49 open).
+Text Notes 1000 9100 0    60   ~ 0
+R49=49.3k; CSH=50pF model allowance; CIN=2.2uF; MM grid return=1M. Values remain candidate.
+Text Notes 1000 9400 0    60   ~ 0
+J_GND_BOUNDARY exposes IGND_IN and PHONO_SIG_GND_TRUNK as separate terminals; no local link, chassis or PE connection is made.
+Text Notes 1000 9700 0    60   ~ 0
+Transformer/connector footprints intentionally blank. Verify mechanical pin pitch/orientation before PCB assignment.
+Text Notes 1000 10000 0    60   ~ 0
+MM mode: K49 closed; K12/K59/K147 open. This preserves the compensated 47k input termination.
+$EndSCHEMATC

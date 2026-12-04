@@ -8,6 +8,9 @@ nets={}
 for net in root.findall(".//nets/net"):
     name=net.get("name")
     nets[name]={(n.get("ref"),n.get("pin")) for n in net.findall("node")}
+print(f"DEBUG: {len(nets)} nets exported")
+for _name in sorted(nets):
+    print(f"DEBUG net {_name!r}: {sorted(nets[_name])}")
 def require(net, *nodes):
     actual=nets.get(net,set())
     missing=set(nodes)-actual

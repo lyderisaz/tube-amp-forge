@@ -56,9 +56,9 @@ def font():
     return "(effects (font (size 1.27 1.27)))"
 
 
-def lib_symbol(name):
+def lib_symbol(name, prefix="TAF:"):
     ref, pins, (x1, y1, x2, y2) = LIB[name]
-    full = f"TAF:{name}"
+    full = f"{prefix}{name}"
     out = [
         f'    (symbol "{full}" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)',
         f'      (property "Reference" "{ref}" (at 0 {mm(350)} 0) {font()})',
@@ -201,4 +201,19 @@ footer = [
 ]
 text = "\n".join(header + body + footer[:1] + placed + footer[1:]) + "\n"
 (OUT / "stereo_phono_input.kicad_sch").write_text(text, encoding="utf-8")
+
+# Native project library and project files, so ERC resolves the TAF symbols
+# from the project instead of reporting a missing library.
+lib_text = "\n".join(
+    ['(kicad_symbol_lib (version 20250114) (generator "tube_amp_forge") (generator_version "1.0")']
+    + [line[2:] if line.startswith("    ") else line for name in LIB for line in lib_symbol(name, prefix="")]
+    + [")"]
+) + "\n"
+(OUT / "TAF.kicad_sym").write_text(lib_text, encoding="utf-8")
+(OUT / "sym-lib-table").write_text(
+    '(sym_lib_table (version 7)\n'
+    '  (lib (name "TAF")(type "KiCad")(uri "${KIPRJMOD}/TAF.kicad_sym")(options "")'
+    '(descr "Tube Amp Forge project symbols"))\n)\n', encoding="utf-8")
+(OUT / f"{PROJECT}.kicad_pro").write_text(
+    '{\n  "meta": {"filename": "stereo_phono_input.kicad_pro", "version": 3}\n}\n', encoding="utf-8")
 print(f"Generated {OUT / 'stereo_phono_input.kicad_sch'}: {counter} symbols, 2 LL1941 channels")

@@ -29,7 +29,7 @@ jobs:
           # Pin the CAD application version; retry transient Launchpad 5xx fetch failures.
           for attempt in 1 2 3; do
             if sudo apt-get -o Acquire::Retries=5 -o Acquire::http::Timeout=30 install -y \
-              "kicad=${KICAD_DEB_VERSION}" kicad-symbols kicad-footprints kicad-templates kicad-packages3d xvfb xdotool openbox dbus-x11 at-spi2-core x11-apps x11-utils; then
+              "kicad=${KICAD_DEB_VERSION}" kicad-symbols kicad-footprints kicad-templates kicad-packages3d; then
               break
             fi
             if [ "$attempt" -eq 3 ]; then
@@ -55,39 +55,19 @@ jobs:
           python3 scripts/cad/generate_stereo_phono_input.py
           test -s hardware/phono_input/stereo_phono_input-cache.lib
           grep -q '^DEF TAF_LL1941_10PIN ' hardware/phono_input/stereo_phono_input-cache.lib
-      - name: Convert legacy schematic using Eeschema
+      - name: Convert legacy schematic with kicad-cli
         run: |
           set -euo pipefail
-          mkdir -p "$RUNNER_TEMP/kicad-ci-bin"
-          printf '#!/bin/sh\nexit 0\n' > "$RUNNER_TEMP/kicad-ci-bin/xdg-open"
-          chmod +x "$RUNNER_TEMP/kicad-ci-bin/xdg-open"
-          export PATH="$RUNNER_TEMP/kicad-ci-bin:$PATH"
-          export BROWSER=/bin/true
-          # Seed an isolated KiCad 10 profile and stock library tables.  The
-          # converter explicitly advances the multi-page setup wizard if KiCad
-          # still requests first-run initialization.
-          export KICAD_CONFIG_HOME="$RUNNER_TEMP/kicad-config"
-          settings_dir="$KICAD_CONFIG_HOME/10.0"
-          mkdir -p "$settings_dir"
-          printf '{}\n' > "$settings_dir/kicad_common.json"
-          test -s /usr/share/kicad/template/sym-lib-table
-          test -s /usr/share/kicad/template/fp-lib-table
-          cp /usr/share/kicad/template/sym-lib-table "$settings_dir/sym-lib-table"
-          cp /usr/share/kicad/template/fp-lib-table "$settings_dir/fp-lib-table"
-          test -s "$settings_dir/kicad_common.json"
-          test -s "$settings_dir/sym-lib-table"
-          test -s "$settings_dir/fp-lib-table"
-          command -v xdg-open
-          test "$(command -v xdg-open)" = "$RUNNER_TEMP/kicad-ci-bin/xdg-open"
-          xdg-open https://example.invalid/ci-browser-suppression-check
-          echo "KICAD_CONFIG_HOME=$KICAD_CONFIG_HOME"
-          echo "Expected settings directory: $settings_dir"
-          find "$KICAD_CONFIG_HOME" -maxdepth 3 -type f -printf '%p %s bytes\\n' | sort
-          # Force Mesa software rendering in the virtual X server to avoid
-          # headless GL driver/context failures in KiCad's wxWidgets windows.
-          export LIBGL_ALWAYS_SOFTWARE=1
-          export MESA_LOADER_DRIVER_OVERRIDE=llvmpipe
-          xvfb-run -a -s '-screen 0 1600x1200x24 +extension GLX +render -noreset' dbus-run-session -- bash -c 'openbox >/tmp/openbox.log 2>&1 & sleep 2; NO_AT_BRIDGE=1 python3 scripts/cad/upgrade_legacy_schematic.py hardware/phono_input/stereo_phono_input.sch'
+          work="$RUNNER_TEMP/sch-upgrade"
+          rm -rf "$work"
+          mkdir -p "$work"
+          # Work on a copy: the original legacy files stay untouched.
+          cp -r hardware/phono_input/. "$work/"
+          kicad-cli sch upgrade --force "$work/stereo_phono_input.sch"
+          out="$(find "$work" -maxdepth 1 -name 'stereo_phono_input.kicad_sch' -print -quit)"
+          test -n "$out"
+          grep -q '(kicad_sch' "$out"
+          cp "$out" hardware/phono_input/stereo_phono_input.kicad_sch
           test -s hardware/phono_input/stereo_phono_input.kicad_sch
       - name: Convert project symbol library to native format
         run: |
@@ -120,7 +100,4 @@ jobs:
             hardware/phono_input/TAF.lib
             hardware/phono_input/TAF.kicad_sym
             hardware/phono_input/stereo_phono_input-cache.lib
-            hardware/phono_input/stereo_phono_input.eeschema-conversion.log
-            hardware/phono_input/eeschema-debug.xwd
-            hardware/phono_input/eeschema-file-trace*
           if-no-files-found: warn

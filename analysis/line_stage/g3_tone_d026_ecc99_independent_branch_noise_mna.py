@@ -220,7 +220,7 @@ def main():
         print(f"  tone resistor RSS: {tone_res*1e6:.5f} uV A")
         print(f"  D-026 resistor RSS: {d026_res*1e6:.5f} uV A")
         print(f"  ECC99 output resistor RSS: {ecc99_res*1e6:.5f} uV A")
-        for label, sigma, k in ECC99_NOISE_CASES.items():
+        for label, (sigma, k) in ECC99_NOISE_CASES.items():
             tu_u, tu_a = tube_noise(scenario, sigma, k)
             d026_tube = np.linalg.norm(tu_a[:3])
             ecc99_tube = np.linalg.norm(tu_a[3:])

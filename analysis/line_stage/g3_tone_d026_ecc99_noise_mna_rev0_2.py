@@ -30,7 +30,19 @@ ECC99_NOISE_CASES = {
 
 
 def a_weight_power(f):
-    return ac.a_weight_power(f)
+    f = np.asarray(f, dtype=float)
+    f2 = f*f
+    ra = (12194.0**2 * f2**2) / (
+        (f2+20.6**2) * np.sqrt((f2+107.7**2)*(f2+737.9**2))
+        * (f2+12194.0**2)
+    )
+    f1 = 1000.0
+    f12 = f1*f1
+    ra1k = (12194.0**2 * f12**2) / (
+        (f12+20.6**2) * np.sqrt((f12+107.7**2)*(f12+737.9**2))
+        * (f12+12194.0**2)
+    )
+    return (ra/ra1k)**2
 
 
 def integrate_psd(frequencies, psd):
@@ -204,7 +216,7 @@ def main():
         print(f"  D-026 resistor RSS: {d026_res*1e6:.5f} uV A")
         print(f"  ECC99 output-stage resistor RSS: {ecc99_res*1e6:.5f} uV A")
         print(f"  D-026 tube RSS: {np.linalg.norm(tube_noise(scenario, 1.0, 3.8e-14)[1][:3])*1e6:.5f} uV A")
-        for label, sigma, k in ECC99_NOISE_CASES.items():
+        for label, (sigma, k) in ECC99_NOISE_CASES.items():
             tu_u, tu_a = tube_noise(scenario, sigma, k)
             d026_tube = np.linalg.norm(tu_a[:3])
             ecc99_tube = np.linalg.norm(tu_a[3:])

@@ -2,7 +2,7 @@
 <export version="E">
   <design>
     <source>/home/runner/work/tube-amp-forge/tube-amp-forge/hardware/psu/psu.kicad_sch</source>
-    <date>2026-12-05T05:53:58</date>
+    <date>2026-12-05T05:56:54</date>
     <tool>Eeschema 10.0.8-10.0.8~ubuntu24.04.1</tool>
     <sheet number="1" name="/" tstamps="/">
       <title_block>
@@ -494,7 +494,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="CONN_3_910810" description=""/>
+      <libsource lib="TAF" part="CONN_3_176149" description=""/>
       <property name="Sheetname" value="psu"/>
       <property name="Sheetfile" value="psu.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -517,7 +517,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="CONN_2_114669" description=""/>
+      <libsource lib="TAF" part="CONN_2_667778" description=""/>
       <property name="Sheetname" value="psu"/>
       <property name="Sheetfile" value="psu.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -539,7 +539,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="CONN_2_114669" description=""/>
+      <libsource lib="TAF" part="CONN_2_667778" description=""/>
       <property name="Sheetname" value="psu"/>
       <property name="Sheetfile" value="psu.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -561,7 +561,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="CONN_2_114669" description=""/>
+      <libsource lib="TAF" part="CONN_2_667778" description=""/>
       <property name="Sheetname" value="psu"/>
       <property name="Sheetfile" value="psu.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -583,7 +583,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="CONN_2_114669" description=""/>
+      <libsource lib="TAF" part="CONN_2_667778" description=""/>
       <property name="Sheetname" value="psu"/>
       <property name="Sheetfile" value="psu.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -605,7 +605,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="CONN_9_117626" description=""/>
+      <libsource lib="TAF" part="CONN_9_67484" description=""/>
       <property name="Sheetname" value="psu"/>
       <property name="Sheetfile" value="psu.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -634,7 +634,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="Q_3_789758" description=""/>
+      <libsource lib="TAF" part="Q_3_28566" description=""/>
       <property name="Sheetname" value="psu"/>
       <property name="Sheetfile" value="psu.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -657,7 +657,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="Q_3_789758" description=""/>
+      <libsource lib="TAF" part="Q_3_28566" description=""/>
       <property name="Sheetname" value="psu"/>
       <property name="Sheetfile" value="psu.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -1142,7 +1142,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="Q_3_672801" description=""/>
+      <libsource lib="TAF" part="Q_3_264271" description=""/>
       <property name="Sheetname" value="psu"/>
       <property name="Sheetfile" value="psu.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -1165,7 +1165,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="Q_3_672801" description=""/>
+      <libsource lib="TAF" part="Q_3_264271" description=""/>
       <property name="Sheetname" value="psu"/>
       <property name="Sheetfile" value="psu.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -1188,7 +1188,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="TUBE8_8_508480" description=""/>
+      <libsource lib="TAF" part="TUBE8_8_419290" description=""/>
       <property name="Sheetname" value="psu"/>
       <property name="Sheetfile" value="psu.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -1223,10 +1223,10 @@
         <pin num="2" name="2" type="passive"/>
       </pins>
     </libpart>
-    <libpart lib="TAF" part="CONN_2_114669">
+    <libpart lib="TAF" part="CONN_2_667778">
       <fields>
         <field name="Reference">J</field>
-        <field name="Value">CONN_2_114669</field>
+        <field name="Value">CONN_2_667778</field>
         <field name="Footprint">TAF:TERM_2_P5.08</field>
         <field name="Datasheet"/>
         <field name="Description"/>
@@ -1236,10 +1236,10 @@
         <pin num="2" name="2" type="passive"/>
       </pins>
     </libpart>
-    <libpart lib="TAF" part="CONN_3_910810">
+    <libpart lib="TAF" part="CONN_3_176149">
       <fields>
         <field name="Reference">J</field>
-        <field name="Value">CONN_3_910810</field>
+        <field name="Value">CONN_3_176149</field>
         <field name="Footprint">TAF:TERM_3_P7.62</field>
         <field name="Datasheet"/>
         <field name="Description"/>
@@ -1250,10 +1250,10 @@
         <pin num="3" name="3" type="passive"/>
       </pins>
     </libpart>
-    <libpart lib="TAF" part="CONN_9_117626">
+    <libpart lib="TAF" part="CONN_9_67484">
       <fields>
         <field name="Reference">J</field>
-        <field name="Value">CONN_9_117626</field>
+        <field name="Value">CONN_9_67484</field>
         <field name="Footprint">TAF:TERM_9_P5.08</field>
         <field name="Datasheet"/>
         <field name="Description"/>
@@ -1283,10 +1283,10 @@
         <pin num="2" name="2" type="passive"/>
       </pins>
     </libpart>
-    <libpart lib="TAF" part="Q_3_672801">
+    <libpart lib="TAF" part="Q_3_264271">
       <fields>
         <field name="Reference">Q</field>
-        <field name="Value">Q_3_672801</field>
+        <field name="Value">Q_3_264271</field>
         <field name="Footprint">TAF:TO220_V</field>
         <field name="Datasheet"/>
         <field name="Description"/>
@@ -1297,10 +1297,10 @@
         <pin num="3" name="IN" type="passive"/>
       </pins>
     </libpart>
-    <libpart lib="TAF" part="Q_3_789758">
+    <libpart lib="TAF" part="Q_3_28566">
       <fields>
         <field name="Reference">Q</field>
-        <field name="Value">Q_3_789758</field>
+        <field name="Value">Q_3_28566</field>
         <field name="Footprint">TAF:TO220_V</field>
         <field name="Datasheet"/>
         <field name="Description"/>
@@ -1324,10 +1324,10 @@
         <pin num="2" name="2" type="passive"/>
       </pins>
     </libpart>
-    <libpart lib="TAF" part="TUBE8_8_508480">
+    <libpart lib="TAF" part="TUBE8_8_419290">
       <fields>
         <field name="Reference">V</field>
-        <field name="Value">TUBE8_8_508480</field>
+        <field name="Value">TUBE8_8_419290</field>
         <field name="Footprint">TAF:OCTAL8</field>
         <field name="Datasheet"/>
         <field name="Description"/>

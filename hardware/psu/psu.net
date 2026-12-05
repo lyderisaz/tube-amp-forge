@@ -1,0 +1,1548 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>/home/runner/work/tube-amp-forge/tube-amp-forge/hardware/psu/psu.kicad_sch</source>
+    <date>2026-12-05T05:56:23</date>
+    <tool>Eeschema 10.0.8-10.0.8~ubuntu24.04.1</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>Power supply: GZ34S raw B+, 250 V/180 V MOSFET regulators, -150 V, 12 V, phono DC heater</title>
+        <company>Tube Amp Forge</company>
+        <rev>1.0</rev>
+        <date>2026-12-05</date>
+        <source>psu.kicad_sch</source>
+        <comment number="1" value="Generated from scripts/cad/forge board data; values follow docs/DESIGN_BOOK_v1.0.md"/>
+        <comment number="2" value="Not reviewed for manufacture; placeholder footprints are named PLACEHOLDER in the PCB"/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="C1">
+      <value>47u</value>
+      <footprint>TAF:CAP_P10_D18</footprint>
+      <fields>
+        <field name="Footprint">TAF:CAP_P10_D18</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="CP" description=""/>
+      <property name="Sheetname" value="psu"/>
+      <property name="Sheetfile" value="psu.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a219ba64-df5d-5668-9b2c-1f3c4387fb41</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C2">
+      <value>470u</value>
+      <footprint>TAF:CAP_P10_D25</footprint>
+      <fields>
+        <field name="Footprint">TAF:CAP_P10_D25</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="CP" description=""/>
+      <property name="Sheetname" value="psu"/>
+      <property name="Sheetfile" value="psu.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9601baea-019e-5cd8-be86-34f4214c9fa0</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C3">
+      <value>47u</value>
+      <footprint>TAF:CAP_P7.5</footprint>
+      <fields>
+        <field name="Footprint">TAF:CAP_P7.5</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="CP" description=""/>
+      <property name="Sheetname" value="psu"/>
+      <property name="Sheetfile" value="psu.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0fbd6bf6-cf9e-5148-b941-1d4ed681d82f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C4">
+      <value>47u</value>
+      <footprint>TAF:CAP_P7.5</footprint>
+      <fields>
+        <field name="Footprint">TAF:CAP_P7.5</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="CP" description=""/>
+      <property name="Sheetname" value="psu"/>
+      <property name="Sheetfile" value="psu.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>30627d07-a50a-5435-9a3c-0d85a29c0667</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C5">
+      <value>100u</value>
+      <footprint>TAF:CAP_P7.5</footprint>
+      <fields>
+        <field name="Footprint">TAF:CAP_P7.5</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="CP" description=""/>
+      <property name="Sheetname" value="psu"/>
+      <property name="Sheetfile" value="psu.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6343eb8a-6b96-5013-b934-6f0cffc0b4ec</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C6">
+      <value>1000u</value>
+      <footprint>TAF:CAP_P7.5_D13</footprint>
+      <fields>
+        <field name="Footprint">TAF:CAP_P7.5_D13</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="CP" description=""/>
+      <property name="Sheetname" value="psu"/>
+      <property name="Sheetfile" value="psu.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4fb82fce-8aed-5e3b-a26e-a533aa50c972</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C7">
+      <value>100u</value>
+      <footprint>TAF:CAP_P5.08</footprint>
+      <fields>
+        <field name="Footprint">TAF:CAP_P5.08</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="CP" description=""/>
+      <property name="Sheetname" value="psu"/>
+      <property name="Sheetfile" value="psu.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>305b7d91-b94f-524b-ac2c-857ce3c364fb</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C8">
+      <value>4700u</value>
+      <footprint>TAF:CAP_P7.5_D16</footprint>
+      <fields>
+        <field name="Footprint">TAF:CAP_P7.5_D16</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="CP" description=""/>
+      <property name="Sheetname" value="psu"/>
+      <property name="Sheetfile" value="psu.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>fba99b7d-1a2b-58a0-be7b-656cd996303f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Ci1">
+      <value>470u</value>
+      <footprint>TAF:CAP_P7.5_D16</footprint>
+      <fields>
+        <field name="Footprint">TAF:CAP_P7.5_D16</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="CP" description=""/>
+      <property name="Sheetname" value="psu"/>
+      <property name="Sheetfile" value="psu.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>575eeb05-2cdd-5e94-8a46-d19dd6b99698</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Cr1">
+      <value>10u</value>
+      <footprint>TAF:CAP_P5.08</footprint>
+      <fields>
+        <field name="Footprint">TAF:CAP_P5.08</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="CP" description=""/>
+      <property name="Sheetname" value="psu"/>
+      <property name="Sheetfile" value="psu.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0874042f-4a0c-56bc-8ede-0693badea486</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Cr2">
+      <value>10u</value>
+      <footprint>TAF:CAP_P5.08</footprint>
+      <fields>
+        <field name="Footprint">TAF:CAP_P5.08</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="CP" description=""/>
+      <property name="Sheetname" value="psu"/>
+      <property name="Sheetfile" value="psu.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5863ca54-f51f-5398-8e88-73299170dafa</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Cz1">
+      <value>1u</value>
+      <footprint>TAF:CAP_P7.5</footprint>
+      <fields>
+        <field name="Footprint">TAF:CAP_P7.5</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="C" description=""/>
+      <property name="Sheetname" value="psu"/>
+      <property name="Sheetfile" value="psu.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9d9bef3e-44d7-5e3d-8c5e-25c168f4539e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Cz2">
+      <value>1u</value>
+      <footprint>TAF:CAP_P7.5</footprint>
+      <fields>
+        <field name="Footprint">TAF:CAP_P7.5</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="C" description=""/>
+      <property name="Sheetname" value="psu"/>
+      <property name="Sheetfile" value="psu.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ffd79a7d-89d3-57f1-9c17-1038dc717406</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D1">
+      <value>1N4007</value>
+      <footprint>TAF:AXIAL_P10.16</footprint>
+      <fields>
+        <field name="Footprint">TAF:AXIAL_P10.16</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="R" description=""/>
+      <property name="Sheetname" value="psu"/>
+      <property name="Sheetfile" value="psu.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ad82368c-be48-5974-ad69-174d3b83e2df</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D2">
+      <value>1N4007</value>
+      <footprint>TAF:AXIAL_P10.16</footprint>
+      <fields>
+        <field name="Footprint">TAF:AXIAL_P10.16</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="R" description=""/>
+      <property name="Sheetname" value="psu"/>
+      <property name="Sheetfile" value="psu.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6d13d8fa-73d9-5d9a-ba2b-891d21be263c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D3">
+      <value>1N4007</value>
+      <footprint>TAF:AXIAL_P10.16</footprint>
+      <fields>
+        <field name="Footprint">TAF:AXIAL_P10.16</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="R" description=""/>
+      <property name="Sheetname" value="psu"/>
+      <property name="Sheetfile" value="psu.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>94ff7017-8121-5ef9-ad4f-56edc74f668f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D4">
+      <value>1N4007</value>
+      <footprint>TAF:AXIAL_P10.16</footprint>
+      <fields>
+        <field name="Footprint">TAF:AXIAL_P10.16</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="R" description=""/>
+      <property name="Sheetname" value="psu"/>
+      <property name="Sheetfile" value="psu.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>bbe024dc-d40a-5706-99e0-ad53f96ecda1</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D5">
+      <value>1N4007</value>
+      <footprint>TAF:AXIAL_P10.16</footprint>
+      <fields>
+        <field name="Footprint">TAF:AXIAL_P10.16</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="R" description=""/>
+      <property name="Sheetname" value="psu"/>
+      <property name="Sheetfile" value="psu.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>174628bd-b9f8-5d46-9aca-d0c79c01f4cb</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D6">
+      <value>1N4007</value>
+      <footprint>TAF:AXIAL_P10.16</footprint>
+      <fields>
+        <field name="Footprint">TAF:AXIAL_P10.16</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="R" description=""/>
+      <property name="Sheetname" value="psu"/>
+      <property name="Sheetfile" value="psu.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>64c6c554-2c90-550a-8905-8d3f9f1808a6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D7">
+      <value>1N4007</value>
+      <footprint>TAF:AXIAL_P10.16</footprint>
+      <fields>
+        <field name="Footprint">TAF:AXIAL_P10.16</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="R" description=""/>
+      <property name="Sheetname" value="psu"/>
+      <property name="Sheetfile" value="psu.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ad1553bc-e58c-5b76-8a7f-9ab115b0b30e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D8">
+      <value>1N4007</value>
+      <footprint>TAF:AXIAL_P10.16</footprint>
+      <fields>
+        <field name="Footprint">TAF:AXIAL_P10.16</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="R" description=""/>
+      <property name="Sheetname" value="psu"/>
+      <property name="Sheetfile" value="psu.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5f6f41bb-eca2-5e57-9567-e1bae3074347</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J1">
+      <value>3-pin</value>
+      <footprint>TAF:TERM_3_P7.62</footprint>
+      <fields>
+        <field name="Footprint">TAF:TERM_3_P7.62</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="CONN_3_135381" description=""/>
+      <property name="Sheetname" value="psu"/>
+      <property name="Sheetfile" value="psu.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>14acbe7d-f57c-5d0a-b1af-b74f9024ee46</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J2">
+      <value>2-pin</value>
+      <footprint>TAF:TERM_2_P5.08</footprint>
+      <fields>
+        <field name="Footprint">TAF:TERM_2_P5.08</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="CONN_2_365184" description=""/>
+      <property name="Sheetname" value="psu"/>
+      <property name="Sheetfile" value="psu.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8fd659a3-89b7-526e-82a8-ef9270a87e2f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J3">
+      <value>2-pin</value>
+      <footprint>TAF:TERM_2_P5.08</footprint>
+      <fields>
+        <field name="Footprint">TAF:TERM_2_P5.08</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="CONN_2_365184" description=""/>
+      <property name="Sheetname" value="psu"/>
+      <property name="Sheetfile" value="psu.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3bc093a8-82ce-5964-a9c3-4af7d3db691a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J4">
+      <value>2-pin</value>
+      <footprint>TAF:TERM_2_P5.08</footprint>
+      <fields>
+        <field name="Footprint">TAF:TERM_2_P5.08</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="CONN_2_365184" description=""/>
+      <property name="Sheetname" value="psu"/>
+      <property name="Sheetfile" value="psu.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d8b834ae-b9c8-52b7-9af7-fdf096965580</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J5">
+      <value>2-pin</value>
+      <footprint>TAF:TERM_2_P5.08</footprint>
+      <fields>
+        <field name="Footprint">TAF:TERM_2_P5.08</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="CONN_2_365184" description=""/>
+      <property name="Sheetname" value="psu"/>
+      <property name="Sheetfile" value="psu.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>672d3586-118e-5d7e-adbd-30f97d972d23</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J6">
+      <value>9-pin</value>
+      <footprint>TAF:TERM_9_P5.08</footprint>
+      <fields>
+        <field name="Footprint">TAF:TERM_9_P5.08</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="CONN_9_801841" description=""/>
+      <property name="Sheetname" value="psu"/>
+      <property name="Sheetfile" value="psu.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>95a10f96-c126-5f55-947b-4ea8d66f8273</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="9"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Q1">
+      <value>IRF830 type, 500 V, heatsink</value>
+      <footprint>TAF:TO220_V</footprint>
+      <fields>
+        <field name="Footprint">TAF:TO220_V</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="Q_3_523326" description=""/>
+      <property name="Sheetname" value="psu"/>
+      <property name="Sheetfile" value="psu.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>bd8ccc9f-7cd3-59b2-895f-99589dd2461e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Q2">
+      <value>IRF830 type, heatsink</value>
+      <footprint>TAF:TO220_V</footprint>
+      <fields>
+        <field name="Footprint">TAF:TO220_V</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="Q_3_523326" description=""/>
+      <property name="Sheetname" value="psu"/>
+      <property name="Sheetfile" value="psu.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0a4cd284-de66-507f-8b62-c81b88f91c82</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R1">
+      <value>150</value>
+      <footprint>TAF:AXIAL_P20.32</footprint>
+      <fields>
+        <field name="Footprint">TAF:AXIAL_P20.32</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="R" description=""/>
+      <property name="Sheetname" value="psu"/>
+      <property name="Sheetfile" value="psu.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>55638c44-e019-59db-97a8-51fcf0e96d47</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Rbl1">
+      <value>68k</value>
+      <footprint>TAF:AXIAL_P20.32</footprint>
+      <fields>
+        <field name="Footprint">TAF:AXIAL_P20.32</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="R" description=""/>
+      <property name="Sheetname" value="psu"/>
+      <property name="Sheetfile" value="psu.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5b039700-6be5-530a-86af-80ab98e97ae2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Rbl2">
+      <value>68k</value>
+      <footprint>TAF:AXIAL_P20.32</footprint>
+      <fields>
+        <field name="Footprint">TAF:AXIAL_P20.32</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="R" description=""/>
+      <property name="Sheetname" value="psu"/>
+      <property name="Sheetfile" value="psu.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0123a821-04c9-5bb8-8b84-e1752dfbf86f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Rh1">
+      <value>240</value>
+      <footprint>TAF:AXIAL_P10.16</footprint>
+      <fields>
+        <field name="Footprint">TAF:AXIAL_P10.16</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="R" description=""/>
+      <property name="Sheetname" value="psu"/>
+      <property name="Sheetfile" value="psu.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ced6e82d-f0f2-5bd4-b18b-4fcc7ab26ac7</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Rh2">
+      <value>1.0k</value>
+      <footprint>TAF:AXIAL_P10.16</footprint>
+      <fields>
+        <field name="Footprint">TAF:AXIAL_P10.16</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="R" description=""/>
+      <property name="Sheetname" value="psu"/>
+      <property name="Sheetfile" value="psu.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>68789086-2491-5e01-b32e-d54e2bae2d91</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Rh3">
+      <value>0</value>
+      <footprint>TAF:AXIAL_P10.16</footprint>
+      <fields>
+        <field name="Footprint">TAF:AXIAL_P10.16</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="R" description=""/>
+      <property name="Sheetname" value="psu"/>
+      <property name="Sheetfile" value="psu.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>90cca950-8ec1-5404-b45c-a4f847ae7d75</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Ri1">
+      <value>1k</value>
+      <footprint>TAF:AXIAL_P10.16</footprint>
+      <fields>
+        <field name="Footprint">TAF:AXIAL_P10.16</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="R" description=""/>
+      <property name="Sheetname" value="psu"/>
+      <property name="Sheetfile" value="psu.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>72c07c05-9288-5b74-8f44-5340f51f5b69</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Rjump">
+      <value>0</value>
+      <footprint>TAF:AXIAL_P10.16</footprint>
+      <fields>
+        <field name="Footprint">TAF:AXIAL_P10.16</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="R" description=""/>
+      <property name="Sheetname" value="psu"/>
+      <property name="Sheetfile" value="psu.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1db88814-7b39-5337-970d-e848b6977fff</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Rl1">
+      <value>820k</value>
+      <footprint>TAF:AXIAL_P10.16</footprint>
+      <fields>
+        <field name="Footprint">TAF:AXIAL_P10.16</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="R" description=""/>
+      <property name="Sheetname" value="psu"/>
+      <property name="Sheetfile" value="psu.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e8271110-f2a1-56f4-8826-0618bb92bba5</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Rl2">
+      <value>820k</value>
+      <footprint>TAF:AXIAL_P10.16</footprint>
+      <fields>
+        <field name="Footprint">TAF:AXIAL_P10.16</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="R" description=""/>
+      <property name="Sheetname" value="psu"/>
+      <property name="Sheetfile" value="psu.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>bb2c51d9-1e3a-5330-a4e4-5cfbcc5ee8a8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Rneg">
+      <value>1.5Meg</value>
+      <footprint>TAF:AXIAL_P10.16</footprint>
+      <fields>
+        <field name="Footprint">TAF:AXIAL_P10.16</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="R" description=""/>
+      <property name="Sheetname" value="psu"/>
+      <property name="Sheetfile" value="psu.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c8f4f6fa-9cac-589c-91b8-a22031d2484d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Rr1a">
+      <value>100k</value>
+      <footprint>TAF:AXIAL_P10.16</footprint>
+      <fields>
+        <field name="Footprint">TAF:AXIAL_P10.16</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="R" description=""/>
+      <property name="Sheetname" value="psu"/>
+      <property name="Sheetfile" value="psu.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8ca59fc1-f2f3-5837-84d9-25bb02ceb1c9</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Rr1b">
+      <value>47k</value>
+      <footprint>TAF:AXIAL_P10.16</footprint>
+      <fields>
+        <field name="Footprint">TAF:AXIAL_P10.16</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="R" description=""/>
+      <property name="Sheetname" value="psu"/>
+      <property name="Sheetfile" value="psu.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1d020e8b-395a-52f3-ab99-a8446b7a55ff</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Rr2a">
+      <value>100k</value>
+      <footprint>TAF:AXIAL_P10.16</footprint>
+      <fields>
+        <field name="Footprint">TAF:AXIAL_P10.16</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="R" description=""/>
+      <property name="Sheetname" value="psu"/>
+      <property name="Sheetfile" value="psu.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1968c3f7-cfc1-5f07-b2fb-9fb92a5f6342</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Rr2b">
+      <value>63k</value>
+      <footprint>TAF:AXIAL_P10.16</footprint>
+      <fields>
+        <field name="Footprint">TAF:AXIAL_P10.16</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="R" description=""/>
+      <property name="Sheetname" value="psu"/>
+      <property name="Sheetfile" value="psu.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>afa1f608-d9e7-5a6c-9d39-e35cf72888d8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Rz1">
+      <value>47k</value>
+      <footprint>TAF:AXIAL_P15.24</footprint>
+      <fields>
+        <field name="Footprint">TAF:AXIAL_P15.24</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="R" description=""/>
+      <property name="Sheetname" value="psu"/>
+      <property name="Sheetfile" value="psu.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>26a36df1-c5b4-5e6e-b27f-23abc7b93cb8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Rz1b">
+      <value>1Meg</value>
+      <footprint>TAF:AXIAL_P10.16</footprint>
+      <fields>
+        <field name="Footprint">TAF:AXIAL_P10.16</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="R" description=""/>
+      <property name="Sheetname" value="psu"/>
+      <property name="Sheetfile" value="psu.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>efc188e4-4dae-5975-a3d3-c8276313f1af</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Rz2">
+      <value>47k</value>
+      <footprint>TAF:AXIAL_P15.24</footprint>
+      <fields>
+        <field name="Footprint">TAF:AXIAL_P15.24</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="R" description=""/>
+      <property name="Sheetname" value="psu"/>
+      <property name="Sheetfile" value="psu.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>098d8d3a-5b8e-5f8c-8fc3-9289228a0763</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Rzs">
+      <value>1k</value>
+      <footprint>TAF:AXIAL_P10.16</footprint>
+      <fields>
+        <field name="Footprint">TAF:AXIAL_P10.16</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="R" description=""/>
+      <property name="Sheetname" value="psu"/>
+      <property name="Sheetfile" value="psu.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6aa9732a-3b3e-5513-abeb-c52dbc9bd1d4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Rzs2">
+      <value>1k</value>
+      <footprint>TAF:AXIAL_P10.16</footprint>
+      <fields>
+        <field name="Footprint">TAF:AXIAL_P10.16</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="R" description=""/>
+      <property name="Sheetname" value="psu"/>
+      <property name="Sheetfile" value="psu.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>bce5535f-241c-5248-81bc-c505f20b2a89</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Rzz">
+      <value>56k</value>
+      <footprint>TAF:AXIAL_P10.16</footprint>
+      <fields>
+        <field name="Footprint">TAF:AXIAL_P10.16</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="R" description=""/>
+      <property name="Sheetname" value="psu"/>
+      <property name="Sheetfile" value="psu.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>938674b3-4c50-582e-940d-94053fb51a7e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U1">
+      <value>L7812 type</value>
+      <footprint>TAF:TO220_V</footprint>
+      <fields>
+        <field name="Footprint">TAF:TO220_V</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="Q_3_959295" description=""/>
+      <property name="Sheetname" value="psu"/>
+      <property name="Sheetfile" value="psu.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5e0f9dd4-9ef3-59a9-af5c-daa36392902f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U2">
+      <value>LM338 type low-dropout, heatsink</value>
+      <footprint>TAF:TO220_V</footprint>
+      <fields>
+        <field name="Footprint">TAF:TO220_V</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="Q_3_959295" description=""/>
+      <property name="Sheetname" value="psu"/>
+      <property name="Sheetfile" value="psu.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e6cbb01a-7886-5ac3-b524-470dac8b8483</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="V1">
+      <value>JJ GZ34S</value>
+      <footprint>TAF:OCTAL8</footprint>
+      <fields>
+        <field name="Footprint">TAF:OCTAL8</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="TUBE8_8_615056" description=""/>
+      <property name="Sheetname" value="psu"/>
+      <property name="Sheetfile" value="psu.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b330f8ec-e715-5cf6-9268-0ad3b435304c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="TAF" part="C">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">C</field>
+        <field name="Footprint">TAF:CAP_P7.5</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="TAF" part="CONN_2_365184">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">CONN_2_365184</field>
+        <field name="Footprint">TAF:TERM_2_P5.08</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="TAF" part="CONN_3_135381">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">CONN_3_135381</field>
+        <field name="Footprint">TAF:TERM_3_P7.62</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+        <pin num="3" name="3" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="TAF" part="CONN_9_801841">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">CONN_9_801841</field>
+        <field name="Footprint">TAF:TERM_9_P5.08</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+        <pin num="3" name="3" type="passive"/>
+        <pin num="4" name="4" type="passive"/>
+        <pin num="5" name="5" type="passive"/>
+        <pin num="6" name="6" type="passive"/>
+        <pin num="7" name="7" type="passive"/>
+        <pin num="8" name="8" type="passive"/>
+        <pin num="9" name="9" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="TAF" part="CP">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">CP</field>
+        <field name="Footprint">TAF:CAP_P10_D18</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="TAF" part="Q_3_523326">
+      <fields>
+        <field name="Reference">Q</field>
+        <field name="Value">Q_3_523326</field>
+        <field name="Footprint">TAF:TO220_V</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="G" type="passive"/>
+        <pin num="2" name="D" type="passive"/>
+        <pin num="3" name="S" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="TAF" part="Q_3_959295">
+      <fields>
+        <field name="Reference">Q</field>
+        <field name="Value">Q_3_959295</field>
+        <field name="Footprint">TAF:TO220_V</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="ADJ" type="passive"/>
+        <pin num="2" name="OUT" type="passive"/>
+        <pin num="3" name="IN" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="TAF" part="R">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">R</field>
+        <field name="Footprint">TAF:AXIAL_P10.16</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="TAF" part="TUBE8_8_615056">
+      <fields>
+        <field name="Reference">V</field>
+        <field name="Value">TUBE8_8_615056</field>
+        <field name="Footprint">TAF:OCTAL8</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="P1" type="passive"/>
+        <pin num="2" name="P2" type="passive"/>
+        <pin num="3" name="P3" type="passive"/>
+        <pin num="4" name="P4" type="passive"/>
+        <pin num="5" name="P5" type="passive"/>
+        <pin num="6" name="P6" type="passive"/>
+        <pin num="7" name="P7" type="passive"/>
+        <pin num="8" name="P8" type="passive"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="TAF">
+      <uri>${KIPRJMOD}/TAF.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="/+12V" class="Default">
+      <node ref="C7" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="J6" pin="6" pinfunction="6_6" pintype="passive"/>
+      <node ref="U1" pin="2" pinfunction="OUT_2" pintype="passive"/>
+    </net>
+    <net code="2" name="/GND" class="Default">
+      <node ref="C1" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C2" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C3" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C4" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C6" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C7" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C8" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="Ci1" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="Cr1" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="Cr2" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="Cz1" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="Cz2" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="D3" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="D4" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="J6" pin="7" pinfunction="7_7" pintype="passive"/>
+      <node ref="Rbl1" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="Rbl2" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="Rh2" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="Rh3" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="Rl1" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="Rl2" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="Rneg" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="Rr1b" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="Rr2b" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="Rzs" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="Rzs2" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U1" pin="1" pinfunction="ADJ_1" pintype="passive"/>
+    </net>
+    <net code="3" name="/H8RAW" class="Default">
+      <node ref="C8" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="D7" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="D8" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U2" pin="3" pinfunction="IN_3" pintype="passive"/>
+    </net>
+    <net code="4" name="/HADJ" class="Default">
+      <node ref="Rh1" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="Rh2" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U2" pin="1" pinfunction="ADJ_1" pintype="passive"/>
+    </net>
+    <net code="5" name="/HEAT8_A" class="Default">
+      <node ref="D7" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="J5" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="6" name="/HEAT8_B" class="Default">
+      <node ref="D8" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="J5" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="7" name="/HEATDC_N" class="Default">
+      <node ref="J6" pin="9" pinfunction="9_9" pintype="passive"/>
+      <node ref="Rh3" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="8" name="/HEATDC_P" class="Default">
+      <node ref="J6" pin="8" pinfunction="8_8" pintype="passive"/>
+      <node ref="Rh1" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U2" pin="2" pinfunction="OUT_2" pintype="passive"/>
+    </net>
+    <net code="9" name="/HV180" class="HV0.8">
+      <node ref="C4" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="J6" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="Q2" pin="3" pinfunction="S_3" pintype="passive"/>
+      <node ref="Rl2" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="10" name="/HV250" class="HV0.8">
+      <node ref="C3" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="J6" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="Q1" pin="3" pinfunction="S_3" pintype="passive"/>
+      <node ref="Q2" pin="2" pinfunction="D_2" pintype="passive"/>
+      <node ref="Ri1" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="Rl1" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="Rr1a" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="Rr2a" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="Rz2" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="11" name="/HV250_PH" class="HV0.8">
+      <node ref="Ci1" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="Ri1" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="12" name="/HVAC_A" class="HV1.5">
+      <node ref="J1" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="V1" pin="4" pinfunction="P4_4" pintype="passive"/>
+    </net>
+    <net code="13" name="/HVAC_B" class="HV1.5">
+      <node ref="J1" pin="3" pinfunction="3_3" pintype="passive"/>
+      <node ref="V1" pin="6" pinfunction="P6_6" pintype="passive"/>
+    </net>
+    <net code="14" name="/HVAC_CT" class="HV1.5">
+      <node ref="J1" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="15" name="/HVRAW" class="HV1.5">
+      <node ref="C1" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R1" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="Rbl1" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="Rjump" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="16" name="/HVX" class="HV0.8">
+      <node ref="C2" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="Q1" pin="2" pinfunction="D_2" pintype="passive"/>
+      <node ref="R1" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="Rbl2" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="Rz1" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="17" name="/NEGAC_A" class="HV0.8">
+      <node ref="D1" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="D3" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="J3" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="18" name="/NEGAC_B" class="HV0.8">
+      <node ref="D2" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="D4" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="J3" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="19" name="/NEGRAW" class="HV0.8">
+      <node ref="C5" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="D1" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="D2" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="20" name="/RECT_H1" class="Default">
+      <node ref="J2" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="V1" pin="2" pinfunction="P2_2" pintype="passive"/>
+    </net>
+    <net code="21" name="/RECT_H2" class="Default">
+      <node ref="J2" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="Rjump" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="V1" pin="8" pinfunction="P8_8" pintype="passive"/>
+    </net>
+    <net code="22" name="/REF1" class="Default">
+      <node ref="Cr1" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="J6" pin="3" pinfunction="3_3" pintype="passive"/>
+      <node ref="Rr1a" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="Rr1b" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="23" name="/REF2" class="Default">
+      <node ref="Cr2" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="J6" pin="4" pinfunction="4_4" pintype="passive"/>
+      <node ref="Rr2a" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="Rr2b" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="24" name="/V12AC_A" class="Default">
+      <node ref="D5" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="J4" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="25" name="/V12AC_B" class="Default">
+      <node ref="D6" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="J4" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="26" name="/V12RAW" class="Default">
+      <node ref="C6" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="D5" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="D6" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U1" pin="3" pinfunction="IN_3" pintype="passive"/>
+    </net>
+    <net code="27" name="/VNEG150" class="HV0.8">
+      <node ref="C5" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="J6" pin="5" pinfunction="5_5" pintype="passive"/>
+      <node ref="Rneg" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="28" name="/ZG1" class="HV0.8">
+      <node ref="Cz1" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="Q1" pin="1" pinfunction="G_1" pintype="passive"/>
+      <node ref="Rz1" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="Rz1b" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="Rzz" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="29" name="/ZG1b" class="HV0.8">
+      <node ref="Rz1b" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="30" name="/ZG1c" class="HV0.8">
+      <node ref="Rzs" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="Rzz" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="31" name="/ZG2" class="HV0.8">
+      <node ref="Cz2" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="Q2" pin="1" pinfunction="G_1" pintype="passive"/>
+      <node ref="Rz2" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="Rzs2" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="32" name="unconnected-(V1-P1-Pad1)" class="Default">
+      <node ref="V1" pin="1" pinfunction="P1_1" pintype="passive+no_connect"/>
+    </net>
+    <net code="33" name="unconnected-(V1-P3-Pad3)" class="Default">
+      <node ref="V1" pin="3" pinfunction="P3_3" pintype="passive+no_connect"/>
+    </net>
+    <net code="34" name="unconnected-(V1-P5-Pad5)" class="Default">
+      <node ref="V1" pin="5" pinfunction="P5_5" pintype="passive+no_connect"/>
+    </net>
+    <net code="35" name="unconnected-(V1-P7-Pad7)" class="Default">
+      <node ref="V1" pin="7" pinfunction="P7_7" pintype="passive+no_connect"/>
+    </net>
+  </nets>
+</export>

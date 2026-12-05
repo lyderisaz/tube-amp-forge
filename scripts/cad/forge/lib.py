@@ -92,7 +92,7 @@ def dip(n, pitch=2.54, row=7.62, d=0.9, size=1.6):
 
 
 def to220():
-    pads = [_pad(i + 1, i * 2.54, 0, 1.2, 2.0) for i in range(3)]
+    pads = [_pad(i + 1, i * 2.54, 0, 1.2, 1.7) for i in range(3)]
     return _fp("TO220_V", pads, margin=3, extra=(10.5, 4.6))
 
 

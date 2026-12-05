@@ -1,36 +1,8 @@
 ** Drc report for line_channel.kicad_pcb **
-** Created on 2026-12-05T01:32:55 **
+** Created on 2026-12-05T01:36:05 **
 ** Report includes: Errors, Warnings, Exclusions **
 
-** Found 74 DRC violations **
-[clearance]: Clearance violation (rule 'HV_clearance' clearance 0.8000 mm; actual 0.7868 mm)
-    Rule: HV_clearance; error
-    @(58.4200 mm, 92.4560 mm): Via [/K1] on F.Cu - B.Cu
-    @(57.4040 mm, 93.7260 mm): Track [/HV180] on B.Cu, length 0.2540 mm
-[clearance]: Clearance violation (rule 'HV_clearance' clearance 0.8000 mm; actual 0.7868 mm)
-    Rule: HV_clearance; error
-    @(56.1340 mm, 54.1020 mm): Via [/TI] on F.Cu - B.Cu
-    @(57.1500 mm, 55.1180 mm): Track [/HV180] on B.Cu, length 0.2540 mm
-[clearance]: Clearance violation (rule 'HV_clearance' clearance 0.8000 mm; actual 0.7868 mm)
-    Rule: HV_clearance; error
-    @(57.1500 mm, 55.3720 mm): Track [/HV180] on B.Cu, length 0.2540 mm
-    @(56.1340 mm, 54.1020 mm): Via [/TI] on F.Cu - B.Cu
-[clearance]: Clearance violation (rule 'HV_clearance' clearance 0.8000 mm; actual 0.7700 mm)
-    Rule: HV_clearance; error
-    @(132.0800 mm, 69.8500 mm): Track [/VNEG150] on B.Cu, length 2.7940 mm
-    @(134.8740 mm, 68.5800 mm): Track [/GND] on B.Cu, length 4.8260 mm
-[clearance]: Clearance violation (rule 'HV_clearance' clearance 0.8000 mm; actual 0.7700 mm)
-    Rule: HV_clearance; error
-    @(129.0320 mm, 69.3420 mm): Track [/VNEG150] on B.Cu, length 0.2540 mm
-    @(134.8740 mm, 68.5800 mm): Track [/GND] on B.Cu, length 4.8260 mm
-[clearance]: Clearance violation (rule 'HV_clearance' clearance 0.8000 mm; actual 0.7700 mm)
-    Rule: HV_clearance; error
-    @(130.0480 mm, 68.5800 mm): Track [/GND] on B.Cu, length 5.0800 mm
-    @(129.0320 mm, 69.5960 mm): Track [/VNEG150] on B.Cu, length 0.2540 mm
-[clearance]: Clearance violation (rule 'HV_clearance' clearance 0.8000 mm; actual 0.7700 mm)
-    Rule: HV_clearance; error
-    @(134.8740 mm, 68.5800 mm): Track [/GND] on B.Cu, length 4.8260 mm
-    @(132.0800 mm, 129.5400 mm): Track [/VNEG150] on B.Cu, length 59.6900 mm
+** Found 67 DRC violations **
 [lib_footprint_issues]: The current configuration does not include the footprint library 'TAF'
     Local override; warning
     @(12.4460 mm, 9.9060 mm): Footprint J1

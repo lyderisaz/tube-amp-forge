@@ -96,7 +96,7 @@ Per channel: pickup after the mute relays through a 1 MΩ buffer, precision full
 
 ## 10. Control — P
 
-3.3 V microcontroller with I²C port expanders for 15 relay drivers per channel pair, rotary encoder for volume, IR receiver for the volume-only remote (no input select by remote, IN-006), tone and DIRECT switches, ULN2803-type drivers, state held in non-volatile memory. Firmware rules: mute before any multi-bit change; default to mute and minimum volume on reset; relays released when the supply fails.
+3.3 V microcontroller with I²C port expanders and four ULN2803-type driver ICs for 25 relay coils (5 selector, 14 ladder, 2 DIRECT, 4 output/mute), rotary encoder for volume, IR receiver for the volume-only remote (no input select by remote, IN-006), tone and DIRECT switches, state held in non-volatile memory. Firmware rules: mute before any multi-bit change; default to mute and minimum volume on reset; relays released when the supply fails.
 
 ## 11. Power additions to `G5_POWER_SUPPLY_DESIGN_v1.0.md`
 

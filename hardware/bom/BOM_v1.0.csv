@@ -27,8 +27,8 @@ tone (per channel),capacitors,51 nF x2; 2.0 nF x2,1 set,"1-2 % film / NP0"
 tone (per channel),DIRECT pad,10 kohm + 9.09 kohm,1 set,
 volume (per channel),T-pad resistors,"see DESIGN_BOOK section 4 (14 series, 7 shunt)",1 set,0.1 % E192
 volume (per channel),fixed series resistor,50 kohm 0.1 %,1,
-relays,signal DPDT gold contact 12 V,selector 5 + ladder 7 + direct 1 + output 2 per channel,15 per channel,"verify dry-circuit rating"
-relays,output/mute relays,DPDT 12 V,4,
+relays,signal DPDT gold contact 12 V,"selector 5 (stereo) + ladder 14 (7 per channel) + DIRECT 2 (1 per channel)",21,"verify dry-circuit rating"
+relays,output/mute relays,DPDT 12 V,4,"RCA and XLR sets"
 line stage (per channel),resistors,"68k x2; 2.26k x2; 40.2k; 1M x6; 30k; 1.95M; 2.8k; 22 ohm x2",1 set,2.26k/30k 0.1 %
 line stage (per channel),capacitors,"0.47uF x3; 22uF; 220uF x2; 1uF; 5pF",1 set,film; 5 pF C0G
 xlr (per channel),resistors,"10k plates x2; 10k cathodes x2; 10k input; 10k GB leg; 11k feedback x2 (0.1 %); 6.07k tail; 1M returns x2",1 set,

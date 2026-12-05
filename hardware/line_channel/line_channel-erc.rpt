@@ -1,0 +1,414 @@
+ERC report (2026-12-05T01:29:15, Encoding UTF8)
+Report includes: Errors, Warnings, Exclusions
+
+***** Sheet /
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(19.84 mm, 30.54 mm): Symbol J1 Pin 1 [1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(19.84 mm, 41.62 mm): Symbol J2 Pin 1 [1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(19.84 mm, 52.70 mm): Symbol J3 Pin 1 [1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(19.84 mm, 66.32 mm): Symbol J4 Pin 1 [1, Passive, Line]
+[footprint_link_issues]: The current configuration does not include the footprint library ''
+    ; warning
+    @(30.00 mm, 30.54 mm): Symbol J1 [CONN_2_696545]
+[footprint_link_issues]: The current configuration does not include the footprint library ''
+    ; warning
+    @(30.00 mm, 41.62 mm): Symbol J2 [CONN_2_696545]
+[footprint_link_issues]: The current configuration does not include the footprint library ''
+    ; warning
+    @(30.00 mm, 53.97 mm): Symbol J3 [CONN_3_838783]
+[footprint_link_issues]: The current configuration does not include the footprint library ''
+    ; warning
+    @(30.00 mm, 70.13 mm): Symbol J4 [CONN_8_930880]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(79.92 mm, 29.00 mm): Symbol R1 Pin 1 [1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(79.92 mm, 37.00 mm): Symbol Cin0 Pin 1 [1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(79.92 mm, 45.00 mm): Symbol Rvol Pin 1 [1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(79.92 mm, 53.00 mm): Symbol Rterm Pin 1 [1, Passive, Line]
+[footprint_link_issues]: The current configuration does not include the footprint library ''
+    ; warning
+    @(85.00 mm, 29.00 mm): Symbol R1 [R]
+[footprint_link_issues]: The current configuration does not include the footprint library ''
+    ; warning
+    @(85.00 mm, 37.00 mm): Symbol Cin0 [C]
+[footprint_link_issues]: The current configuration does not include the footprint library ''
+    ; warning
+    @(85.00 mm, 45.00 mm): Symbol Rvol [R]
+[footprint_link_issues]: The current configuration does not include the footprint library ''
+    ; warning
+    @(85.00 mm, 53.00 mm): Symbol Rterm [R]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(129.84 mm, 30.54 mm): Symbol V1 Pin 6 [A1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(134.92 mm, 50.24 mm): Symbol Rkb Pin 1 [1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(134.92 mm, 58.24 mm): Symbol Cb Pin 1 [1, Passive, Line]
+[footprint_link_issues]: The current configuration does not include the footprint library ''
+    ; warning
+    @(140.00 mm, 35.62 mm): Symbol V1 [TUBE_9_24188]
+[footprint_link_issues]: The current configuration does not include the footprint library ''
+    ; warning
+    @(140.00 mm, 50.24 mm): Symbol Rkb [R]
+[footprint_link_issues]: The current configuration does not include the footprint library ''
+    ; warning
+    @(140.00 mm, 58.24 mm): Symbol Cb [CP]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(189.92 mm, 29.00 mm): Symbol Rt1 Pin 1 [1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(189.92 mm, 37.00 mm): Symbol RbT Pin 1 [1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(189.92 mm, 45.00 mm): Symbol RbB Pin 1 [1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(189.92 mm, 53.00 mm): Symbol Ct1 Pin 1 [1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(189.92 mm, 61.00 mm): Symbol Ct2 Pin 1 [1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(189.92 mm, 69.00 mm): Symbol Rt3 Pin 1 [1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(189.92 mm, 77.00 mm): Symbol Rt4 Pin 1 [1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(189.92 mm, 85.00 mm): Symbol Rt5 Pin 1 [1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(189.92 mm, 93.00 mm): Symbol Ct3 Pin 1 [1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(189.92 mm, 101.00 mm): Symbol RtT Pin 1 [1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(189.92 mm, 109.00 mm): Symbol RtB Pin 1 [1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(189.92 mm, 117.00 mm): Symbol Ct4 Pin 1 [1, Passive, Line]
+[footprint_link_issues]: The current configuration does not include the footprint library ''
+    ; warning
+    @(195.00 mm, 29.00 mm): Symbol Rt1 [R]
+[footprint_link_issues]: The current configuration does not include the footprint library ''
+    ; warning
+    @(195.00 mm, 37.00 mm): Symbol RbT [R]
+[footprint_link_issues]: The current configuration does not include the footprint library ''
+    ; warning
+    @(195.00 mm, 45.00 mm): Symbol RbB [R]
+[footprint_link_issues]: The current configuration does not include the footprint library ''
+    ; warning
+    @(195.00 mm, 53.00 mm): Symbol Ct1 [C]
+[footprint_link_issues]: The current configuration does not include the footprint library ''
+    ; warning
+    @(195.00 mm, 61.00 mm): Symbol Ct2 [C]
+[footprint_link_issues]: The current configuration does not include the footprint library ''
+    ; warning
+    @(195.00 mm, 69.00 mm): Symbol Rt3 [R]
+[footprint_link_issues]: The current configuration does not include the footprint library ''
+    ; warning
+    @(195.00 mm, 77.00 mm): Symbol Rt4 [R]
+[footprint_link_issues]: The current configuration does not include the footprint library ''
+    ; warning
+    @(195.00 mm, 85.00 mm): Symbol Rt5 [R]
+[footprint_link_issues]: The current configuration does not include the footprint library ''
+    ; warning
+    @(195.00 mm, 93.00 mm): Symbol Ct3 [C]
+[footprint_link_issues]: The current configuration does not include the footprint library ''
+    ; warning
+    @(195.00 mm, 101.00 mm): Symbol RtT [R]
+[footprint_link_issues]: The current configuration does not include the footprint library ''
+    ; warning
+    @(195.00 mm, 109.00 mm): Symbol RtB [R]
+[footprint_link_issues]: The current configuration does not include the footprint library ''
+    ; warning
+    @(195.00 mm, 117.00 mm): Symbol Ct4 [C]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(239.84 mm, 102.54 mm): Symbol V2 Pin 6 [A1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(239.84 mm, 147.78 mm): Symbol V3 Pin 6 [A1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(244.92 mm, 29.00 mm): Symbol Cin Pin 1 [1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(244.92 mm, 37.00 mm): Symbol Rg1 Pin 1 [1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(244.92 mm, 45.00 mm): Symbol Rp1 Pin 1 [1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(244.92 mm, 53.00 mm): Symbol Rk1 Pin 1 [1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(244.92 mm, 61.00 mm): Symbol Cc1 Pin 1 [1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(244.92 mm, 69.00 mm): Symbol Rg2 Pin 1 [1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(244.92 mm, 77.00 mm): Symbol Rp2 Pin 1 [1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(244.92 mm, 85.00 mm): Symbol Rk2 Pin 1 [1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(244.92 mm, 93.00 mm): Symbol Ccomp Pin 1 [1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(244.92 mm, 122.24 mm): Symbol Cc2 Pin 1 [1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(244.92 mm, 130.24 mm): Symbol Rg3 Pin 1 [1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(244.92 mm, 138.24 mm): Symbol Rk3 Pin 1 [1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(244.92 mm, 167.48 mm): Symbol Cout3 Pin 1 [1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(244.92 mm, 175.48 mm): Symbol Rleak Pin 1 [1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(244.92 mm, 183.48 mm): Symbol Rfb Pin 1 [1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(244.92 mm, 191.48 mm): Symbol Cfb Pin 1 [1, Passive, Line]
+[footprint_link_issues]: The current configuration does not include the footprint library ''
+    ; warning
+    @(250.00 mm, 29.00 mm): Symbol Cin [C]
+[footprint_link_issues]: The current configuration does not include the footprint library ''
+    ; warning
+    @(250.00 mm, 37.00 mm): Symbol Rg1 [R]
+[footprint_link_issues]: The current configuration does not include the footprint library ''
+    ; warning
+    @(250.00 mm, 45.00 mm): Symbol Rp1 [R]
+[footprint_link_issues]: The current configuration does not include the footprint library ''
+    ; warning
+    @(250.00 mm, 53.00 mm): Symbol Rk1 [R]
+[footprint_link_issues]: The current configuration does not include the footprint library ''
+    ; warning
+    @(250.00 mm, 61.00 mm): Symbol Cc1 [C]
+[footprint_link_issues]: The current configuration does not include the footprint library ''
+    ; warning
+    @(250.00 mm, 69.00 mm): Symbol Rg2 [R]
+[footprint_link_issues]: The current configuration does not include the footprint library ''
+    ; warning
+    @(250.00 mm, 77.00 mm): Symbol Rp2 [R]
+[footprint_link_issues]: The current configuration does not include the footprint library ''
+    ; warning
+    @(250.00 mm, 85.00 mm): Symbol Rk2 [R]
+[footprint_link_issues]: The current configuration does not include the footprint library ''
+    ; warning
+    @(250.00 mm, 93.00 mm): Symbol Ccomp [C]
+[footprint_link_issues]: The current configuration does not include the footprint library ''
+    ; warning
+    @(250.00 mm, 107.62 mm): Symbol V2 [TUBE_9_24188]
+[footprint_link_issues]: The current configuration does not include the footprint library ''
+    ; warning
+    @(250.00 mm, 122.24 mm): Symbol Cc2 [C]
+[footprint_link_issues]: The current configuration does not include the footprint library ''
+    ; warning
+    @(250.00 mm, 130.24 mm): Symbol Rg3 [R]
+[footprint_link_issues]: The current configuration does not include the footprint library ''
+    ; warning
+    @(250.00 mm, 138.24 mm): Symbol Rk3 [R]
+[footprint_link_issues]: The current configuration does not include the footprint library ''
+    ; warning
+    @(250.00 mm, 152.86 mm): Symbol V3 [TUBE_9_24188]
+[footprint_link_issues]: The current configuration does not include the footprint library ''
+    ; warning
+    @(250.00 mm, 167.48 mm): Symbol Cout3 [CP]
+[footprint_link_issues]: The current configuration does not include the footprint library ''
+    ; warning
+    @(250.00 mm, 175.48 mm): Symbol Rleak [R]
+[footprint_link_issues]: The current configuration does not include the footprint library ''
+    ; warning
+    @(250.00 mm, 183.48 mm): Symbol Rfb [R]
+[footprint_link_issues]: The current configuration does not include the footprint library ''
+    ; warning
+    @(250.00 mm, 191.48 mm): Symbol Cfb [CP]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(294.84 mm, 46.54 mm): Symbol V4 Pin 6 [A1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(299.92 mm, 29.00 mm): Symbol Cc3 Pin 1 [1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(299.92 mm, 37.00 mm): Symbol Rg4 Pin 1 [1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(299.92 mm, 66.24 mm): Symbol Rbal1 Pin 1 [1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(299.92 mm, 74.24 mm): Symbol Rbal2 Pin 1 [1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(299.92 mm, 82.24 mm): Symbol Rkc Pin 1 [1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(299.92 mm, 90.24 mm): Symbol Cout Pin 1 [1, Passive, Line]
+[footprint_link_issues]: The current configuration does not include the footprint library ''
+    ; warning
+    @(305.00 mm, 29.00 mm): Symbol Cc3 [C]
+[footprint_link_issues]: The current configuration does not include the footprint library ''
+    ; warning
+    @(305.00 mm, 37.00 mm): Symbol Rg4 [R]
+[footprint_link_issues]: The current configuration does not include the footprint library ''
+    ; warning
+    @(305.00 mm, 51.62 mm): Symbol V4 [TUBE_9_24188]
+[footprint_link_issues]: The current configuration does not include the footprint library ''
+    ; warning
+    @(305.00 mm, 66.24 mm): Symbol Rbal1 [R]
+[footprint_link_issues]: The current configuration does not include the footprint library ''
+    ; warning
+    @(305.00 mm, 74.24 mm): Symbol Rbal2 [R]
+[footprint_link_issues]: The current configuration does not include the footprint library ''
+    ; warning
+    @(305.00 mm, 82.24 mm): Symbol Rkc [R]
+[footprint_link_issues]: The current configuration does not include the footprint library ''
+    ; warning
+    @(305.00 mm, 90.24 mm): Symbol Cout [CP]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(349.84 mm, 62.54 mm): Symbol V5 Pin 6 [A1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(349.84 mm, 83.78 mm): Symbol V6 Pin 6 [A1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(349.84 mm, 129.02 mm): Symbol V7 Pin 6 [A1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(354.92 mm, 29.00 mm): Symbol Cx Pin 1 [1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(354.92 mm, 37.00 mm): Symbol Rin1 Pin 1 [1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(354.92 mm, 45.00 mm): Symbol RpA Pin 1 [1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(354.92 mm, 53.00 mm): Symbol RpB Pin 1 [1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(354.92 mm, 103.48 mm): Symbol Rkcc Pin 1 [1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(354.92 mm, 111.48 mm): Symbol RgcBias Pin 1 [1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(354.92 mm, 119.48 mm): Symbol RgcDiv Pin 1 [1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(354.92 mm, 148.72 mm): Symbol RkA Pin 1 [1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(354.92 mm, 156.72 mm): Symbol RkB Pin 1 [1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(354.92 mm, 164.72 mm): Symbol CoA Pin 1 [1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(354.92 mm, 172.72 mm): Symbol CoB Pin 1 [1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(354.92 mm, 180.72 mm): Symbol RdA Pin 1 [1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(354.92 mm, 188.72 mm): Symbol RdB Pin 1 [1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(354.92 mm, 196.72 mm): Symbol Rfb2 Pin 1 [1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(354.92 mm, 204.72 mm): Symbol Rgb Pin 1 [1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(354.92 mm, 212.72 mm): Symbol RfA Pin 1 [1, Passive, Line]
+[footprint_link_issues]: The current configuration does not include the footprint library ''
+    ; warning
+    @(360.00 mm, 29.00 mm): Symbol Cx [C]
+[footprint_link_issues]: The current configuration does not include the footprint library ''
+    ; warning
+    @(360.00 mm, 37.00 mm): Symbol Rin1 [R]
+[footprint_link_issues]: The current configuration does not include the footprint library ''
+    ; warning
+    @(360.00 mm, 45.00 mm): Symbol RpA [R]
+[footprint_link_issues]: The current configuration does not include the footprint library ''
+    ; warning
+    @(360.00 mm, 53.00 mm): Symbol RpB [R]
+[footprint_link_issues]: The current configuration does not include the footprint library ''
+    ; warning
+    @(360.00 mm, 67.62 mm): Symbol V5 [TUBE_9_24188]
+[footprint_link_issues]: The current configuration does not include the footprint library ''
+    ; warning
+    @(360.00 mm, 88.86 mm): Symbol V6 [TUBE_9_24188]
+[footprint_link_issues]: The current configuration does not include the footprint library ''
+    ; warning
+    @(360.00 mm, 103.48 mm): Symbol Rkcc [R]
+[footprint_link_issues]: The current configuration does not include the footprint library ''
+    ; warning
+    @(360.00 mm, 111.48 mm): Symbol RgcBias [R]
+[footprint_link_issues]: The current configuration does not include the footprint library ''
+    ; warning
+    @(360.00 mm, 119.48 mm): Symbol RgcDiv [R]
+[footprint_link_issues]: The current configuration does not include the footprint library ''
+    ; warning
+    @(360.00 mm, 134.10 mm): Symbol V7 [TUBE_9_24188]
+[footprint_link_issues]: The current configuration does not include the footprint library ''
+    ; warning
+    @(360.00 mm, 148.72 mm): Symbol RkA [R]
+[footprint_link_issues]: The current configuration does not include the footprint library ''
+    ; warning
+    @(360.00 mm, 156.72 mm): Symbol RkB [R]
+[footprint_link_issues]: The current configuration does not include the footprint library ''
+    ; warning
+    @(360.00 mm, 164.72 mm): Symbol CoA [CP]
+[footprint_link_issues]: The current configuration does not include the footprint library ''
+    ; warning
+    @(360.00 mm, 172.72 mm): Symbol CoB [CP]
+[footprint_link_issues]: The current configuration does not include the footprint library ''
+    ; warning
+    @(360.00 mm, 180.72 mm): Symbol RdA [R]
+[footprint_link_issues]: The current configuration does not include the footprint library ''
+    ; warning
+    @(360.00 mm, 188.72 mm): Symbol RdB [R]
+[footprint_link_issues]: The current configuration does not include the footprint library ''
+    ; warning
+    @(360.00 mm, 196.72 mm): Symbol Rfb2 [R]
+[footprint_link_issues]: The current configuration does not include the footprint library ''
+    ; warning
+    @(360.00 mm, 204.72 mm): Symbol Rgb [R]
+[footprint_link_issues]: The current configuration does not include the footprint library ''
+    ; warning
+    @(360.00 mm, 212.72 mm): Symbol RfA [R]
+
+ ** ERC messages: 134  Errors 0  Warnings 134
+
+ ** Ignored checks:
+    - Global label only appears once in the schematic
+    - Four connection points are joined together
+    - SPICE model issue
+    - Assigned footprint doesn't match footprint filters

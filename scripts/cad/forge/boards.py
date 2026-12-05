@@ -76,8 +76,8 @@ def line_channel():
     b.R("GC", "VNEG150", "2.0Meg", group="xlr", ref="RgcDiv")
     b.tube("V7", "JJ E88CC", {"A1": "HV180", "G1": "PA", "K1": "KA2", "A2": "HV180", "G2": "PB", "K2": "KB3",
                               "H1": "HEAT_A", "HCT": "HEAT_B"}, "xlr")
-    b.R("KA2", G, "10k", group="xlr", ref="RkA")
-    b.R("KB3", G, "10k", group="xlr", ref="RkB")
+    b.R("KA2", G, "10k", group="xlr", ref="RkXA")
+    b.R("KB3", G, "10k", group="xlr", ref="RkXB")
     b.C("KA2", "XA", "470u", pitch=7.5, polar=True, group="xlr", ref="CoA")
     b.C("KB3", "XB", "470u", pitch=7.5, polar=True, group="xlr", ref="CoB")
     b.R("XA", G, "1Meg", group="xlr", ref="RdA")

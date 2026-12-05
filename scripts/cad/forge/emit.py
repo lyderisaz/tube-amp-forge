@@ -43,7 +43,7 @@ def lib_symbol(p, name, prefix=""):
     out = [f'    (symbol "{full}" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)',
            f'      (property "Reference" "{ref}" (at 0 {y1 + 2.5:.2f} 0) {FONT})',
            f'      (property "Value" "{name}" (at 0 {-y1 - 2.5:.2f} 0) {FONT})',
-           '      (property "Footprint" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))',
+           f'      (property "Footprint" "TAF:{get_fp(p.fp)["name"]}" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))',
            '      (property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))',
            f'      (symbol "{name}_0_1"',
            f'        (rectangle (start {x1} {y1}) (end {x2} {y2}) (stroke (width 0) (type default)) (fill (type background))))',
@@ -78,7 +78,7 @@ def write_schematic(board, outdir, project, paper="A0"):
             cx, cy = x + 15, y + hh + 3
             props = (f' (property "Reference" "{p.ref}" (at {cx - 6:.2f} {cy - hh - 2:.2f} 0) {FONT})'
                      f' (property "Value" "{p.value}" (at {cx - 6:.2f} {cy + hh + 2:.2f} 0) {FONT})'
-                     f' (property "Footprint" "{get_fp(p.fp)["name"]}" (at {cx} {cy} 0) (effects (font (size 1.27 1.27)) (hide yes)))'
+                     f' (property "Footprint" "TAF:{get_fp(p.fp)["name"]}" (at {cx} {cy} 0) (effects (font (size 1.27 1.27)) (hide yes)))'
                      f' (property "Datasheet" "" (at {cx} {cy} 0) (effects (font (size 1.27 1.27)) (hide yes)))')
             pinsx = "".join(f' (pin "{num}" (uuid "{uid("pin", board.name, p.ref, num)}"))' for _, num, _ in p.pins)
             placed.append(f'  (symbol (lib_id "TAF:{name}") (at {cx:.2f} {cy:.2f} 0) (unit 1) (exclude_from_sim no) (in_bom yes)'
@@ -123,6 +123,7 @@ def write_pcb(board, outdir, project, outline, tracks, vias, netclasses):
     outdir = Path(outdir)
     nets = [""] + board.nets()
     nid = {n: i for i, n in enumerate(nets)}
+    nm = lambda n: ("/" + n) if n else n
     o = ['(kicad_pcb (version 20241229) (generator "tube_amp_forge") (generator_version "1.0")',
          '  (general (thickness 1.6) (legacy_teardrops no))', '  (paper "A3")',
          '  (layers (0 "F.Cu" signal) (2 "B.Cu" signal) (9 "F.Adhes" user "F.Adhesive") (11 "B.Adhes" user "B.Adhesive")'
@@ -133,7 +134,7 @@ def write_pcb(board, outdir, project, outline, tracks, vias, netclasses):
          '  (setup (pad_to_mask_clearance 0.05) (allow_soldermask_bridges_in_footprints no)'
          ' (pcbplotparams (layerselection 0x00010fc_ffffffff) (plot_on_all_layers_selection 0x0000000_00000000) (outputformat 1)))']
     for n, i in nid.items():
-        o.append(f'  (net {i} "{n}")')
+        o.append(f'  (net {i} "{nm(n)}")')
     for p in board.parts:
         fp = get_fp(p.fp)
         name = "TAF:" + fp["name"]
@@ -145,7 +146,7 @@ def write_pcb(board, outdir, project, outline, tracks, vias, netclasses):
         by_num = {num: net for _, num, net in p.pins}
         for pad in fp["pads"]:
             net = by_num.get(int(pad["n"]))
-            netpart = f' (net {nid[net]} "{net}")' if net else ""
+            netpart = f' (net {nid[net]} "{nm(net)}")' if net else ""
             o.append(f'    (pad "{pad["n"]}" thru_hole {pad["shape"]} (at {pad["x"]:.3f} {pad["y"]:.3f}) (size {pad["w"]} {pad["h"]})'
                      f' (drill {pad["drill"]}) (layers "*.Cu" "*.Mask"){netpart} (uuid "{uid("pad", board.name, p.ref, pad["n"])}"))')
         o.append("    )")
@@ -166,7 +167,7 @@ def write_pcb(board, outdir, project, outline, tracks, vias, netclasses):
     for cname, (clr, width, nets_) in netclasses.items():
         d = dict(classes[0]); d.update(name=cname, clearance=clr, track_width=width)
         classes.append(d)
-        pats += [{"netclass": cname, "pattern": n} for n in nets_]
+        pats += [{"netclass": cname, "pattern": "/" + n} for n in nets_]
     pro = {"meta": {"filename": f"{project}.kicad_pro", "version": 3},
            "net_settings": {"classes": classes, "meta": {"version": 3}, "net_colors": None,
                             "netclass_assignments": None, "netclass_patterns": pats},

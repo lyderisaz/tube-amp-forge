@@ -95,19 +95,19 @@ def route(board, outline, classes, via_cost=14, verbose=True, max_nodes=900000):
                 out.append(np.zeros((ny, nx), bool)); out.append(np.zeros((ny, nx), bool)); continue
             dist = ndimage.distance_transform_edt(~foreign) * G
             # per-class owner clearance: conservative -> use the larger of the two nets' clearances
-            req = clr + w / 2
+            req = clr + w / 2 + 0.2
             # HV foreign nets demand their own larger clearance
             maxclr = max(c for c, _ in allcls)
             if maxclr > clr:
                 hv = np.isin(own[l], [nid[m] for m in nets if cls(m)[0] > clr and m != net])
                 if hv.any():
                     d2 = ndimage.distance_transform_edt(~hv) * G
-                    out_l = (dist < req) | (d2 < maxclr + w / 2)
+                    out_l = (dist < req) | (d2 < maxclr + w / 2 + 0.2)
                 else:
                     out_l = dist < req
             else:
                 out_l = dist < req
-            via_blk = (dist < req + (0.45 - w / 2) + 0.05) if True else None
+            via_blk = (dist < req + (0.45 - w / 2) + 0.1) if True else None
             out.append(out_l); out.append(via_blk)
         return out    # [blk0, via0, blk1, via1]
 

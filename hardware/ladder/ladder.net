@@ -1,0 +1,1968 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>/home/runner/work/tube-amp-forge/tube-amp-forge/hardware/ladder/ladder.kicad_sch</source>
+    <date>2026-12-05T05:54:01</date>
+    <tool>Eeschema 10.0.8-10.0.8~ubuntu24.04.1</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>Stereo relay binary T-pad volume ladder, 7 bits, ULN2803 coil driver</title>
+        <company>Tube Amp Forge</company>
+        <rev>1.0</rev>
+        <date>2026-12-05</date>
+        <source>ladder.kicad_sch</source>
+        <comment number="1" value="Generated from scripts/cad/forge board data; values follow docs/DESIGN_BOOK_v1.0.md"/>
+        <comment number="2" value="Not reviewed for manufacture; placeholder footprints are named PLACEHOLDER in the PCB"/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="J1">
+      <value>9-pin header</value>
+      <footprint>TAF:HDR_1x9</footprint>
+      <fields>
+        <field name="Footprint">TAF:HDR_1x9</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="CONN_9_449379" description=""/>
+      <property name="Sheetname" value="ladder"/>
+      <property name="Sheetfile" value="ladder.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>cf63b079-ef3b-50d2-a797-ece743caa237</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="9"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J2">
+      <value>3-pin</value>
+      <footprint>TAF:TERM_3_P5.08</footprint>
+      <fields>
+        <field name="Footprint">TAF:TERM_3_P5.08</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="CONN_3_863897" description=""/>
+      <property name="Sheetname" value="ladder"/>
+      <property name="Sheetfile" value="ladder.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1b5c1d08-feda-5b9e-982c-c17ee9dbc67c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J3">
+      <value>3-pin</value>
+      <footprint>TAF:TERM_3_P5.08</footprint>
+      <fields>
+        <field name="Footprint">TAF:TERM_3_P5.08</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="CONN_3_863897" description=""/>
+      <property name="Sheetname" value="ladder"/>
+      <property name="Sheetfile" value="ladder.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7b2c1970-7904-55f5-b82e-18969891dd21</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="KL0">
+      <value>DPDT signal relay</value>
+      <footprint>TAF:RELAY_DPDT_PLACEHOLDER</footprint>
+      <fields>
+        <field name="Footprint">TAF:RELAY_DPDT_PLACEHOLDER</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="RELAY_8_8929" description=""/>
+      <property name="Sheetname" value="ladder"/>
+      <property name="Sheetfile" value="ladder.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>535e4739-7dc4-59dc-8875-eb3b7ab484e5</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="8"/>
+            <pin num="7"/>
+            <pin num="6"/>
+            <pin num="5"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="KL1">
+      <value>DPDT signal relay</value>
+      <footprint>TAF:RELAY_DPDT_PLACEHOLDER</footprint>
+      <fields>
+        <field name="Footprint">TAF:RELAY_DPDT_PLACEHOLDER</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="RELAY_8_8929" description=""/>
+      <property name="Sheetname" value="ladder"/>
+      <property name="Sheetfile" value="ladder.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>fbf4f71e-e5f0-583f-b3cf-a79d395b3d53</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="8"/>
+            <pin num="7"/>
+            <pin num="6"/>
+            <pin num="5"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="KL2">
+      <value>DPDT signal relay</value>
+      <footprint>TAF:RELAY_DPDT_PLACEHOLDER</footprint>
+      <fields>
+        <field name="Footprint">TAF:RELAY_DPDT_PLACEHOLDER</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="RELAY_8_8929" description=""/>
+      <property name="Sheetname" value="ladder"/>
+      <property name="Sheetfile" value="ladder.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1d613dcc-3245-5a0b-9467-370d9f330a64</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="8"/>
+            <pin num="7"/>
+            <pin num="6"/>
+            <pin num="5"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="KL3">
+      <value>DPDT signal relay</value>
+      <footprint>TAF:RELAY_DPDT_PLACEHOLDER</footprint>
+      <fields>
+        <field name="Footprint">TAF:RELAY_DPDT_PLACEHOLDER</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="RELAY_8_8929" description=""/>
+      <property name="Sheetname" value="ladder"/>
+      <property name="Sheetfile" value="ladder.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>824569e6-66b1-5ee1-9e0e-6cb4034a5b06</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="8"/>
+            <pin num="7"/>
+            <pin num="6"/>
+            <pin num="5"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="KL4">
+      <value>DPDT signal relay</value>
+      <footprint>TAF:RELAY_DPDT_PLACEHOLDER</footprint>
+      <fields>
+        <field name="Footprint">TAF:RELAY_DPDT_PLACEHOLDER</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="RELAY_8_8929" description=""/>
+      <property name="Sheetname" value="ladder"/>
+      <property name="Sheetfile" value="ladder.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b95d0894-20d8-5819-947a-3826be136cbe</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="8"/>
+            <pin num="7"/>
+            <pin num="6"/>
+            <pin num="5"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="KL5">
+      <value>DPDT signal relay</value>
+      <footprint>TAF:RELAY_DPDT_PLACEHOLDER</footprint>
+      <fields>
+        <field name="Footprint">TAF:RELAY_DPDT_PLACEHOLDER</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="RELAY_8_8929" description=""/>
+      <property name="Sheetname" value="ladder"/>
+      <property name="Sheetfile" value="ladder.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ff7f2a8d-d491-5b9e-a52b-6fdd5c8f6082</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="8"/>
+            <pin num="7"/>
+            <pin num="6"/>
+            <pin num="5"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="KL6">
+      <value>DPDT signal relay</value>
+      <footprint>TAF:RELAY_DPDT_PLACEHOLDER</footprint>
+      <fields>
+        <field name="Footprint">TAF:RELAY_DPDT_PLACEHOLDER</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="RELAY_8_8929" description=""/>
+      <property name="Sheetname" value="ladder"/>
+      <property name="Sheetfile" value="ladder.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>85c6aeaf-4f6b-562e-b4af-c131175b454b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="8"/>
+            <pin num="7"/>
+            <pin num="6"/>
+            <pin num="5"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="KR0">
+      <value>DPDT signal relay</value>
+      <footprint>TAF:RELAY_DPDT_PLACEHOLDER</footprint>
+      <fields>
+        <field name="Footprint">TAF:RELAY_DPDT_PLACEHOLDER</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="RELAY_8_8929" description=""/>
+      <property name="Sheetname" value="ladder"/>
+      <property name="Sheetfile" value="ladder.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>13ed087e-2230-51ea-b53b-0ffe2efcad24</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="8"/>
+            <pin num="7"/>
+            <pin num="6"/>
+            <pin num="5"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="KR1">
+      <value>DPDT signal relay</value>
+      <footprint>TAF:RELAY_DPDT_PLACEHOLDER</footprint>
+      <fields>
+        <field name="Footprint">TAF:RELAY_DPDT_PLACEHOLDER</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="RELAY_8_8929" description=""/>
+      <property name="Sheetname" value="ladder"/>
+      <property name="Sheetfile" value="ladder.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>fcfc5393-87bb-55f3-b696-28ee290f86c0</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="8"/>
+            <pin num="7"/>
+            <pin num="6"/>
+            <pin num="5"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="KR2">
+      <value>DPDT signal relay</value>
+      <footprint>TAF:RELAY_DPDT_PLACEHOLDER</footprint>
+      <fields>
+        <field name="Footprint">TAF:RELAY_DPDT_PLACEHOLDER</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="RELAY_8_8929" description=""/>
+      <property name="Sheetname" value="ladder"/>
+      <property name="Sheetfile" value="ladder.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ffdd006e-bb96-587f-97c7-219cbeb57130</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="8"/>
+            <pin num="7"/>
+            <pin num="6"/>
+            <pin num="5"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="KR3">
+      <value>DPDT signal relay</value>
+      <footprint>TAF:RELAY_DPDT_PLACEHOLDER</footprint>
+      <fields>
+        <field name="Footprint">TAF:RELAY_DPDT_PLACEHOLDER</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="RELAY_8_8929" description=""/>
+      <property name="Sheetname" value="ladder"/>
+      <property name="Sheetfile" value="ladder.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1bf43798-40c2-57ea-a3ae-18771c146440</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="8"/>
+            <pin num="7"/>
+            <pin num="6"/>
+            <pin num="5"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="KR4">
+      <value>DPDT signal relay</value>
+      <footprint>TAF:RELAY_DPDT_PLACEHOLDER</footprint>
+      <fields>
+        <field name="Footprint">TAF:RELAY_DPDT_PLACEHOLDER</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="RELAY_8_8929" description=""/>
+      <property name="Sheetname" value="ladder"/>
+      <property name="Sheetfile" value="ladder.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>586aadd4-47ba-54e5-ac7f-0aee7947e665</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="8"/>
+            <pin num="7"/>
+            <pin num="6"/>
+            <pin num="5"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="KR5">
+      <value>DPDT signal relay</value>
+      <footprint>TAF:RELAY_DPDT_PLACEHOLDER</footprint>
+      <fields>
+        <field name="Footprint">TAF:RELAY_DPDT_PLACEHOLDER</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="RELAY_8_8929" description=""/>
+      <property name="Sheetname" value="ladder"/>
+      <property name="Sheetfile" value="ladder.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6d01d362-cda0-58fe-90c9-24f8105335d4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="8"/>
+            <pin num="7"/>
+            <pin num="6"/>
+            <pin num="5"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="KR6">
+      <value>DPDT signal relay</value>
+      <footprint>TAF:RELAY_DPDT_PLACEHOLDER</footprint>
+      <fields>
+        <field name="Footprint">TAF:RELAY_DPDT_PLACEHOLDER</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="RELAY_8_8929" description=""/>
+      <property name="Sheetname" value="ladder"/>
+      <property name="Sheetfile" value="ladder.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4b006932-b7d9-58a9-ba7e-7f792f58f314</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="8"/>
+            <pin num="7"/>
+            <pin num="6"/>
+            <pin num="5"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RLh0">
+      <value>866k</value>
+      <footprint>TAF:AXIAL_P10.16</footprint>
+      <fields>
+        <field name="Footprint">TAF:AXIAL_P10.16</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="R" description=""/>
+      <property name="Sheetname" value="ladder"/>
+      <property name="Sheetfile" value="ladder.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5d13ff5b-d7c8-58ba-af56-0ef2614489df</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RLh1">
+      <value>432k</value>
+      <footprint>TAF:AXIAL_P10.16</footprint>
+      <fields>
+        <field name="Footprint">TAF:AXIAL_P10.16</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="R" description=""/>
+      <property name="Sheetname" value="ladder"/>
+      <property name="Sheetfile" value="ladder.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5c34d556-80b9-5b01-b9a2-bd97d0627123</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RLh2">
+      <value>215k</value>
+      <footprint>TAF:AXIAL_P10.16</footprint>
+      <fields>
+        <field name="Footprint">TAF:AXIAL_P10.16</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="R" description=""/>
+      <property name="Sheetname" value="ladder"/>
+      <property name="Sheetfile" value="ladder.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>46f47145-7c12-5980-b154-e74c3968e325</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RLh3">
+      <value>105k</value>
+      <footprint>TAF:AXIAL_P10.16</footprint>
+      <fields>
+        <field name="Footprint">TAF:AXIAL_P10.16</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="R" description=""/>
+      <property name="Sheetname" value="ladder"/>
+      <property name="Sheetfile" value="ladder.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f9592bb0-2161-5b37-a0eb-68b36ef3aecb</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RLh4">
+      <value>47.5k</value>
+      <footprint>TAF:AXIAL_P10.16</footprint>
+      <fields>
+        <field name="Footprint">TAF:AXIAL_P10.16</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="R" description=""/>
+      <property name="Sheetname" value="ladder"/>
+      <property name="Sheetfile" value="ladder.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3781f510-9078-5bf6-8364-4476a734d8f1</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RLh5">
+      <value>16.2k</value>
+      <footprint>TAF:AXIAL_P10.16</footprint>
+      <fields>
+        <field name="Footprint">TAF:AXIAL_P10.16</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="R" description=""/>
+      <property name="Sheetname" value="ladder"/>
+      <property name="Sheetfile" value="ladder.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>da80cb35-3607-5867-a4f4-3ba80e54e883</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RLh6">
+      <value>2.52k</value>
+      <footprint>TAF:AXIAL_P10.16</footprint>
+      <fields>
+        <field name="Footprint">TAF:AXIAL_P10.16</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="R" description=""/>
+      <property name="Sheetname" value="ladder"/>
+      <property name="Sheetfile" value="ladder.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>fd476fcb-4596-5c45-ba33-f0b9d81fc860</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RLs0a">
+      <value>1.43k</value>
+      <footprint>TAF:AXIAL_P10.16</footprint>
+      <fields>
+        <field name="Footprint">TAF:AXIAL_P10.16</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="R" description=""/>
+      <property name="Sheetname" value="ladder"/>
+      <property name="Sheetfile" value="ladder.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>583972de-7e69-5b5a-b62c-c29adde0b4af</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RLs0b">
+      <value>1.43k</value>
+      <footprint>TAF:AXIAL_P10.16</footprint>
+      <fields>
+        <field name="Footprint">TAF:AXIAL_P10.16</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="R" description=""/>
+      <property name="Sheetname" value="ladder"/>
+      <property name="Sheetfile" value="ladder.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6d95f260-21de-5001-95d3-5a8b3f473d32</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RLs1a">
+      <value>2.87k</value>
+      <footprint>TAF:AXIAL_P10.16</footprint>
+      <fields>
+        <field name="Footprint">TAF:AXIAL_P10.16</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="R" description=""/>
+      <property name="Sheetname" value="ladder"/>
+      <property name="Sheetfile" value="ladder.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>74ac0ccc-650a-56e8-8a3f-fd5f67ca0d58</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RLs1b">
+      <value>2.87k</value>
+      <footprint>TAF:AXIAL_P10.16</footprint>
+      <fields>
+        <field name="Footprint">TAF:AXIAL_P10.16</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="R" description=""/>
+      <property name="Sheetname" value="ladder"/>
+      <property name="Sheetfile" value="ladder.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>04a3216a-4193-5122-9376-4251dac9efa8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RLs2a">
+      <value>5.76k</value>
+      <footprint>TAF:AXIAL_P10.16</footprint>
+      <fields>
+        <field name="Footprint">TAF:AXIAL_P10.16</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="R" description=""/>
+      <property name="Sheetname" value="ladder"/>
+      <property name="Sheetfile" value="ladder.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7e4a32c6-eb77-5f11-8a1c-eed2acdacd8a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RLs2b">
+      <value>5.76k</value>
+      <footprint>TAF:AXIAL_P10.16</footprint>
+      <fields>
+        <field name="Footprint">TAF:AXIAL_P10.16</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="R" description=""/>
+      <property name="Sheetname" value="ladder"/>
+      <property name="Sheetfile" value="ladder.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>49f3beed-e85e-5246-b63e-4c586aead269</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RLs3a">
+      <value>11.3k</value>
+      <footprint>TAF:AXIAL_P10.16</footprint>
+      <fields>
+        <field name="Footprint">TAF:AXIAL_P10.16</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="R" description=""/>
+      <property name="Sheetname" value="ladder"/>
+      <property name="Sheetfile" value="ladder.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7bfc0aa5-b566-5ee2-9506-61c0bf2f9a5f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RLs3b">
+      <value>11.3k</value>
+      <footprint>TAF:AXIAL_P10.16</footprint>
+      <fields>
+        <field name="Footprint">TAF:AXIAL_P10.16</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="R" description=""/>
+      <property name="Sheetname" value="ladder"/>
+      <property name="Sheetfile" value="ladder.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>de76e294-69a5-58d2-8153-13473d36b172</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RLs4a">
+      <value>21.5k</value>
+      <footprint>TAF:AXIAL_P10.16</footprint>
+      <fields>
+        <field name="Footprint">TAF:AXIAL_P10.16</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="R" description=""/>
+      <property name="Sheetname" value="ladder"/>
+      <property name="Sheetfile" value="ladder.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6d37d355-a440-53e1-92ba-f7d7af8bd500</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RLs4b">
+      <value>21.5k</value>
+      <footprint>TAF:AXIAL_P10.16</footprint>
+      <fields>
+        <field name="Footprint">TAF:AXIAL_P10.16</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="R" description=""/>
+      <property name="Sheetname" value="ladder"/>
+      <property name="Sheetfile" value="ladder.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>df466688-c02e-5000-87c1-534391bade48</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RLs5a">
+      <value>36.5k</value>
+      <footprint>TAF:AXIAL_P10.16</footprint>
+      <fields>
+        <field name="Footprint">TAF:AXIAL_P10.16</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="R" description=""/>
+      <property name="Sheetname" value="ladder"/>
+      <property name="Sheetfile" value="ladder.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c281beb3-8e01-5c9e-87ef-9de6b2e4ac76</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RLs5b">
+      <value>36.5k</value>
+      <footprint>TAF:AXIAL_P10.16</footprint>
+      <fields>
+        <field name="Footprint">TAF:AXIAL_P10.16</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="R" description=""/>
+      <property name="Sheetname" value="ladder"/>
+      <property name="Sheetfile" value="ladder.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>24abb839-b017-55de-9939-151bf1545811</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RLs6a">
+      <value>47.5k</value>
+      <footprint>TAF:AXIAL_P10.16</footprint>
+      <fields>
+        <field name="Footprint">TAF:AXIAL_P10.16</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="R" description=""/>
+      <property name="Sheetname" value="ladder"/>
+      <property name="Sheetfile" value="ladder.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6daf845e-e39e-5b4d-af64-a8e53e08ef2c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RLs6b">
+      <value>47.5k</value>
+      <footprint>TAF:AXIAL_P10.16</footprint>
+      <fields>
+        <field name="Footprint">TAF:AXIAL_P10.16</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="R" description=""/>
+      <property name="Sheetname" value="ladder"/>
+      <property name="Sheetfile" value="ladder.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>269dc478-1c2a-5579-81ac-7c0eedbed06b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RRh0">
+      <value>866k</value>
+      <footprint>TAF:AXIAL_P10.16</footprint>
+      <fields>
+        <field name="Footprint">TAF:AXIAL_P10.16</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="R" description=""/>
+      <property name="Sheetname" value="ladder"/>
+      <property name="Sheetfile" value="ladder.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d8307358-1200-56db-9bbd-1b291a82be32</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RRh1">
+      <value>432k</value>
+      <footprint>TAF:AXIAL_P10.16</footprint>
+      <fields>
+        <field name="Footprint">TAF:AXIAL_P10.16</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="R" description=""/>
+      <property name="Sheetname" value="ladder"/>
+      <property name="Sheetfile" value="ladder.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>178ca49d-715e-5912-98e3-1e58783c9f72</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RRh2">
+      <value>215k</value>
+      <footprint>TAF:AXIAL_P10.16</footprint>
+      <fields>
+        <field name="Footprint">TAF:AXIAL_P10.16</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="R" description=""/>
+      <property name="Sheetname" value="ladder"/>
+      <property name="Sheetfile" value="ladder.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7ff53939-a604-5c81-980e-e49e62d5d528</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RRh3">
+      <value>105k</value>
+      <footprint>TAF:AXIAL_P10.16</footprint>
+      <fields>
+        <field name="Footprint">TAF:AXIAL_P10.16</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="R" description=""/>
+      <property name="Sheetname" value="ladder"/>
+      <property name="Sheetfile" value="ladder.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0e9ce7bf-308f-5d7b-b7fd-6b4f39c0acdb</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RRh4">
+      <value>47.5k</value>
+      <footprint>TAF:AXIAL_P10.16</footprint>
+      <fields>
+        <field name="Footprint">TAF:AXIAL_P10.16</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="R" description=""/>
+      <property name="Sheetname" value="ladder"/>
+      <property name="Sheetfile" value="ladder.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>99b7f0c8-343f-5b35-be81-e224398072d7</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RRh5">
+      <value>16.2k</value>
+      <footprint>TAF:AXIAL_P10.16</footprint>
+      <fields>
+        <field name="Footprint">TAF:AXIAL_P10.16</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="R" description=""/>
+      <property name="Sheetname" value="ladder"/>
+      <property name="Sheetfile" value="ladder.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e2287a88-08d0-5b8f-99f7-2110f3cc3062</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RRh6">
+      <value>2.52k</value>
+      <footprint>TAF:AXIAL_P10.16</footprint>
+      <fields>
+        <field name="Footprint">TAF:AXIAL_P10.16</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="R" description=""/>
+      <property name="Sheetname" value="ladder"/>
+      <property name="Sheetfile" value="ladder.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7586ee96-3922-56fd-a137-3d0d1470f176</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RRs0a">
+      <value>1.43k</value>
+      <footprint>TAF:AXIAL_P10.16</footprint>
+      <fields>
+        <field name="Footprint">TAF:AXIAL_P10.16</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="R" description=""/>
+      <property name="Sheetname" value="ladder"/>
+      <property name="Sheetfile" value="ladder.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7dd46507-26ab-5c31-990a-2a3f74e3608f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RRs0b">
+      <value>1.43k</value>
+      <footprint>TAF:AXIAL_P10.16</footprint>
+      <fields>
+        <field name="Footprint">TAF:AXIAL_P10.16</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="R" description=""/>
+      <property name="Sheetname" value="ladder"/>
+      <property name="Sheetfile" value="ladder.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a0336ad2-5996-56f9-9d07-dd2033d137e1</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RRs1a">
+      <value>2.87k</value>
+      <footprint>TAF:AXIAL_P10.16</footprint>
+      <fields>
+        <field name="Footprint">TAF:AXIAL_P10.16</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="R" description=""/>
+      <property name="Sheetname" value="ladder"/>
+      <property name="Sheetfile" value="ladder.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2a241182-0d66-53da-9b05-2d6e649ece88</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RRs1b">
+      <value>2.87k</value>
+      <footprint>TAF:AXIAL_P10.16</footprint>
+      <fields>
+        <field name="Footprint">TAF:AXIAL_P10.16</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="R" description=""/>
+      <property name="Sheetname" value="ladder"/>
+      <property name="Sheetfile" value="ladder.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>62edf8db-4ef5-5271-843f-d6a9d2377db4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RRs2a">
+      <value>5.76k</value>
+      <footprint>TAF:AXIAL_P10.16</footprint>
+      <fields>
+        <field name="Footprint">TAF:AXIAL_P10.16</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="R" description=""/>
+      <property name="Sheetname" value="ladder"/>
+      <property name="Sheetfile" value="ladder.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c40f3f8d-2e0c-5b3d-8d47-1eba0068e7cd</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RRs2b">
+      <value>5.76k</value>
+      <footprint>TAF:AXIAL_P10.16</footprint>
+      <fields>
+        <field name="Footprint">TAF:AXIAL_P10.16</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="R" description=""/>
+      <property name="Sheetname" value="ladder"/>
+      <property name="Sheetfile" value="ladder.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>299d3ab6-a0af-580f-beca-ac1ea7951679</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RRs3a">
+      <value>11.3k</value>
+      <footprint>TAF:AXIAL_P10.16</footprint>
+      <fields>
+        <field name="Footprint">TAF:AXIAL_P10.16</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="R" description=""/>
+      <property name="Sheetname" value="ladder"/>
+      <property name="Sheetfile" value="ladder.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6e05ba2a-0b4d-5327-a0e5-7fc311c2d59b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RRs3b">
+      <value>11.3k</value>
+      <footprint>TAF:AXIAL_P10.16</footprint>
+      <fields>
+        <field name="Footprint">TAF:AXIAL_P10.16</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="R" description=""/>
+      <property name="Sheetname" value="ladder"/>
+      <property name="Sheetfile" value="ladder.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3660412a-1c77-5524-9b14-eeacbab81cd2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RRs4a">
+      <value>21.5k</value>
+      <footprint>TAF:AXIAL_P10.16</footprint>
+      <fields>
+        <field name="Footprint">TAF:AXIAL_P10.16</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="R" description=""/>
+      <property name="Sheetname" value="ladder"/>
+      <property name="Sheetfile" value="ladder.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5af62f41-1dd7-5eb1-a3de-20f180e99041</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RRs4b">
+      <value>21.5k</value>
+      <footprint>TAF:AXIAL_P10.16</footprint>
+      <fields>
+        <field name="Footprint">TAF:AXIAL_P10.16</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="R" description=""/>
+      <property name="Sheetname" value="ladder"/>
+      <property name="Sheetfile" value="ladder.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f2ca838e-01c9-50ea-9fc1-2e7730589d78</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RRs5a">
+      <value>36.5k</value>
+      <footprint>TAF:AXIAL_P10.16</footprint>
+      <fields>
+        <field name="Footprint">TAF:AXIAL_P10.16</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="R" description=""/>
+      <property name="Sheetname" value="ladder"/>
+      <property name="Sheetfile" value="ladder.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8b6043e6-af7f-5532-b6ae-62a47cecb25a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RRs5b">
+      <value>36.5k</value>
+      <footprint>TAF:AXIAL_P10.16</footprint>
+      <fields>
+        <field name="Footprint">TAF:AXIAL_P10.16</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="R" description=""/>
+      <property name="Sheetname" value="ladder"/>
+      <property name="Sheetfile" value="ladder.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9d4eef42-1a6e-5e33-acbb-fc38ec279f9f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RRs6a">
+      <value>47.5k</value>
+      <footprint>TAF:AXIAL_P10.16</footprint>
+      <fields>
+        <field name="Footprint">TAF:AXIAL_P10.16</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="R" description=""/>
+      <property name="Sheetname" value="ladder"/>
+      <property name="Sheetfile" value="ladder.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0dfbf52f-be35-5373-b70d-851d78d8d299</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RRs6b">
+      <value>47.5k</value>
+      <footprint>TAF:AXIAL_P10.16</footprint>
+      <fields>
+        <field name="Footprint">TAF:AXIAL_P10.16</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="R" description=""/>
+      <property name="Sheetname" value="ladder"/>
+      <property name="Sheetfile" value="ladder.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>85146414-eb3b-5d91-98ee-7b4e09ac4d3c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U1">
+      <value>ULN2803A</value>
+      <footprint>TAF:DIP18</footprint>
+      <fields>
+        <field name="Footprint">TAF:DIP18</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="IC_18_91010" description=""/>
+      <property name="Sheetname" value="ladder"/>
+      <property name="Sheetfile" value="ladder.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>49e2be42-7d0d-5c28-9b29-d0b83e512f65</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="9"/>
+            <pin num="10"/>
+            <pin num="11"/>
+            <pin num="12"/>
+            <pin num="13"/>
+            <pin num="14"/>
+            <pin num="15"/>
+            <pin num="16"/>
+            <pin num="17"/>
+            <pin num="18"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="TAF" part="CONN_3_863897">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">CONN_3_863897</field>
+        <field name="Footprint">TAF:TERM_3_P5.08</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+        <pin num="3" name="3" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="TAF" part="CONN_9_449379">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">CONN_9_449379</field>
+        <field name="Footprint">TAF:HDR_1x9</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+        <pin num="3" name="3" type="passive"/>
+        <pin num="4" name="4" type="passive"/>
+        <pin num="5" name="5" type="passive"/>
+        <pin num="6" name="6" type="passive"/>
+        <pin num="7" name="7" type="passive"/>
+        <pin num="8" name="8" type="passive"/>
+        <pin num="9" name="9" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="TAF" part="IC_18_91010">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">IC_18_91010</field>
+        <field name="Footprint">TAF:DIP18</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="IN1" type="passive"/>
+        <pin num="2" name="IN2" type="passive"/>
+        <pin num="3" name="IN3" type="passive"/>
+        <pin num="4" name="IN4" type="passive"/>
+        <pin num="5" name="IN5" type="passive"/>
+        <pin num="6" name="IN6" type="passive"/>
+        <pin num="7" name="IN7" type="passive"/>
+        <pin num="8" name="IN8" type="passive"/>
+        <pin num="9" name="GND" type="passive"/>
+        <pin num="10" name="COM" type="passive"/>
+        <pin num="11" name="O8" type="passive"/>
+        <pin num="12" name="O7" type="passive"/>
+        <pin num="13" name="O6" type="passive"/>
+        <pin num="14" name="O5" type="passive"/>
+        <pin num="15" name="O4" type="passive"/>
+        <pin num="16" name="O3" type="passive"/>
+        <pin num="17" name="O2" type="passive"/>
+        <pin num="18" name="O1" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="TAF" part="R">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">R</field>
+        <field name="Footprint">TAF:AXIAL_P10.16</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="TAF" part="RELAY_8_8929">
+      <fields>
+        <field name="Reference">K</field>
+        <field name="Value">RELAY_8_8929</field>
+        <field name="Footprint">TAF:RELAY_DPDT_PLACEHOLDER</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="COIL+" type="passive"/>
+        <pin num="2" name="COIL-" type="passive"/>
+        <pin num="3" name="COM1" type="passive"/>
+        <pin num="4" name="NO1" type="passive"/>
+        <pin num="5" name="NC2" type="passive"/>
+        <pin num="6" name="NO2" type="passive"/>
+        <pin num="7" name="COM2" type="passive"/>
+        <pin num="8" name="NC1" type="passive"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="TAF">
+      <uri>${KIPRJMOD}/TAF.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="/+12V" class="Default">
+      <node ref="J1" pin="8" pinfunction="8_8" pintype="passive"/>
+      <node ref="KL0" pin="1" pinfunction="COIL+_1" pintype="passive"/>
+      <node ref="KL1" pin="1" pinfunction="COIL+_1" pintype="passive"/>
+      <node ref="KL2" pin="1" pinfunction="COIL+_1" pintype="passive"/>
+      <node ref="KL3" pin="1" pinfunction="COIL+_1" pintype="passive"/>
+      <node ref="KL4" pin="1" pinfunction="COIL+_1" pintype="passive"/>
+      <node ref="KL5" pin="1" pinfunction="COIL+_1" pintype="passive"/>
+      <node ref="KL6" pin="1" pinfunction="COIL+_1" pintype="passive"/>
+      <node ref="KR0" pin="1" pinfunction="COIL+_1" pintype="passive"/>
+      <node ref="KR1" pin="1" pinfunction="COIL+_1" pintype="passive"/>
+      <node ref="KR2" pin="1" pinfunction="COIL+_1" pintype="passive"/>
+      <node ref="KR3" pin="1" pinfunction="COIL+_1" pintype="passive"/>
+      <node ref="KR4" pin="1" pinfunction="COIL+_1" pintype="passive"/>
+      <node ref="KR5" pin="1" pinfunction="COIL+_1" pintype="passive"/>
+      <node ref="KR6" pin="1" pinfunction="COIL+_1" pintype="passive"/>
+      <node ref="U1" pin="10" pinfunction="COM_10" pintype="passive"/>
+    </net>
+    <net code="2" name="/COIL0" class="Default">
+      <node ref="KL0" pin="2" pinfunction="COIL-_2" pintype="passive"/>
+      <node ref="KR0" pin="2" pinfunction="COIL-_2" pintype="passive"/>
+      <node ref="U1" pin="18" pinfunction="O1_18" pintype="passive"/>
+    </net>
+    <net code="3" name="/COIL1" class="Default">
+      <node ref="KL1" pin="2" pinfunction="COIL-_2" pintype="passive"/>
+      <node ref="KR1" pin="2" pinfunction="COIL-_2" pintype="passive"/>
+      <node ref="U1" pin="17" pinfunction="O2_17" pintype="passive"/>
+    </net>
+    <net code="4" name="/COIL2" class="Default">
+      <node ref="KL2" pin="2" pinfunction="COIL-_2" pintype="passive"/>
+      <node ref="KR2" pin="2" pinfunction="COIL-_2" pintype="passive"/>
+      <node ref="U1" pin="16" pinfunction="O3_16" pintype="passive"/>
+    </net>
+    <net code="5" name="/COIL3" class="Default">
+      <node ref="KL3" pin="2" pinfunction="COIL-_2" pintype="passive"/>
+      <node ref="KR3" pin="2" pinfunction="COIL-_2" pintype="passive"/>
+      <node ref="U1" pin="15" pinfunction="O4_15" pintype="passive"/>
+    </net>
+    <net code="6" name="/COIL4" class="Default">
+      <node ref="KL4" pin="2" pinfunction="COIL-_2" pintype="passive"/>
+      <node ref="KR4" pin="2" pinfunction="COIL-_2" pintype="passive"/>
+      <node ref="U1" pin="14" pinfunction="O5_14" pintype="passive"/>
+    </net>
+    <net code="7" name="/COIL5" class="Default">
+      <node ref="KL5" pin="2" pinfunction="COIL-_2" pintype="passive"/>
+      <node ref="KR5" pin="2" pinfunction="COIL-_2" pintype="passive"/>
+      <node ref="U1" pin="13" pinfunction="O6_13" pintype="passive"/>
+    </net>
+    <net code="8" name="/COIL6" class="Default">
+      <node ref="KL6" pin="2" pinfunction="COIL-_2" pintype="passive"/>
+      <node ref="KR6" pin="2" pinfunction="COIL-_2" pintype="passive"/>
+      <node ref="U1" pin="12" pinfunction="O7_12" pintype="passive"/>
+    </net>
+    <net code="9" name="/CTL0" class="Default">
+      <node ref="J1" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U1" pin="1" pinfunction="IN1_1" pintype="passive"/>
+    </net>
+    <net code="10" name="/CTL1" class="Default">
+      <node ref="J1" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U1" pin="2" pinfunction="IN2_2" pintype="passive"/>
+    </net>
+    <net code="11" name="/CTL2" class="Default">
+      <node ref="J1" pin="3" pinfunction="3_3" pintype="passive"/>
+      <node ref="U1" pin="3" pinfunction="IN3_3" pintype="passive"/>
+    </net>
+    <net code="12" name="/CTL3" class="Default">
+      <node ref="J1" pin="4" pinfunction="4_4" pintype="passive"/>
+      <node ref="U1" pin="4" pinfunction="IN4_4" pintype="passive"/>
+    </net>
+    <net code="13" name="/CTL4" class="Default">
+      <node ref="J1" pin="5" pinfunction="5_5" pintype="passive"/>
+      <node ref="U1" pin="5" pinfunction="IN5_5" pintype="passive"/>
+    </net>
+    <net code="14" name="/CTL5" class="Default">
+      <node ref="J1" pin="6" pinfunction="6_6" pintype="passive"/>
+      <node ref="U1" pin="6" pinfunction="IN6_6" pintype="passive"/>
+    </net>
+    <net code="15" name="/CTL6" class="Default">
+      <node ref="J1" pin="7" pinfunction="7_7" pintype="passive"/>
+      <node ref="U1" pin="7" pinfunction="IN7_7" pintype="passive"/>
+    </net>
+    <net code="16" name="/GND" class="Default">
+      <node ref="J1" pin="9" pinfunction="9_9" pintype="passive"/>
+      <node ref="J2" pin="3" pinfunction="3_3" pintype="passive"/>
+      <node ref="J3" pin="3" pinfunction="3_3" pintype="passive"/>
+      <node ref="RLh0" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="RLh1" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="RLh2" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="RLh3" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="RLh4" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="RLh5" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="RLh6" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="RRh0" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="RRh1" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="RRh2" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="RRh3" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="RRh4" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="RRh5" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="RRh6" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U1" pin="8" pinfunction="IN8_8" pintype="passive"/>
+      <node ref="U1" pin="9" pinfunction="GND_9" pintype="passive"/>
+    </net>
+    <net code="17" name="/L_BYP0" class="Default">
+      <node ref="KL0" pin="5" pinfunction="NC2_5" pintype="passive"/>
+      <node ref="KL0" pin="8" pinfunction="NC1_8" pintype="passive"/>
+    </net>
+    <net code="18" name="/L_BYP1" class="Default">
+      <node ref="KL1" pin="5" pinfunction="NC2_5" pintype="passive"/>
+      <node ref="KL1" pin="8" pinfunction="NC1_8" pintype="passive"/>
+    </net>
+    <net code="19" name="/L_BYP2" class="Default">
+      <node ref="KL2" pin="5" pinfunction="NC2_5" pintype="passive"/>
+      <node ref="KL2" pin="8" pinfunction="NC1_8" pintype="passive"/>
+    </net>
+    <net code="20" name="/L_BYP3" class="Default">
+      <node ref="KL3" pin="5" pinfunction="NC2_5" pintype="passive"/>
+      <node ref="KL3" pin="8" pinfunction="NC1_8" pintype="passive"/>
+    </net>
+    <net code="21" name="/L_BYP4" class="Default">
+      <node ref="KL4" pin="5" pinfunction="NC2_5" pintype="passive"/>
+      <node ref="KL4" pin="8" pinfunction="NC1_8" pintype="passive"/>
+    </net>
+    <net code="22" name="/L_BYP5" class="Default">
+      <node ref="KL5" pin="5" pinfunction="NC2_5" pintype="passive"/>
+      <node ref="KL5" pin="8" pinfunction="NC1_8" pintype="passive"/>
+    </net>
+    <net code="23" name="/L_BYP6" class="Default">
+      <node ref="KL6" pin="5" pinfunction="NC2_5" pintype="passive"/>
+      <node ref="KL6" pin="8" pinfunction="NC1_8" pintype="passive"/>
+    </net>
+    <net code="24" name="/L_IN" class="Default">
+      <node ref="J2" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="KL0" pin="3" pinfunction="COM1_3" pintype="passive"/>
+    </net>
+    <net code="25" name="/L_M0" class="Default">
+      <node ref="RLh0" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="RLs0a" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="RLs0b" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="26" name="/L_M1" class="Default">
+      <node ref="RLh1" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="RLs1a" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="RLs1b" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="27" name="/L_M2" class="Default">
+      <node ref="RLh2" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="RLs2a" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="RLs2b" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="28" name="/L_M3" class="Default">
+      <node ref="RLh3" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="RLs3a" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="RLs3b" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="29" name="/L_M4" class="Default">
+      <node ref="RLh4" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="RLs4a" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="RLs4b" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="30" name="/L_M5" class="Default">
+      <node ref="RLh5" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="RLs5a" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="RLs5b" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="31" name="/L_M6" class="Default">
+      <node ref="RLh6" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="RLs6a" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="RLs6b" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="32" name="/L_OUT" class="Default">
+      <node ref="J3" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="KL6" pin="7" pinfunction="COM2_7" pintype="passive"/>
+    </net>
+    <net code="33" name="/L_PA0" class="Default">
+      <node ref="KL0" pin="4" pinfunction="NO1_4" pintype="passive"/>
+      <node ref="RLs0a" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="34" name="/L_PA1" class="Default">
+      <node ref="KL1" pin="4" pinfunction="NO1_4" pintype="passive"/>
+      <node ref="RLs1a" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="35" name="/L_PA2" class="Default">
+      <node ref="KL2" pin="4" pinfunction="NO1_4" pintype="passive"/>
+      <node ref="RLs2a" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="36" name="/L_PA3" class="Default">
+      <node ref="KL3" pin="4" pinfunction="NO1_4" pintype="passive"/>
+      <node ref="RLs3a" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="37" name="/L_PA4" class="Default">
+      <node ref="KL4" pin="4" pinfunction="NO1_4" pintype="passive"/>
+      <node ref="RLs4a" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="38" name="/L_PA5" class="Default">
+      <node ref="KL5" pin="4" pinfunction="NO1_4" pintype="passive"/>
+      <node ref="RLs5a" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="39" name="/L_PA6" class="Default">
+      <node ref="KL6" pin="4" pinfunction="NO1_4" pintype="passive"/>
+      <node ref="RLs6a" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="40" name="/L_PB0" class="Default">
+      <node ref="KL0" pin="6" pinfunction="NO2_6" pintype="passive"/>
+      <node ref="RLs0b" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="41" name="/L_PB1" class="Default">
+      <node ref="KL1" pin="6" pinfunction="NO2_6" pintype="passive"/>
+      <node ref="RLs1b" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="42" name="/L_PB2" class="Default">
+      <node ref="KL2" pin="6" pinfunction="NO2_6" pintype="passive"/>
+      <node ref="RLs2b" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="43" name="/L_PB3" class="Default">
+      <node ref="KL3" pin="6" pinfunction="NO2_6" pintype="passive"/>
+      <node ref="RLs3b" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="44" name="/L_PB4" class="Default">
+      <node ref="KL4" pin="6" pinfunction="NO2_6" pintype="passive"/>
+      <node ref="RLs4b" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="45" name="/L_PB5" class="Default">
+      <node ref="KL5" pin="6" pinfunction="NO2_6" pintype="passive"/>
+      <node ref="RLs5b" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="46" name="/L_PB6" class="Default">
+      <node ref="KL6" pin="6" pinfunction="NO2_6" pintype="passive"/>
+      <node ref="RLs6b" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="47" name="/L_S0" class="Default">
+      <node ref="KL0" pin="7" pinfunction="COM2_7" pintype="passive"/>
+      <node ref="KL1" pin="3" pinfunction="COM1_3" pintype="passive"/>
+    </net>
+    <net code="48" name="/L_S1" class="Default">
+      <node ref="KL1" pin="7" pinfunction="COM2_7" pintype="passive"/>
+      <node ref="KL2" pin="3" pinfunction="COM1_3" pintype="passive"/>
+    </net>
+    <net code="49" name="/L_S2" class="Default">
+      <node ref="KL2" pin="7" pinfunction="COM2_7" pintype="passive"/>
+      <node ref="KL3" pin="3" pinfunction="COM1_3" pintype="passive"/>
+    </net>
+    <net code="50" name="/L_S3" class="Default">
+      <node ref="KL3" pin="7" pinfunction="COM2_7" pintype="passive"/>
+      <node ref="KL4" pin="3" pinfunction="COM1_3" pintype="passive"/>
+    </net>
+    <net code="51" name="/L_S4" class="Default">
+      <node ref="KL4" pin="7" pinfunction="COM2_7" pintype="passive"/>
+      <node ref="KL5" pin="3" pinfunction="COM1_3" pintype="passive"/>
+    </net>
+    <net code="52" name="/L_S5" class="Default">
+      <node ref="KL5" pin="7" pinfunction="COM2_7" pintype="passive"/>
+      <node ref="KL6" pin="3" pinfunction="COM1_3" pintype="passive"/>
+    </net>
+    <net code="53" name="/R_BYP0" class="Default">
+      <node ref="KR0" pin="5" pinfunction="NC2_5" pintype="passive"/>
+      <node ref="KR0" pin="8" pinfunction="NC1_8" pintype="passive"/>
+    </net>
+    <net code="54" name="/R_BYP1" class="Default">
+      <node ref="KR1" pin="5" pinfunction="NC2_5" pintype="passive"/>
+      <node ref="KR1" pin="8" pinfunction="NC1_8" pintype="passive"/>
+    </net>
+    <net code="55" name="/R_BYP2" class="Default">
+      <node ref="KR2" pin="5" pinfunction="NC2_5" pintype="passive"/>
+      <node ref="KR2" pin="8" pinfunction="NC1_8" pintype="passive"/>
+    </net>
+    <net code="56" name="/R_BYP3" class="Default">
+      <node ref="KR3" pin="5" pinfunction="NC2_5" pintype="passive"/>
+      <node ref="KR3" pin="8" pinfunction="NC1_8" pintype="passive"/>
+    </net>
+    <net code="57" name="/R_BYP4" class="Default">
+      <node ref="KR4" pin="5" pinfunction="NC2_5" pintype="passive"/>
+      <node ref="KR4" pin="8" pinfunction="NC1_8" pintype="passive"/>
+    </net>
+    <net code="58" name="/R_BYP5" class="Default">
+      <node ref="KR5" pin="5" pinfunction="NC2_5" pintype="passive"/>
+      <node ref="KR5" pin="8" pinfunction="NC1_8" pintype="passive"/>
+    </net>
+    <net code="59" name="/R_BYP6" class="Default">
+      <node ref="KR6" pin="5" pinfunction="NC2_5" pintype="passive"/>
+      <node ref="KR6" pin="8" pinfunction="NC1_8" pintype="passive"/>
+    </net>
+    <net code="60" name="/R_IN" class="Default">
+      <node ref="J2" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="KR0" pin="3" pinfunction="COM1_3" pintype="passive"/>
+    </net>
+    <net code="61" name="/R_M0" class="Default">
+      <node ref="RRh0" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="RRs0a" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="RRs0b" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="62" name="/R_M1" class="Default">
+      <node ref="RRh1" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="RRs1a" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="RRs1b" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="63" name="/R_M2" class="Default">
+      <node ref="RRh2" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="RRs2a" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="RRs2b" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="64" name="/R_M3" class="Default">
+      <node ref="RRh3" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="RRs3a" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="RRs3b" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="65" name="/R_M4" class="Default">
+      <node ref="RRh4" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="RRs4a" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="RRs4b" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="66" name="/R_M5" class="Default">
+      <node ref="RRh5" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="RRs5a" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="RRs5b" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="67" name="/R_M6" class="Default">
+      <node ref="RRh6" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="RRs6a" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="RRs6b" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="68" name="/R_OUT" class="Default">
+      <node ref="J3" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="KR6" pin="7" pinfunction="COM2_7" pintype="passive"/>
+    </net>
+    <net code="69" name="/R_PA0" class="Default">
+      <node ref="KR0" pin="4" pinfunction="NO1_4" pintype="passive"/>
+      <node ref="RRs0a" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="70" name="/R_PA1" class="Default">
+      <node ref="KR1" pin="4" pinfunction="NO1_4" pintype="passive"/>
+      <node ref="RRs1a" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="71" name="/R_PA2" class="Default">
+      <node ref="KR2" pin="4" pinfunction="NO1_4" pintype="passive"/>
+      <node ref="RRs2a" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="72" name="/R_PA3" class="Default">
+      <node ref="KR3" pin="4" pinfunction="NO1_4" pintype="passive"/>
+      <node ref="RRs3a" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="73" name="/R_PA4" class="Default">
+      <node ref="KR4" pin="4" pinfunction="NO1_4" pintype="passive"/>
+      <node ref="RRs4a" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="74" name="/R_PA5" class="Default">
+      <node ref="KR5" pin="4" pinfunction="NO1_4" pintype="passive"/>
+      <node ref="RRs5a" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="75" name="/R_PA6" class="Default">
+      <node ref="KR6" pin="4" pinfunction="NO1_4" pintype="passive"/>
+      <node ref="RRs6a" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="76" name="/R_PB0" class="Default">
+      <node ref="KR0" pin="6" pinfunction="NO2_6" pintype="passive"/>
+      <node ref="RRs0b" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="77" name="/R_PB1" class="Default">
+      <node ref="KR1" pin="6" pinfunction="NO2_6" pintype="passive"/>
+      <node ref="RRs1b" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="78" name="/R_PB2" class="Default">
+      <node ref="KR2" pin="6" pinfunction="NO2_6" pintype="passive"/>
+      <node ref="RRs2b" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="79" name="/R_PB3" class="Default">
+      <node ref="KR3" pin="6" pinfunction="NO2_6" pintype="passive"/>
+      <node ref="RRs3b" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="80" name="/R_PB4" class="Default">
+      <node ref="KR4" pin="6" pinfunction="NO2_6" pintype="passive"/>
+      <node ref="RRs4b" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="81" name="/R_PB5" class="Default">
+      <node ref="KR5" pin="6" pinfunction="NO2_6" pintype="passive"/>
+      <node ref="RRs5b" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="82" name="/R_PB6" class="Default">
+      <node ref="KR6" pin="6" pinfunction="NO2_6" pintype="passive"/>
+      <node ref="RRs6b" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="83" name="/R_S0" class="Default">
+      <node ref="KR0" pin="7" pinfunction="COM2_7" pintype="passive"/>
+      <node ref="KR1" pin="3" pinfunction="COM1_3" pintype="passive"/>
+    </net>
+    <net code="84" name="/R_S1" class="Default">
+      <node ref="KR1" pin="7" pinfunction="COM2_7" pintype="passive"/>
+      <node ref="KR2" pin="3" pinfunction="COM1_3" pintype="passive"/>
+    </net>
+    <net code="85" name="/R_S2" class="Default">
+      <node ref="KR2" pin="7" pinfunction="COM2_7" pintype="passive"/>
+      <node ref="KR3" pin="3" pinfunction="COM1_3" pintype="passive"/>
+    </net>
+    <net code="86" name="/R_S3" class="Default">
+      <node ref="KR3" pin="7" pinfunction="COM2_7" pintype="passive"/>
+      <node ref="KR4" pin="3" pinfunction="COM1_3" pintype="passive"/>
+    </net>
+    <net code="87" name="/R_S4" class="Default">
+      <node ref="KR4" pin="7" pinfunction="COM2_7" pintype="passive"/>
+      <node ref="KR5" pin="3" pinfunction="COM1_3" pintype="passive"/>
+    </net>
+    <net code="88" name="/R_S5" class="Default">
+      <node ref="KR5" pin="7" pinfunction="COM2_7" pintype="passive"/>
+      <node ref="KR6" pin="3" pinfunction="COM1_3" pintype="passive"/>
+    </net>
+    <net code="89" name="unconnected-(U1-O8-Pad11)" class="Default">
+      <node ref="U1" pin="11" pinfunction="O8_11" pintype="passive+no_connect"/>
+    </net>
+  </nets>
+</export>

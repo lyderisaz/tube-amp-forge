@@ -1,0 +1,105 @@
+** Drc report for phono_channel.kicad_pcb **
+** Created on 2026-12-05T05:53:29 **
+** Report includes: Errors, Warnings, Exclusions **
+
+** Found 29 DRC violations **
+[lib_footprint_issues]: The current configuration does not include the footprint library 'TAF'
+    Local override; warning
+    @(12.4460 mm, 9.9060 mm): Footprint J1
+[lib_footprint_issues]: The current configuration does not include the footprint library 'TAF'
+    Local override; warning
+    @(27.1780 mm, 9.9060 mm): Footprint J2
+[lib_footprint_issues]: The current configuration does not include the footprint library 'TAF'
+    Local override; warning
+    @(51.8160 mm, 9.9060 mm): Footprint J3
+[lib_footprint_issues]: The current configuration does not include the footprint library 'TAF'
+    Local override; warning
+    @(13.4620 mm, 21.5900 mm): Footprint Rload
+[lib_footprint_issues]: The current configuration does not include the footprint library 'TAF'
+    Local override; warning
+    @(27.6860 mm, 21.5900 mm): Footprint Cinput
+[lib_footprint_issues]: The current configuration does not include the footprint library 'TAF'
+    Local override; warning
+    @(40.3860 mm, 21.5900 mm): Footprint Cic
+[lib_footprint_issues]: The current configuration does not include the footprint library 'TAF'
+    Local override; warning
+    @(55.8800 mm, 21.5900 mm): Footprint Rgrid1
+[lib_footprint_issues]: The current configuration does not include the footprint library 'TAF'
+    Local override; warning
+    @(13.4620 mm, 31.4960 mm): Footprint Rplate1
+[lib_footprint_issues]: The current configuration does not include the footprint library 'TAF'
+    Local override; warning
+    @(30.2260 mm, 31.4960 mm): Footprint Rk1
+[lib_footprint_issues]: The current configuration does not include the footprint library 'TAF'
+    Local override; warning
+    @(50.2920 mm, 39.8780 mm): Footprint V1
+[lib_footprint_issues]: The current configuration does not include the footprint library 'TAF'
+    Local override; warning
+    @(69.0880 mm, 31.4960 mm): Footprint Ccouple1
+[lib_footprint_issues]: The current configuration does not include the footprint library 'TAF'
+    Local override; warning
+    @(84.3280 mm, 31.4960 mm): Footprint Rgrid2
+[lib_footprint_issues]: The current configuration does not include the footprint library 'TAF'
+    Local override; warning
+    @(101.0920 mm, 31.4960 mm): Footprint Rk2
+[lib_footprint_issues]: The current configuration does not include the footprint library 'TAF'
+    Local override; warning
+    @(12.1920 mm, 58.4200 mm): Footprint Ccouple2
+[lib_footprint_issues]: The current configuration does not include the footprint library 'TAF'
+    Local override; warning
+    @(27.6860 mm, 58.4200 mm): Footprint Rr1
+[lib_footprint_issues]: The current configuration does not include the footprint library 'TAF'
+    Local override; warning
+    @(44.1960 mm, 58.4200 mm): Footprint Rr2
+[lib_footprint_issues]: The current configuration does not include the footprint library 'TAF'
+    Local override; warning
+    @(59.6900 mm, 58.4200 mm): Footprint Cr2
+[lib_footprint_issues]: The current configuration does not include the footprint library 'TAF'
+    Local override; warning
+    @(74.9300 mm, 58.4200 mm): Footprint Cr1
+[lib_footprint_issues]: The current configuration does not include the footprint library 'TAF'
+    Local override; warning
+    @(12.1920 mm, 68.5800 mm): Footprint Cout
+[lib_footprint_issues]: The current configuration does not include the footprint library 'TAF'
+    Local override; warning
+    @(27.6860 mm, 68.5800 mm): Footprint Rgrid3
+[lib_footprint_issues]: The current configuration does not include the footprint library 'TAF'
+    Local override; warning
+    @(44.1960 mm, 68.5800 mm): Footprint Rplate3
+[lib_footprint_issues]: The current configuration does not include the footprint library 'TAF'
+    Local override; warning
+    @(60.9600 mm, 68.5800 mm): Footprint Rk3
+[lib_footprint_issues]: The current configuration does not include the footprint library 'TAF'
+    Local override; warning
+    @(74.9300 mm, 68.5800 mm): Footprint Ck3
+[lib_footprint_issues]: The current configuration does not include the footprint library 'TAF'
+    Local override; warning
+    @(92.4560 mm, 76.9620 mm): Footprint V2
+[lib_footprint_issues]: The current configuration does not include the footprint library 'TAF'
+    Local override; warning
+    @(111.2520 mm, 68.5800 mm): Footprint Ccouple3
+[lib_footprint_issues]: The current configuration does not include the footprint library 'TAF'
+    Local override; warning
+    @(126.7460 mm, 68.5800 mm): Footprint Rgrid4
+[lib_footprint_issues]: The current configuration does not include the footprint library 'TAF'
+    Local override; warning
+    @(143.2560 mm, 68.5800 mm): Footprint Rk4
+[lib_footprint_issues]: The current configuration does not include the footprint library 'TAF'
+    Local override; warning
+    @(158.7500 mm, 68.5800 mm): Footprint Cout_phono
+[lib_footprint_issues]: The current configuration does not include the footprint library 'TAF'
+    Local override; warning
+    @(173.9900 mm, 68.5800 mm): Footprint Rload_out
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **

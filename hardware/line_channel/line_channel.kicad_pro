@@ -23,9 +23,26 @@
         "schematic_color": "rgba(0, 0, 0, 0.000)"
       },
       {
-        "name": "HV",
+        "name": "HV0.8",
         "clearance": 0.8,
         "track_width": 0.5,
+        "via_diameter": 0.9,
+        "via_drill": 0.5,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "wire_width": 6,
+        "bus_width": 12,
+        "line_style": 0,
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "schematic_color": "rgba(0, 0, 0, 0.000)"
+      },
+      {
+        "name": "HV0.6",
+        "clearance": 0.6,
+        "track_width": 0.4,
         "via_diameter": 0.9,
         "via_drill": 0.5,
         "diff_pair_gap": 0.25,
@@ -47,15 +64,15 @@
     "netclass_assignments": null,
     "netclass_patterns": [
       {
-        "netclass": "HV",
+        "netclass": "HV0.8",
         "pattern": "/HV250"
       },
       {
-        "netclass": "HV",
+        "netclass": "HV0.6",
         "pattern": "/HV180"
       },
       {
-        "netclass": "HV",
+        "netclass": "HV0.6",
         "pattern": "/VNEG150"
       }
     ]

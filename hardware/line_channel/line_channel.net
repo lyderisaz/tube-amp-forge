@@ -2,7 +2,7 @@
 <export version="E">
   <design>
     <source>/home/runner/work/tube-amp-forge/tube-amp-forge/hardware/line_channel/line_channel.kicad_sch</source>
-    <date>2026-12-05T01:36:03</date>
+    <date>2026-12-05T05:54:15</date>
     <tool>Eeschema 10.0.8-10.0.8~ubuntu24.04.1</tool>
     <sheet number="1" name="/" tstamps="/">
       <title_block>
@@ -406,7 +406,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="CONN_2_668658" description=""/>
+      <libsource lib="TAF" part="CONN_2_182285" description=""/>
       <property name="Sheetname" value="line_channel"/>
       <property name="Sheetfile" value="line_channel.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -428,7 +428,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="CONN_2_668658" description=""/>
+      <libsource lib="TAF" part="CONN_2_182285" description=""/>
       <property name="Sheetname" value="line_channel"/>
       <property name="Sheetfile" value="line_channel.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -450,7 +450,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="CONN_3_276803" description=""/>
+      <libsource lib="TAF" part="CONN_3_2369" description=""/>
       <property name="Sheetname" value="line_channel"/>
       <property name="Sheetfile" value="line_channel.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -473,7 +473,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="CONN_8_99974" description=""/>
+      <libsource lib="TAF" part="CONN_8_759619" description=""/>
       <property name="Sheetname" value="line_channel"/>
       <property name="Sheetfile" value="line_channel.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -1359,7 +1359,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="TUBE_9_916360" description=""/>
+      <libsource lib="TAF" part="TUBE_9_91650" description=""/>
       <property name="Sheetname" value="line_channel"/>
       <property name="Sheetfile" value="line_channel.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -1388,7 +1388,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="TUBE_9_916360" description=""/>
+      <libsource lib="TAF" part="TUBE_9_91650" description=""/>
       <property name="Sheetname" value="line_channel"/>
       <property name="Sheetfile" value="line_channel.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -1417,7 +1417,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="TUBE_9_916360" description=""/>
+      <libsource lib="TAF" part="TUBE_9_91650" description=""/>
       <property name="Sheetname" value="line_channel"/>
       <property name="Sheetfile" value="line_channel.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -1446,7 +1446,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="TUBE_9_916360" description=""/>
+      <libsource lib="TAF" part="TUBE_9_91650" description=""/>
       <property name="Sheetname" value="line_channel"/>
       <property name="Sheetfile" value="line_channel.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -1475,7 +1475,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="TUBE_9_916360" description=""/>
+      <libsource lib="TAF" part="TUBE_9_91650" description=""/>
       <property name="Sheetname" value="line_channel"/>
       <property name="Sheetfile" value="line_channel.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -1504,7 +1504,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="TUBE_9_916360" description=""/>
+      <libsource lib="TAF" part="TUBE_9_91650" description=""/>
       <property name="Sheetname" value="line_channel"/>
       <property name="Sheetfile" value="line_channel.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -1533,7 +1533,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="TUBE_9_916360" description=""/>
+      <libsource lib="TAF" part="TUBE_9_91650" description=""/>
       <property name="Sheetname" value="line_channel"/>
       <property name="Sheetfile" value="line_channel.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -1569,10 +1569,10 @@
         <pin num="2" name="2" type="passive"/>
       </pins>
     </libpart>
-    <libpart lib="TAF" part="CONN_2_668658">
+    <libpart lib="TAF" part="CONN_2_182285">
       <fields>
         <field name="Reference">J</field>
-        <field name="Value">CONN_2_668658</field>
+        <field name="Value">CONN_2_182285</field>
         <field name="Footprint">TAF:TERM_2_P5.08</field>
         <field name="Datasheet"/>
         <field name="Description"/>
@@ -1582,10 +1582,10 @@
         <pin num="2" name="2" type="passive"/>
       </pins>
     </libpart>
-    <libpart lib="TAF" part="CONN_3_276803">
+    <libpart lib="TAF" part="CONN_3_2369">
       <fields>
         <field name="Reference">J</field>
-        <field name="Value">CONN_3_276803</field>
+        <field name="Value">CONN_3_2369</field>
         <field name="Footprint">TAF:TERM_3_P5.08</field>
         <field name="Datasheet"/>
         <field name="Description"/>
@@ -1596,10 +1596,10 @@
         <pin num="3" name="3" type="passive"/>
       </pins>
     </libpart>
-    <libpart lib="TAF" part="CONN_8_99974">
+    <libpart lib="TAF" part="CONN_8_759619">
       <fields>
         <field name="Reference">J</field>
-        <field name="Value">CONN_8_99974</field>
+        <field name="Value">CONN_8_759619</field>
         <field name="Footprint">TAF:TERM_8_P5.08</field>
         <field name="Datasheet"/>
         <field name="Description"/>
@@ -1641,10 +1641,10 @@
         <pin num="2" name="2" type="passive"/>
       </pins>
     </libpart>
-    <libpart lib="TAF" part="TUBE_9_916360">
+    <libpart lib="TAF" part="TUBE_9_91650">
       <fields>
         <field name="Reference">V</field>
-        <field name="Value">TUBE_9_916360</field>
+        <field name="Value">TUBE_9_91650</field>
         <field name="Footprint">TAF:NOVAL9</field>
         <field name="Datasheet"/>
         <field name="Description"/>
@@ -1772,7 +1772,7 @@
       <node ref="V6" pin="9" pinfunction="HCT_9" pintype="passive"/>
       <node ref="V7" pin="9" pinfunction="HCT_9" pintype="passive"/>
     </net>
-    <net code="14" name="/HV180" class="HV">
+    <net code="14" name="/HV180" class="HV0.6">
       <node ref="J4" pin="2" pinfunction="2_2" pintype="passive"/>
       <node ref="RpA" pin="1" pinfunction="1_1" pintype="passive"/>
       <node ref="RpB" pin="1" pinfunction="1_1" pintype="passive"/>
@@ -1780,7 +1780,7 @@
       <node ref="V7" pin="1" pinfunction="A2_1" pintype="passive"/>
       <node ref="V7" pin="6" pinfunction="A1_6" pintype="passive"/>
     </net>
-    <net code="15" name="/HV250" class="HV">
+    <net code="15" name="/HV250" class="HV0.8">
       <node ref="J4" pin="1" pinfunction="1_1" pintype="passive"/>
       <node ref="Rp1" pin="1" pinfunction="1_1" pintype="passive"/>
       <node ref="Rp2" pin="1" pinfunction="1_1" pintype="passive"/>
@@ -1924,7 +1924,7 @@
       <node ref="Rvol" pin="2" pinfunction="2_2" pintype="passive"/>
       <node ref="V1" pin="7" pinfunction="G1_7" pintype="passive"/>
     </net>
-    <net code="44" name="/VNEG150" class="HV">
+    <net code="44" name="/VNEG150" class="HV0.6">
       <node ref="J4" pin="5" pinfunction="5_5" pintype="passive"/>
       <node ref="RgcDiv" pin="2" pinfunction="2_2" pintype="passive"/>
       <node ref="Rkcc" pin="2" pinfunction="2_2" pintype="passive"/>

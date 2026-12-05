@@ -1,0 +1,43 @@
+== Load ==
+I total 203.4-222.9 mA; 89 % of GZ34S datasheet 250 mA point
+
+== Raw rail and cascade ==
+mains x0.90: Vraw 297 V, Vx 263.6 V, ripple C1 47.4 Vpp, C2 1.07 Vpp
+mains x1.00: Vraw 330 V, Vx 296.6 V, ripple C1 47.4 Vpp, C2 1.07 Vpp
+mains x1.10: Vraw 363 V, Vx 329.6 V, ripple C1 47.4 Vpp, C2 1.07 Vpp
+Vx range 263.0..332.5 V; headroom over 250 V at min mains 13.0 V
+
+== Dissipation (worst case: high mains, low load for pass1) ==
+R1 7.5 W (use 25 W wirewound); pass 250 V 18.4 W; pass 180 V 8.8 W
+total B+ chain loss at worst case 34.7 W; delivered 46.9 W
+
+== Regulator ripple (series pass, input ripple through Vx node) ==
+40 dB regulator rejection: rail ripple 10707 uV pp; after 1k/470uF island 36.3 uV pp @100 Hz
+60 dB regulator rejection: rail ripple 1071 uV pp; after 1k/470uF island 3.6 uV pp @100 Hz
+
+== Stored energy and bleeders ==
+no-load peak 467 V; stored energy ~70 J (C1+C2 at no-load peak, rail caps at 250 V)
+bleeder 33 k total (2x 68 k / 3 W): P at 330 V = 3.30 W, discharge to 60 V in 65 s (worst case, bleeders only)
+
+== Heater schedule (VA from datasheet currents) ==
+GZ34S (5 V, isolated): 5.0 V x 1.9 A = 9.50 VA
+AC-A output: 2xECC99 (1.6 A) + 4xE88CC XLR (1.2 A): 6.3 V x 2.8 A = 17.64 VA
+AC-B line/tone/volume/6E5: 4xECC83S + 2xE88CC + 2x6E5: 6.3 V x 2.4 A = 15.12 VA
+DC phono: 2xECC83S + 2xE88CC: 6.3 V x 1.2 A = 7.56 VA
+total heater VA 49.82
+Winding spec: 5 V/2.0 A; 6.3 V/3.5 A; 6.3 V/3.0 A; 8.0 V/2.0 A (DC regulator)
+rated heater VA 66.9
+phono DC reg: mains x0.9: Vin ~8.6 V, drop 2.3 V, P 2.7 W (min headroom needed 2.5 V for LM338)
+phono DC reg: mains x1.1: Vin ~10.8 V, drop 4.5 V, P 5.5 W (min headroom needed 2.5 V for LM338)
+
+== Heater-cathode check at +30 V elevation ==
+E88CC MM input: run Vh-Vk=+27.6 V (<= 60), Vk-Vh=-27.6 V (<= 120), warm-up Vh-Vk=30 V -> OK
+E88CC MM follower: run Vh-Vk=-51.7 V (<= 60), Vk-Vh=+51.7 V (<= 120), warm-up Vh-Vk=30 V -> OK
+E88CC XLR input: run Vh-Vk=+28.0 V (<= 60), Vk-Vh=-28.0 V (<= 120), warm-up Vh-Vk=30 V -> OK
+E88CC XLR follower: run Vh-Vk=-70.2 V (<= 60), Vk-Vh=+70.2 V (<= 120), warm-up Vh-Vk=30 V -> OK
+ECC83S gain: run Vh-Vk=+28.9 V (<= 100), Vk-Vh=-28.9 V (<= 100), warm-up Vh-Vk=30 V -> OK
+ECC83S follower: run Vh-Vk=-50.8 V (<= 100), Vk-Vh=+50.8 V (<= 100), warm-up Vh-Vk=30 V -> OK
+ECC99 follower (Vk~100 V): run Vh-Vk=-70.0 V (<= 200), Vk-Vh=+70.0 V (<= 200), warm-up Vh-Vk=30 V -> OK
+6E5 (Vk~0): run Vh-Vk=+30.0 V (<= 90), Vk-Vh=-30.0 V (<= 90), warm-up Vh-Vk=30 V -> OK
+
+All checks passed

@@ -1,0 +1,60 @@
+name: Amplifier boards CAD v1
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'scripts/cad/forge/**'
+      - 'scripts/cad/build_board.py'
+      - '.github/workflows/amp-boards-cad-v1.yml'
+permissions:
+  contents: write
+concurrency:
+  group: amp-boards-cad-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  boards:
+    runs-on: ubuntu-24.04
+    strategy:
+      fail-fast: false
+      matrix:
+        board: [line_channel]
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install KiCad 10.0.8 and Python deps
+        env:
+          KICAD_DEB_VERSION: 10.0.8~ubuntu24.04.1
+        run: |
+          set -euo pipefail
+          sudo add-apt-repository --yes ppa:kicad/kicad-10.0-releases
+          sudo apt-get -o Acquire::Retries=5 update
+          sudo apt-get -o Acquire::Retries=5 install -y "kicad=${KICAD_DEB_VERSION}" python3-numpy python3-scipy
+          kicad-cli version
+      - name: Generate schematic and PCB
+        run: python3 scripts/cad/build_board.py ${{ matrix.board }} hardware/${{ matrix.board }}
+      - name: Netlist
+        run: kicad-cli sch export netlist --format kicadxml -o hardware/${{ matrix.board }}/${{ matrix.board }}.net hardware/${{ matrix.board }}/${{ matrix.board }}.kicad_sch
+      - name: ERC report
+        run: kicad-cli sch erc --severity-all -o hardware/${{ matrix.board }}/${{ matrix.board }}-erc.rpt hardware/${{ matrix.board }}/${{ matrix.board }}.kicad_sch || true
+      - name: ERC gate (errors only)
+        run: kicad-cli sch erc --exit-code-violations --severity-error -o /tmp/erc-err.rpt hardware/${{ matrix.board }}/${{ matrix.board }}.kicad_sch
+      - name: DRC report
+        run: kicad-cli pcb drc --severity-all --schematic-parity -o hardware/${{ matrix.board }}/${{ matrix.board }}-drc.rpt hardware/${{ matrix.board }}/${{ matrix.board }}.kicad_pcb || true
+      - name: Show reports
+        if: always()
+        run: head -80 hardware/${{ matrix.board }}/*-erc.rpt hardware/${{ matrix.board }}/*-drc.rpt || true
+      - name: Export gerbers and 3D-free fab outputs
+        run: |
+          mkdir -p hardware/${{ matrix.board }}/fab
+          kicad-cli pcb export gerbers -o hardware/${{ matrix.board }}/fab/ hardware/${{ matrix.board }}/${{ matrix.board }}.kicad_pcb || true
+          kicad-cli pcb export drill -o hardware/${{ matrix.board }}/fab/ hardware/${{ matrix.board }}/${{ matrix.board }}.kicad_pcb || true
+          kicad-cli pcb export pdf --layers F.Cu,B.Cu,Edge.Cuts -o hardware/${{ matrix.board }}/${{ matrix.board }}-pcb.pdf hardware/${{ matrix.board }}/${{ matrix.board }}.kicad_pcb || true
+          kicad-cli sch export pdf -o hardware/${{ matrix.board }}/${{ matrix.board }}-sch.pdf hardware/${{ matrix.board }}/${{ matrix.board }}.kicad_sch || true
+      - name: Commit generated CAD
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add hardware/${{ matrix.board }}
+          if ! git diff --cached --quiet; then
+            git commit -m "Generate ${{ matrix.board }} schematic/PCB and KiCad checks [skip ci]"
+            git pull --rebase origin ${{ github.ref_name }} && git push
+          fi

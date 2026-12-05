@@ -1,0 +1,45 @@
+group,item,value_or_type,qty,rating_or_note
+tubes,ECC83S (JJ),dual triode,6,"2 phono, 4 line (3 triodes per channel + 1 unused section each)"
+tubes,E88CC / ECC88 (JJ),dual triode,9,"2 phono, 2 volume buffer, 4 XLR pair+followers, 1 shared tail current source"
+tubes,ECC99 (JJ),dual triode,2,one per channel
+tubes,6E5,magic eye,2,one per channel
+tubes,GZ34S (JJ),rectifier,1,B+ rectifier
+tubes,0D3 / VR150,regulator,1,150 V target rail for 6E5
+transformer,mains transformer (custom wound),see G5_POWER_SUPPLY_DESIGN_v1.0 plus 130 V/0.1 A and 12 V/1 A windings,1,needs qualified winder; shielded; PE screen
+transformer,MC step-up Lundahl LL1941,1:16 connection,2,one per channel
+rectifier-supply,reservoir capacitor C1,47 uF 450 V electrolytic 105C,1,>=0.6 A ripple at 100 Hz
+rectifier-supply,filter capacitor C2,470 uF 450 V electrolytic,1,
+rectifier-supply,dropper R1,150 ohm 25 W wirewound,1,
+rectifier-supply,series pass MOSFET 250 V rail,N-channel >=600 V >=6 A (e.g. IRFBC40),1,heatsink for 20 W
+rectifier-supply,series pass MOSFET 180 V rail,N-channel >=400 V (e.g. IRF740),1,heatsink for 10 W
+rectifier-supply,bleeder resistors,68 kohm 3 W,2,in parallel across the rails
+rectifier-supply,island decoupling,1 kohm + 470 uF 250 V,6,sensitive branches
+rectifier-supply,heater regulator,LM338-type with soft start,1,phono DC heaters 6.3 V 1.2 A
+rectifier-supply,heater reference dividers,+30 V elevation,2,per heater winding
+rectifier-supply,negative rail -150 V,bridge + shunt regulator,1,35 mA plus -50 V bias divider
+rectifier-supply,inrush limiter,NTC on primary,1,sized to final transformer
+rectifier-supply,primary fuse,slow blow,1,value from final transformer data
+phono (per channel),resistors,100k;1.5k;6.8k;10.2k;806;180k;1.5k;40.2k;1M x4;49.3k,1 set,0.1-1 % metal film
+phono (per channel),capacitors,"2.2uF;22uF x3;100nF;270nF+22nF;2.2uF;470uF bypass",1 set,film in signal path
+tone (per channel),pots,20 kohm linear dual-section,2,"bass and treble, matched"
+tone (per channel),resistors,10k;10k;680;1.5M,1 set,
+tone (per channel),capacitors,51 nF x2; 2.0 nF x2,1 set,"1-2 % film / NP0"
+tone (per channel),DIRECT pad,10 kohm + 9.09 kohm,1 set,
+volume (per channel),T-pad resistors,"see DESIGN_BOOK section 4 (14 series, 7 shunt)",1 set,0.1 % E192
+volume (per channel),fixed series resistor,50 kohm 0.1 %,1,
+relays,signal DPDT gold contact 12 V,"selector 5 (stereo) + ladder 14 (7 per channel) + DIRECT 2 (1 per channel)",21,"verify dry-circuit rating"
+relays,output/mute relays,DPDT 12 V,4,"RCA and XLR sets"
+line stage (per channel),resistors,"68k x2; 2.26k x2; 40.2k; 1M x6; 30k; 1.95M; 2.8k; 22 ohm x2",1 set,2.26k/30k 0.1 %
+line stage (per channel),capacitors,"0.47uF x3; 22uF; 220uF x2; 1uF; 5pF",1 set,film; 5 pF C0G
+xlr (per channel),resistors,"10k plates x2; 10k cathodes x2; 10k input; 10k GB leg; 11k feedback x2 (0.1 %); 6.07k tail; 1M returns x2",1 set,
+xlr (per channel),capacitors,"4.7uF; 470uF x2",1 set,"bipolar/film, >=100 V"
+indicators,detector + driver,"buffer + precision rectifier + clamp",2,
+indicators,6E5 sockets and 5.22k string,"2 x 2.61 kohm 10 W",1,
+control,microcontroller board,"3.3 V, I2C expanders, ULN2803 drivers",1,
+control,IR receiver and encoder,volume only,1,
+control,Bluetooth audio receiver module,analogue stereo output,1,
+connectors,RCA in,gold,"2 line + 1 phono MM + 1 MC",
+connectors,RCA out + XLR out,gold,"2 RCA, 2 XLR",
+chassis,metal enclosure,"shielded, ventilated, tube guards",1,
+safety,IEC inlet with fuse and switch,earthed,1,
+safety,protective earth bond,"star point, M5 stud",1,

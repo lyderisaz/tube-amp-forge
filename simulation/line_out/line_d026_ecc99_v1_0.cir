@@ -1,0 +1,54 @@
+* Line stage v1.0: D-026 (ECC83S x3 with global feedback) + D-025 parallel ECC99 follower. Single channel.
+.include models/JJ_Triodes_Koren_ngspice.lib
+.param RL=10k
+VB BP 0 250
+VREF1 REF1 0 80
+VREF2 REF2 0 96.41
+VIN SRC 0 DC 0 AC 1 SIN(0 {VAMP} 1k)
+.param VAMP=0.3
+Rs SRC IN 90
+Cin IN G1 22u
+Rg1 G1 0 1Meg
+* stage 1
+Rp1 BP P1 68k
+Rk1 K1 0 2.26k
+XU1 P1 G1 K1 JJ-ECC83S
+* stage 2
+Cc1 P1 G2 0.47u
+Rg2 G2 0 1Meg
+Rp2 BP P2 68k
+Rk2 K2 0 2.26k
+XU2 P2 G2 K2 JJ-ECC83S
+Ccomp P2 G2 5p
+* follower
+Cc2 P2 G3 0.47u
+Rg3 G3 REF1 1Meg
+Rk3 K3 0 40.2k
+XU3 BP G3 K3 JJ-ECC83S
+Cout3 K3 O26 220u
+Rleak O26 0 1Meg
+* global feedback
+Rfb O26 FB 30k
+Cfb FB K1 22u
+* ECC99 parallel follower
+Cc3 O26 G4 1u
+Rg4 G4 REF2 1.95Meg
+XU4 BP G4 KA JJ-ECC99
+XU5 BP G4 KB JJ-ECC99
+Rbal1 KA KC 22
+Rbal2 KB KC 22
+Rkc KC 0 2.8k
+Cout KC OUT 220u
+Rload OUT 0 {RL}
+.control
+op
+print v(k1) v(p1) v(p2) v(k3) v(kc)
+ac dec 40 5 500k
+let g = db(v(out)/v(src))
+meas ac gmid find g at=1k
+meas ac f3lo when g=gmid cross=1 fall=0
+echo gain at 1k
+print gmid
+wrdata /tmp/ac_line.txt v(out)/v(src)
+.endc
+.end

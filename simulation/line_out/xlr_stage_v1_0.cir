@@ -1,0 +1,41 @@
+* Active ECC88 differential XLR stage v1.0 (one channel). Input = line-stage output node.
+.include models/JJ_Triodes_Koren_ngspice.lib
+.param VAMP=3.5
+.param RDIFF=10k
+VB180 BQ 0 180
+VNEG VN 0 -150
+VIN SRC 0 DC 0 AC 1 SIN(0 {VAMP} 1k)
+Rsrc SRC S1 60
+* input pad 2:1 (each leg then runs at unity closed-loop gain)
+Cin S1 PI 4.7u
+Rin1 PI GA 10k
+* differential pair
+RpA BQ PA 10k
+RpB BQ PB 10k
+XTA PA GA KT JJ-E88CC
+XTB PB GB KT JJ-E88CC
+* tube CCS tail: E88CC section, grid at -50 V, Rk sets 16.2 mA
+VGC GC 0 -50
+XCCS KT GC KC JJ-E88CC
+Rkcc KC VN 6.07k
+* followers (grids direct-coupled to plates)
+XFA BQ PA KA JJ-E88CC
+XFB BQ PB KB JJ-E88CC
+RkA KA 0 10k
+RkB KB 0 10k
+CoA KA XA 470u
+CoB KB XB 470u
+RdA XA 0 1Meg
+RdB XB 0 1Meg
+* symmetric feedback: each leg to its own pair grid; GB has the matching 20k input resistor
+Rfb XB GB 11k
+Rgb GB 0 10k
+RfA XA GA 11k
+Rload XA XB {RDIFF}
+.control
+op
+print v(kc) v(ka) v(kb) v(pa) v(pb) v(kt) v(ga) v(gb)
+ac dec 40 5 500k
+wrdata /tmp/xlr_ac.txt v(xa,xb)/v(src) v(xb)/v(src) v(xa)/v(src)
+.endc
+.end

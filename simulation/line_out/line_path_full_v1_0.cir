@@ -1,0 +1,71 @@
+* Full LINE path v1.0, one channel, volume at maximum, tone flat:
+* LINE in -> 50k/50k T-pad (max volume) -> E88CC buffer -> James-family tone network -> D-026 -> ECC99 RCA
+.include models/JJ_Triodes_Koren_ngspice.lib
+.param RL=10k
+.param VAMP=0.3
+VB250 BP 0 250
+VB180 BQ 0 180
+VREF1 REF1 0 80
+VREF2 REF2 0 96.41
+VIN SRC 0 DC 0 AC 1 SIN(0 {VAMP} 1k)
+* line input
+Rsrc SRC S1 100
+Rin S1 0 100k
+Cin0 S1 LIN 2.2u
+* volume (max): fixed 50k series, 50k termination to the grid reference
+Rvol LIN VG 50k
+Rterm VG REF1 50k
+* E88CC volume buffer, 180 V, Rk 6.8k, grid noise-equivalent resistor omitted (see noise run)
+XBUF BQ VG KB JJ-E88CC
+Rkb KB 0 6.8k
+Cb KB TI 22u
+* tone network, both pots at 50 % (flat)
+R1 TI TB 10k
+RbT TB BW 10k
+RbB BW BB 10k
+C1 TB BW 51n
+C2 BB BW 51n
+R3 BB 0 10k
+R4 BW TO 680
+R5 TO 0 1.5Meg
+C3 TI TT 2n
+RtT TT TO 10k
+RtB TO TL 10k
+C4 TL 0 2n
+* D-026
+Cin TO G1 0.47u
+Rg1 G1 0 1Meg
+Rp1 BP P1 68k
+Rk1 K1 0 2.26k
+XU1 P1 G1 K1 JJ-ECC83S
+Cc1 P1 G2 0.47u
+Rg2 G2 0 1Meg
+Rp2 BP P2 68k
+Rk2 K2 0 2.26k
+XU2 P2 G2 K2 JJ-ECC83S
+Ccomp P2 G2 5p
+Cc2 P2 G3 0.47u
+Rg3 G3 REF1 1Meg
+Rk3 K3 0 40.2k
+XU3 BP G3 K3 JJ-ECC83S
+Cout3 K3 O26 220u
+Rleak O26 0 1Meg
+Rfb O26 FB 30k
+Cfb FB K1 22u
+* ECC99 RCA follower (parallel sections)
+Cc3 O26 G4 1u
+Rg4 G4 REF2 1.95Meg
+XU4 BP G4 KA JJ-ECC99
+XU5 BP G4 KB2 JJ-ECC99
+Rbal1 KA KC 22
+Rbal2 KB2 KC 22
+Rkc KC 0 2.8k
+Cout KC OUT 220u
+Rload OUT 0 {RL}
+.control
+op
+print v(vg) v(kb) v(k1) v(k3) v(kc)
+ac dec 40 5 500k
+wrdata /tmp/full_ac.txt v(out)/v(src)
+.endc
+.end

@@ -1,0 +1,10 @@
+A_dB, Rseries_ideal, Rshunt_ideal, Rseries_E192, Rshunt_E192
+ 0.5     1438.7   868109.4       1430     866000
+ 1.0     2875.1   433336.6       2870     432000
+ 2.0     5731.2   215240.2       5760     215000
+ 4.0    11313.7   104828.9      11300     105000
+ 8.0    21525.3    47308.6      21500      47500
+16.0    36319.3    16257.3      36500      16200
+32.0    47549.7     2513.5      47500       2520
+worst step error over 128 codes: 0.0709 dB; worst input-impedance deviation: 0.289 %
+worst L/R tracking error (2000 trials x 8 codes, 0.1 % resistors): 0.0502 dB (PERF-009 limit 0.5)

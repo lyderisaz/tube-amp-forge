@@ -1,0 +1,900 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>/home/runner/work/tube-amp-forge/tube-amp-forge/hardware/phono_channel/phono_channel.kicad_sch</source>
+    <date>2026-12-05T05:56:32</date>
+    <tool>Eeschema 10.0.8-10.0.8~ubuntu24.04.1</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>MM phono channel (E88CC, RIAA, ECC83S), one channel; MC step-up off-board</title>
+        <company>Tube Amp Forge</company>
+        <rev>1.0</rev>
+        <date>2026-12-05</date>
+        <source>phono_channel.kicad_sch</source>
+        <comment number="1" value="Generated from scripts/cad/forge board data; values follow docs/DESIGN_BOOK_v1.0.md"/>
+        <comment number="2" value="Not reviewed for manufacture; placeholder footprints are named PLACEHOLDER in the PCB"/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="Ccouple1">
+      <value>22u</value>
+      <footprint>TAF:CAP_P7.5</footprint>
+      <fields>
+        <field name="Footprint">TAF:CAP_P7.5</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="CP" description=""/>
+      <property name="Sheetname" value="phono_channel"/>
+      <property name="Sheetfile" value="phono_channel.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d7fb59c4-aed0-5d52-b768-ee03b0e87481</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Ccouple2">
+      <value>22u</value>
+      <footprint>TAF:CAP_P7.5</footprint>
+      <fields>
+        <field name="Footprint">TAF:CAP_P7.5</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="CP" description=""/>
+      <property name="Sheetname" value="phono_channel"/>
+      <property name="Sheetfile" value="phono_channel.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4276e006-19e2-5c08-a76d-25418fd7bab8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Ccouple3">
+      <value>22u</value>
+      <footprint>TAF:CAP_P7.5</footprint>
+      <fields>
+        <field name="Footprint">TAF:CAP_P7.5</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="CP" description=""/>
+      <property name="Sheetname" value="phono_channel"/>
+      <property name="Sheetfile" value="phono_channel.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>258c7fa3-b5bf-542e-8f7e-c32a13f360b2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Cic">
+      <value>2.2u</value>
+      <footprint>TAF:CAP_P7.5</footprint>
+      <fields>
+        <field name="Footprint">TAF:CAP_P7.5</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="C" description=""/>
+      <property name="Sheetname" value="phono_channel"/>
+      <property name="Sheetfile" value="phono_channel.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>338a075f-0c04-5afc-94e3-1c7b8b4d86fe</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Cinput">
+      <value>50p</value>
+      <footprint>TAF:CAP_P5.08</footprint>
+      <fields>
+        <field name="Footprint">TAF:CAP_P5.08</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="C" description=""/>
+      <property name="Sheetname" value="phono_channel"/>
+      <property name="Sheetfile" value="phono_channel.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>fff80321-5b07-525b-99e4-c9a1401fab23</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Ck3">
+      <value>470u</value>
+      <footprint>TAF:CAP_P5.08</footprint>
+      <fields>
+        <field name="Footprint">TAF:CAP_P5.08</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="CP" description=""/>
+      <property name="Sheetname" value="phono_channel"/>
+      <property name="Sheetfile" value="phono_channel.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>168386b2-70f8-54a4-b3c4-5b669eb21540</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Cout">
+      <value>2.2u</value>
+      <footprint>TAF:CAP_P7.5</footprint>
+      <fields>
+        <field name="Footprint">TAF:CAP_P7.5</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="C" description=""/>
+      <property name="Sheetname" value="phono_channel"/>
+      <property name="Sheetfile" value="phono_channel.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d6ea0d02-be9e-577a-8ac7-89155bd8ba7d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Cout_phono">
+      <value>22u</value>
+      <footprint>TAF:CAP_P7.5</footprint>
+      <fields>
+        <field name="Footprint">TAF:CAP_P7.5</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="CP" description=""/>
+      <property name="Sheetname" value="phono_channel"/>
+      <property name="Sheetfile" value="phono_channel.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>18c64805-36f1-5772-a1ac-6d2b4244dc5b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Cr1">
+      <value>293n</value>
+      <footprint>TAF:CAP_P10</footprint>
+      <fields>
+        <field name="Footprint">TAF:CAP_P10</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="C" description=""/>
+      <property name="Sheetname" value="phono_channel"/>
+      <property name="Sheetfile" value="phono_channel.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>91a79481-3c72-5ce7-9af0-9207f1640e72</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Cr2">
+      <value>100n</value>
+      <footprint>TAF:CAP_P7.5</footprint>
+      <fields>
+        <field name="Footprint">TAF:CAP_P7.5</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="C" description=""/>
+      <property name="Sheetname" value="phono_channel"/>
+      <property name="Sheetfile" value="phono_channel.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1ab65f34-d676-5963-bc06-6e7779f5f63e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J1">
+      <value>2-pin</value>
+      <footprint>TAF:TERM_2_P5.08</footprint>
+      <fields>
+        <field name="Footprint">TAF:TERM_2_P5.08</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="CONN_2_75368" description=""/>
+      <property name="Sheetname" value="phono_channel"/>
+      <property name="Sheetfile" value="phono_channel.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ddaf016e-b6c0-5dc7-a66b-e0552f2fcd2c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J2">
+      <value>2-pin</value>
+      <footprint>TAF:TERM_2_P5.08</footprint>
+      <fields>
+        <field name="Footprint">TAF:TERM_2_P5.08</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="CONN_2_75368" description=""/>
+      <property name="Sheetname" value="phono_channel"/>
+      <property name="Sheetfile" value="phono_channel.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>833a3525-8fc8-5d3a-98e8-4a340efdc597</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J3">
+      <value>6-pin</value>
+      <footprint>TAF:TERM_6_P5.08</footprint>
+      <fields>
+        <field name="Footprint">TAF:TERM_6_P5.08</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="CONN_6_897276" description=""/>
+      <property name="Sheetname" value="phono_channel"/>
+      <property name="Sheetfile" value="phono_channel.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d91cb5b2-9cf8-5af0-9ce1-dfd66c9ccdc1</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Rgrid1">
+      <value>1Meg</value>
+      <footprint>TAF:AXIAL_P10.16</footprint>
+      <fields>
+        <field name="Footprint">TAF:AXIAL_P10.16</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="R" description=""/>
+      <property name="Sheetname" value="phono_channel"/>
+      <property name="Sheetfile" value="phono_channel.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0ea85134-7559-52d6-b8c7-3591baac2b5d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Rgrid2">
+      <value>1Meg</value>
+      <footprint>TAF:AXIAL_P10.16</footprint>
+      <fields>
+        <field name="Footprint">TAF:AXIAL_P10.16</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="R" description=""/>
+      <property name="Sheetname" value="phono_channel"/>
+      <property name="Sheetfile" value="phono_channel.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f79ca8e9-2784-59ec-8adb-f6efa7fc2018</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Rgrid3">
+      <value>1Meg</value>
+      <footprint>TAF:AXIAL_P10.16</footprint>
+      <fields>
+        <field name="Footprint">TAF:AXIAL_P10.16</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="R" description=""/>
+      <property name="Sheetname" value="phono_channel"/>
+      <property name="Sheetfile" value="phono_channel.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a52bb196-60b6-5ee7-8416-d343c0ec0729</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Rgrid4">
+      <value>1Meg</value>
+      <footprint>TAF:AXIAL_P10.16</footprint>
+      <fields>
+        <field name="Footprint">TAF:AXIAL_P10.16</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="R" description=""/>
+      <property name="Sheetname" value="phono_channel"/>
+      <property name="Sheetfile" value="phono_channel.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>70acecfb-7294-531c-87de-30b260f98bf3</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Rk1">
+      <value>1.5k</value>
+      <footprint>TAF:AXIAL_P10.16</footprint>
+      <fields>
+        <field name="Footprint">TAF:AXIAL_P10.16</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="R" description=""/>
+      <property name="Sheetname" value="phono_channel"/>
+      <property name="Sheetfile" value="phono_channel.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>798c0b71-f75d-597f-b530-4e31c03d11a6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Rk2">
+      <value>6.8k</value>
+      <footprint>TAF:AXIAL_P10.16</footprint>
+      <fields>
+        <field name="Footprint">TAF:AXIAL_P10.16</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="R" description=""/>
+      <property name="Sheetname" value="phono_channel"/>
+      <property name="Sheetfile" value="phono_channel.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0cd5564a-60a7-5088-8022-3614a231d00f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Rk3">
+      <value>1.5k</value>
+      <footprint>TAF:AXIAL_P10.16</footprint>
+      <fields>
+        <field name="Footprint">TAF:AXIAL_P10.16</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="R" description=""/>
+      <property name="Sheetname" value="phono_channel"/>
+      <property name="Sheetfile" value="phono_channel.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>bbf8f043-b038-5b1c-8fe7-ef16e0b37605</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Rk4">
+      <value>40.2k</value>
+      <footprint>TAF:AXIAL_P10.16</footprint>
+      <fields>
+        <field name="Footprint">TAF:AXIAL_P10.16</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="R" description=""/>
+      <property name="Sheetname" value="phono_channel"/>
+      <property name="Sheetfile" value="phono_channel.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ba90dbb5-4723-560a-a18a-b540d3cf4ddd</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Rload">
+      <value>49.3k</value>
+      <footprint>TAF:AXIAL_P10.16</footprint>
+      <fields>
+        <field name="Footprint">TAF:AXIAL_P10.16</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="R" description=""/>
+      <property name="Sheetname" value="phono_channel"/>
+      <property name="Sheetfile" value="phono_channel.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>632741d2-f000-57a3-8ab4-47e8919b1a95</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Rload_out">
+      <value>100k</value>
+      <footprint>TAF:AXIAL_P10.16</footprint>
+      <fields>
+        <field name="Footprint">TAF:AXIAL_P10.16</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="R" description=""/>
+      <property name="Sheetname" value="phono_channel"/>
+      <property name="Sheetfile" value="phono_channel.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a4b8a338-57ae-553e-993b-3f355c16da4d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Rplate1">
+      <value>100k</value>
+      <footprint>TAF:AXIAL_P10.16</footprint>
+      <fields>
+        <field name="Footprint">TAF:AXIAL_P10.16</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="R" description=""/>
+      <property name="Sheetname" value="phono_channel"/>
+      <property name="Sheetfile" value="phono_channel.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>298abf45-c34c-5c00-9e1b-e70f0fe694a5</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Rplate3">
+      <value>180k</value>
+      <footprint>TAF:AXIAL_P10.16</footprint>
+      <fields>
+        <field name="Footprint">TAF:AXIAL_P10.16</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="R" description=""/>
+      <property name="Sheetname" value="phono_channel"/>
+      <property name="Sheetfile" value="phono_channel.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>dd4a84df-0a37-5193-b3f9-e5fa2e07b9bf</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Rr1">
+      <value>10.2k</value>
+      <footprint>TAF:AXIAL_P10.16</footprint>
+      <fields>
+        <field name="Footprint">TAF:AXIAL_P10.16</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="R" description=""/>
+      <property name="Sheetname" value="phono_channel"/>
+      <property name="Sheetfile" value="phono_channel.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c645f1e1-d989-5540-9247-4a665566056e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Rr2">
+      <value>806</value>
+      <footprint>TAF:AXIAL_P10.16</footprint>
+      <fields>
+        <field name="Footprint">TAF:AXIAL_P10.16</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="R" description=""/>
+      <property name="Sheetname" value="phono_channel"/>
+      <property name="Sheetfile" value="phono_channel.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>23b9a6de-59b0-5a08-aac9-454013d46c9f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="V1">
+      <value>JJ E88CC</value>
+      <footprint>TAF:NOVAL9</footprint>
+      <fields>
+        <field name="Footprint">TAF:NOVAL9</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="TUBE_9_22237" description=""/>
+      <property name="Sheetname" value="phono_channel"/>
+      <property name="Sheetfile" value="phono_channel.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>be6938ae-572f-56b2-befb-ba6ca3788007</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="9"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="V2">
+      <value>JJ ECC83S</value>
+      <footprint>TAF:NOVAL9</footprint>
+      <fields>
+        <field name="Footprint">TAF:NOVAL9</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="TUBE_9_22237" description=""/>
+      <property name="Sheetname" value="phono_channel"/>
+      <property name="Sheetfile" value="phono_channel.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2f7543a3-f2f3-545f-9e10-b6f5d62b690e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="9"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="TAF" part="C">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">C</field>
+        <field name="Footprint">TAF:CAP_P5.08</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="TAF" part="CONN_2_75368">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">CONN_2_75368</field>
+        <field name="Footprint">TAF:TERM_2_P5.08</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="TAF" part="CONN_6_897276">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">CONN_6_897276</field>
+        <field name="Footprint">TAF:TERM_6_P5.08</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+        <pin num="3" name="3" type="passive"/>
+        <pin num="4" name="4" type="passive"/>
+        <pin num="5" name="5" type="passive"/>
+        <pin num="6" name="6" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="TAF" part="CP">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">CP</field>
+        <field name="Footprint">TAF:CAP_P7.5</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="TAF" part="R">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">R</field>
+        <field name="Footprint">TAF:AXIAL_P10.16</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="TAF" part="TUBE_9_22237">
+      <fields>
+        <field name="Reference">V</field>
+        <field name="Value">TUBE_9_22237</field>
+        <field name="Footprint">TAF:NOVAL9</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="A2" type="passive"/>
+        <pin num="2" name="G2" type="passive"/>
+        <pin num="3" name="K2" type="passive"/>
+        <pin num="4" name="H1" type="passive"/>
+        <pin num="5" name="H1b" type="passive"/>
+        <pin num="6" name="A1" type="passive"/>
+        <pin num="7" name="G1" type="passive"/>
+        <pin num="8" name="K1" type="passive"/>
+        <pin num="9" name="HCT" type="passive"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="TAF">
+      <uri>${KIPRJMOD}/TAF.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="/G1" class="Default">
+      <node ref="Cic" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="Rgrid1" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="V1" pin="7" pinfunction="G1_7" pintype="passive"/>
+    </net>
+    <net code="2" name="/G2" class="Default">
+      <node ref="Ccouple1" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="Rgrid2" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="V1" pin="2" pinfunction="G2_2" pintype="passive"/>
+    </net>
+    <net code="3" name="/G3" class="Default">
+      <node ref="Cout" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="Rgrid3" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="V2" pin="7" pinfunction="G1_7" pintype="passive"/>
+    </net>
+    <net code="4" name="/G4" class="Default">
+      <node ref="Ccouple3" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="Rgrid4" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="V2" pin="2" pinfunction="G2_2" pintype="passive"/>
+    </net>
+    <net code="5" name="/GND" class="Default">
+      <node ref="Cinput" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="Ck3" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="Cr1" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="J1" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="J2" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="J3" pin="4" pinfunction="4_4" pintype="passive"/>
+      <node ref="Rgrid1" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="Rgrid3" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="Rk1" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="Rk2" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="Rk3" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="Rk4" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="Rload" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="Rload_out" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="6" name="/HEATDC_N" class="Default">
+      <node ref="J3" pin="6" pinfunction="6_6" pintype="passive"/>
+      <node ref="V1" pin="9" pinfunction="HCT_9" pintype="passive"/>
+      <node ref="V2" pin="9" pinfunction="HCT_9" pintype="passive"/>
+    </net>
+    <net code="7" name="/HEATDC_P" class="Default">
+      <node ref="J3" pin="5" pinfunction="5_5" pintype="passive"/>
+      <node ref="V1" pin="4" pinfunction="H1_4" pintype="passive"/>
+      <node ref="V1" pin="5" pinfunction="H1b_5" pintype="passive"/>
+      <node ref="V2" pin="4" pinfunction="H1_4" pintype="passive"/>
+      <node ref="V2" pin="5" pinfunction="H1b_5" pintype="passive"/>
+    </net>
+    <net code="8" name="/HV180" class="HV0.6">
+      <node ref="J3" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="V1" pin="1" pinfunction="A2_1" pintype="passive"/>
+    </net>
+    <net code="9" name="/HV250" class="HV0.8">
+      <node ref="J3" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="Rplate1" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="Rplate3" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="V2" pin="1" pinfunction="A2_1" pintype="passive"/>
+    </net>
+    <net code="10" name="/K1" class="Default">
+      <node ref="Rk1" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="V1" pin="8" pinfunction="K1_8" pintype="passive"/>
+    </net>
+    <net code="11" name="/K2" class="Default">
+      <node ref="Ccouple2" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="Rk2" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="V1" pin="3" pinfunction="K2_3" pintype="passive"/>
+    </net>
+    <net code="12" name="/K3" class="Default">
+      <node ref="Ck3" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="Rk3" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="V2" pin="8" pinfunction="K1_8" pintype="passive"/>
+    </net>
+    <net code="13" name="/K4" class="Default">
+      <node ref="Cout_phono" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="Rk4" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="V2" pin="3" pinfunction="K2_3" pintype="passive"/>
+    </net>
+    <net code="14" name="/P1" class="Default">
+      <node ref="Ccouple1" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="Rplate1" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="V1" pin="6" pinfunction="A1_6" pintype="passive"/>
+    </net>
+    <net code="15" name="/P3" class="Default">
+      <node ref="Ccouple3" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="Rplate3" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="V2" pin="6" pinfunction="A1_6" pintype="passive"/>
+    </net>
+    <net code="16" name="/PH_IN" class="Default">
+      <node ref="Cic" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="Cinput" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="J1" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="Rload" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="17" name="/PH_OUT" class="Default">
+      <node ref="Cout_phono" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="J2" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="Rload_out" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="18" name="/REF1" class="Default">
+      <node ref="J3" pin="3" pinfunction="3_3" pintype="passive"/>
+      <node ref="Rgrid2" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="Rgrid4" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="19" name="/RIAA_IN" class="Default">
+      <node ref="Ccouple2" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="Rr1" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="20" name="/RIAA_MID" class="Default">
+      <node ref="Cr1" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="Cr2" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="Rr2" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="21" name="/RIAA_OUT" class="Default">
+      <node ref="Cout" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="Cr2" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="Rr1" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="Rr2" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+  </nets>
+</export>

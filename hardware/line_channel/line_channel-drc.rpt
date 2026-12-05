@@ -1,0 +1,1532 @@
+** Drc report for line_channel.kicad_pcb **
+** Created on 2026-12-05T01:28:17 **
+** Report includes: Errors, Warnings, Exclusions **
+
+** Found 203 DRC violations **
+[clearance]: Clearance violation (rule 'HV_clearance' clearance 0.8000 mm; actual 0.5473 mm)
+    Rule: HV_clearance; error
+    @(129.0320 mm, 69.3420 mm): Track [VNEG150] on B.Cu, length 0.5080 mm
+    @(134.8740 mm, 68.5800 mm): Track [GND] on B.Cu, length 4.8260 mm
+[clearance]: Clearance violation (rule 'HV_clearance' clearance 0.8000 mm; actual 0.6039 mm)
+    Rule: HV_clearance; error
+    @(50.2920 mm, 128.7780 mm): Track [HV180] on F.Cu, length 0.5080 mm
+    @(51.8160 mm, 129.5400 mm): PTH pad 2 [PA] of RpA
+[clearance]: Clearance violation (rule 'HV_clearance' clearance 0.8000 mm; actual 0.5473 mm)
+    Rule: HV_clearance; error
+    @(129.0320 mm, 68.8340 mm): Track [VNEG150] on B.Cu, length 0.2540 mm
+    @(134.8740 mm, 68.5800 mm): Track [GND] on B.Cu, length 4.8260 mm
+[clearance]: Clearance violation (rule 'HV_clearance' clearance 0.8000 mm; actual 0.5565 mm)
+    Rule: HV_clearance; error
+    @(45.9740 mm, 109.4740 mm): Via [KB2] on F.Cu - B.Cu
+    @(45.2280 mm, 107.5040 mm): PTH pad 1 [HV250] of V4
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2500 mm; actual 0.1658 mm)
+    Rule: netclass 'Default'; error
+    @(168.1480 mm, 65.5320 mm): Via [G1] on F.Cu - B.Cu
+    @(168.6560 mm, 66.2940 mm): Track [HEAT_B] on F.Cu, length 0.2540 mm
+[clearance]: Clearance violation (rule 'HV_clearance' clearance 0.8000 mm; actual 0.5565 mm)
+    Rule: HV_clearance; error
+    @(45.9740 mm, 109.4740 mm): Via [KB2] on F.Cu - B.Cu
+    @(45.2280 mm, 107.5040 mm): PTH pad 1 [HV250] of V4
+[clearance]: Clearance violation (rule 'HV_clearance' clearance 0.8000 mm; actual 0.7178 mm)
+    Rule: HV_clearance; error
+    @(56.3880 mm, 127.0000 mm): Via [XA] on F.Cu - B.Cu
+    @(51.5620 mm, 127.5080 mm): Track [HV180] on F.Cu, length 3.5560 mm
+[clearance]: Clearance violation (rule 'HV_clearance' clearance 0.8000 mm; actual 0.6200 mm)
+    Rule: HV_clearance; error
+    @(57.6580 mm, 105.4100 mm): Via [HEAT_B] on F.Cu - B.Cu
+    @(58.4200 mm, 129.5400 mm): Track [HV180] on B.Cu, length 23.1140 mm
+[clearance]: Clearance violation (rule 'HV_clearance' clearance 0.8000 mm; actual 0.7251 mm)
+    Rule: HV_clearance; error
+    @(185.1500 mm, 134.4280 mm): PTH pad 8 [KA2] of V7
+    @(183.1340 mm, 134.6200 mm): Track [HV180] on B.Cu, length 0.5080 mm
+[clearance]: Clearance violation (rule 'HV_clearance' clearance 0.8000 mm; actual 0.7037 mm)
+    Rule: HV_clearance; error
+    @(185.1500 mm, 134.4280 mm): PTH pad 8 [KA2] of V7
+    @(183.3880 mm, 135.3820 mm): Track [HV180] on B.Cu, length 0.2540 mm
+[clearance]: Clearance violation (rule 'HV_clearance' clearance 0.8000 mm; actual 0.7251 mm)
+    Rule: HV_clearance; error
+    @(185.1500 mm, 134.4280 mm): PTH pad 8 [KA2] of V7
+    @(183.1340 mm, 135.3820 mm): Track [HV180] on B.Cu, length 0.7620 mm
+[clearance]: Clearance violation (rule 'HV_clearance' clearance 0.8000 mm; actual 0.7037 mm)
+    Rule: HV_clearance; error
+    @(185.1500 mm, 134.4280 mm): PTH pad 8 [KA2] of V7
+    @(183.3880 mm, 135.8900 mm): Track [HV180] on B.Cu, length 0.5080 mm
+[clearance]: Clearance violation (rule 'HV_clearance' clearance 0.8000 mm; actual 0.7740 mm)
+    Rule: HV_clearance; error
+    @(175.5140 mm, 123.4440 mm): Via [HV180] on F.Cu - B.Cu
+    @(205.7400 mm, 124.9680 mm): Track [GND] on F.Cu, length 56.8960 mm
+[clearance]: Clearance violation (rule 'HV_clearance' clearance 0.8000 mm; actual 0.6452 mm)
+    Rule: HV_clearance; error
+    @(56.1340 mm, 128.2700 mm): Track [HV180] on F.Cu, length 0.2540 mm
+    @(56.3880 mm, 127.0000 mm): Via [XA] on F.Cu - B.Cu
+[clearance]: Clearance violation (rule 'HV_clearance' clearance 0.8000 mm; actual 0.6200 mm)
+    Rule: HV_clearance; error
+    @(55.6260 mm, 128.0160 mm): Track [HV180] on F.Cu, length 0.2540 mm
+    @(56.3880 mm, 127.0000 mm): Via [XA] on F.Cu - B.Cu
+[clearance]: Clearance violation (rule 'HV_clearance' clearance 0.8000 mm; actual 0.6200 mm)
+    Rule: HV_clearance; error
+    @(55.3720 mm, 127.7620 mm): Track [HV180] on F.Cu, length 0.2540 mm
+    @(56.3880 mm, 127.0000 mm): Via [XA] on F.Cu - B.Cu
+[clearance]: Clearance violation (rule 'HV_clearance' clearance 0.8000 mm; actual 0.7178 mm)
+    Rule: HV_clearance; error
+    @(55.1180 mm, 127.5080 mm): Track [HV180] on F.Cu, length 0.2540 mm
+    @(56.3880 mm, 127.0000 mm): Via [XA] on F.Cu - B.Cu
+[clearance]: Clearance violation (rule 'HV_clearance' clearance 0.8000 mm; actual 0.6961 mm)
+    Rule: HV_clearance; error
+    @(51.0540 mm, 127.7620 mm): Track [HV180] on F.Cu, length 0.5080 mm
+    @(51.8160 mm, 129.5400 mm): PTH pad 2 [PA] of RpA
+[clearance]: Clearance violation (rule 'HV_clearance' clearance 0.8000 mm; actual 0.6961 mm)
+    Rule: HV_clearance; error
+    @(51.8160 mm, 129.5400 mm): PTH pad 2 [PA] of RpA
+    @(51.5620 mm, 127.7620 mm): Track [HV180] on F.Cu, length 0.2540 mm
+[clearance]: Clearance violation (rule 'HV_clearance' clearance 0.8000 mm; actual 0.6039 mm)
+    Rule: HV_clearance; error
+    @(51.8160 mm, 129.5400 mm): PTH pad 2 [PA] of RpA
+    @(51.0540 mm, 128.0160 mm): Track [HV180] on F.Cu, length 0.2540 mm
+[clearance]: Clearance violation (rule 'HV_clearance' clearance 0.8000 mm; actual 0.6039 mm)
+    Rule: HV_clearance; error
+    @(50.5460 mm, 128.0160 mm): Track [HV180] on F.Cu, length 0.5080 mm
+    @(51.8160 mm, 129.5400 mm): PTH pad 2 [PA] of RpA
+[clearance]: Clearance violation (rule 'HV_clearance' clearance 0.8000 mm; actual 0.6961 mm)
+    Rule: HV_clearance; error
+    @(51.8160 mm, 129.5400 mm): PTH pad 2 [PA] of RpA
+    @(50.5460 mm, 128.2700 mm): Track [HV180] on F.Cu, length 0.2540 mm
+[clearance]: Clearance violation (rule 'HV_clearance' clearance 0.8000 mm; actual 0.6961 mm)
+    Rule: HV_clearance; error
+    @(51.8160 mm, 129.5400 mm): PTH pad 2 [PA] of RpA
+    @(50.2920 mm, 128.2700 mm): Track [HV180] on F.Cu, length 0.2540 mm
+[clearance]: Clearance violation (rule 'HV_clearance' clearance 0.8000 mm; actual 0.6039 mm)
+    Rule: HV_clearance; error
+    @(51.8160 mm, 129.5400 mm): PTH pad 2 [PA] of RpA
+    @(50.0380 mm, 128.7780 mm): Track [HV180] on F.Cu, length 0.2540 mm
+[clearance]: Clearance violation (rule 'HV_clearance' clearance 0.8000 mm; actual 0.6961 mm)
+    Rule: HV_clearance; error
+    @(50.0380 mm, 129.2860 mm): Track [HV180] on F.Cu, length 0.5080 mm
+    @(51.8160 mm, 129.5400 mm): PTH pad 2 [PA] of RpA
+[clearance]: Clearance violation (rule 'HV_clearance' clearance 0.8000 mm; actual 0.6961 mm)
+    Rule: HV_clearance; error
+    @(51.8160 mm, 129.5400 mm): PTH pad 2 [PA] of RpA
+    @(49.7840 mm, 129.2860 mm): Track [HV180] on F.Cu, length 0.2540 mm
+[clearance]: Clearance violation (rule 'HV_clearance' clearance 0.8000 mm; actual 0.6961 mm)
+    Rule: HV_clearance; error
+    @(58.4200 mm, 68.5800 mm): PTH pad 1 [K1] of Rk1
+    @(60.1980 mm, 68.8340 mm): Track [HV180] on B.Cu, length 0.2540 mm
+[clearance]: Clearance violation (rule 'HV_clearance' clearance 0.8000 mm; actual 0.6039 mm)
+    Rule: HV_clearance; error
+    @(59.9440 mm, 69.3420 mm): Track [HV180] on B.Cu, length 0.2540 mm
+    @(58.4200 mm, 68.5800 mm): PTH pad 1 [K1] of Rk1
+[clearance]: Clearance violation (rule 'HV_clearance' clearance 0.8000 mm; actual 0.6039 mm)
+    Rule: HV_clearance; error
+    @(59.9440 mm, 92.7100 mm): Track [HV180] on B.Cu, length 23.3680 mm
+    @(58.4200 mm, 68.5800 mm): PTH pad 1 [K1] of Rk1
+[clearance]: Clearance violation (rule 'HV_clearance' clearance 0.8000 mm; actual 0.6452 mm)
+    Rule: HV_clearance; error
+    @(59.6900 mm, 92.7100 mm): Track [HV180] on B.Cu, length 0.2540 mm
+    @(58.4200 mm, 92.4560 mm): Via [K1] on F.Cu - B.Cu
+[clearance]: Clearance violation (rule 'HV_clearance' clearance 0.8000 mm; actual 0.6961 mm)
+    Rule: HV_clearance; error
+    @(60.1980 mm, 69.3420 mm): Track [HV180] on B.Cu, length 0.5080 mm
+    @(58.4200 mm, 68.5800 mm): PTH pad 1 [K1] of Rk1
+[clearance]: Clearance violation (rule 'HV_clearance' clearance 0.8000 mm; actual 0.6200 mm)
+    Rule: HV_clearance; error
+    @(59.4360 mm, 93.2180 mm): Track [HV180] on B.Cu, length 0.2540 mm
+    @(58.4200 mm, 92.4560 mm): Via [K1] on F.Cu - B.Cu
+[clearance]: Clearance violation (rule 'HV_clearance' clearance 0.8000 mm; actual 0.6200 mm)
+    Rule: HV_clearance; error
+    @(59.4360 mm, 93.4720 mm): Track [HV180] on B.Cu, length 0.2540 mm
+    @(58.4200 mm, 92.4560 mm): Via [K1] on F.Cu - B.Cu
+[clearance]: Clearance violation (rule 'HV_clearance' clearance 0.8000 mm; actual 0.6452 mm)
+    Rule: HV_clearance; error
+    @(59.6900 mm, 93.2180 mm): Track [HV180] on B.Cu, length 0.5080 mm
+    @(58.4200 mm, 92.4560 mm): Via [K1] on F.Cu - B.Cu
+[clearance]: Clearance violation (rule 'HV_clearance' clearance 0.8000 mm; actual 0.6200 mm)
+    Rule: HV_clearance; error
+    @(59.1820 mm, 93.4720 mm): Track [HV180] on B.Cu, length 0.2540 mm
+    @(58.4200 mm, 92.4560 mm): Via [K1] on F.Cu - B.Cu
+[clearance]: Clearance violation (rule 'HV_clearance' clearance 0.8000 mm; actual 0.6200 mm)
+    Rule: HV_clearance; error
+    @(59.1820 mm, 105.6640 mm): Track [HV180] on B.Cu, length 12.1920 mm
+    @(58.4200 mm, 92.4560 mm): Via [K1] on F.Cu - B.Cu
+[clearance]: Clearance violation (rule 'HV_clearance' clearance 0.8000 mm; actual 0.6973 mm)
+    Rule: HV_clearance; error
+    @(149.6060 mm, 132.0800 mm): Track [VNEG150] on F.Cu, length 0.2540 mm
+    @(149.3520 mm, 130.8100 mm): Track [GC] on F.Cu, length 0.2540 mm
+[clearance]: Clearance violation (rule 'HV_clearance' clearance 0.8000 mm; actual 0.6973 mm)
+    Rule: HV_clearance; error
+    @(150.1140 mm, 132.0800 mm): Track [VNEG150] on F.Cu, length 0.5080 mm
+    @(149.3520 mm, 130.8100 mm): Track [GC] on F.Cu, length 0.2540 mm
+[clearance]: Clearance violation (rule 'HV_clearance' clearance 0.8000 mm; actual 0.6973 mm)
+    Rule: HV_clearance; error
+    @(150.1140 mm, 131.8260 mm): Track [VNEG150] on F.Cu, length 0.2540 mm
+    @(149.8600 mm, 130.5560 mm): Track [GC] on F.Cu, length 0.2540 mm
+[clearance]: Clearance violation (rule 'HV_clearance' clearance 0.8000 mm; actual 0.7859 mm)
+    Rule: HV_clearance; error
+    @(150.6220 mm, 131.5720 mm): Track [VNEG150] on F.Cu, length 0.2540 mm
+    @(150.1140 mm, 130.0480 mm): Track [GC] on F.Cu, length 0.5080 mm
+[clearance]: Clearance violation (rule 'HV_clearance' clearance 0.8000 mm; actual 0.7859 mm)
+    Rule: HV_clearance; error
+    @(155.4480 mm, 131.5720 mm): Track [VNEG150] on F.Cu, length 4.8260 mm
+    @(150.1140 mm, 130.0480 mm): Track [GC] on F.Cu, length 0.5080 mm
+[clearance]: Clearance violation (rule 'HV_clearance' clearance 0.8000 mm; actual 0.6961 mm)
+    Rule: HV_clearance; error
+    @(155.1940 mm, 129.5400 mm): PTH pad 1 [GC] of RgcDiv
+    @(155.4480 mm, 131.3180 mm): Track [VNEG150] on F.Cu, length 0.2540 mm
+[clearance]: Clearance violation (rule 'HV_clearance' clearance 0.8000 mm; actual 0.6039 mm)
+    Rule: HV_clearance; error
+    @(155.9560 mm, 131.0640 mm): Track [VNEG150] on F.Cu, length 0.2540 mm
+    @(155.1940 mm, 129.5400 mm): PTH pad 1 [GC] of RgcDiv
+[clearance]: Clearance violation (rule 'HV_clearance' clearance 0.8000 mm; actual 0.6039 mm)
+    Rule: HV_clearance; error
+    @(156.4640 mm, 131.0640 mm): Track [VNEG150] on F.Cu, length 0.5080 mm
+    @(155.1940 mm, 129.5400 mm): PTH pad 1 [GC] of RgcDiv
+[clearance]: Clearance violation (rule 'HV_clearance' clearance 0.8000 mm; actual 0.6961 mm)
+    Rule: HV_clearance; error
+    @(155.1940 mm, 129.5400 mm): PTH pad 1 [GC] of RgcDiv
+    @(156.4640 mm, 130.8100 mm): Track [VNEG150] on F.Cu, length 0.2540 mm
+[clearance]: Clearance violation (rule 'HV_clearance' clearance 0.8000 mm; actual 0.6961 mm)
+    Rule: HV_clearance; error
+    @(155.1940 mm, 129.5400 mm): PTH pad 1 [GC] of RgcDiv
+    @(155.9560 mm, 131.3180 mm): Track [VNEG150] on F.Cu, length 0.5080 mm
+[clearance]: Clearance violation (rule 'HV_clearance' clearance 0.8000 mm; actual 0.6961 mm)
+    Rule: HV_clearance; error
+    @(156.7180 mm, 130.8100 mm): Track [VNEG150] on F.Cu, length 0.2540 mm
+    @(155.1940 mm, 129.5400 mm): PTH pad 1 [GC] of RgcDiv
+[clearance]: Clearance violation (rule 'HV_clearance' clearance 0.8000 mm; actual 0.6039 mm)
+    Rule: HV_clearance; error
+    @(156.9720 mm, 130.3020 mm): Track [VNEG150] on F.Cu, length 0.2540 mm
+    @(155.1940 mm, 129.5400 mm): PTH pad 1 [GC] of RgcDiv
+[clearance]: Clearance violation (rule 'HV_clearance' clearance 0.8000 mm; actual 0.6039 mm)
+    Rule: HV_clearance; error
+    @(155.1940 mm, 129.5400 mm): PTH pad 1 [GC] of RgcDiv
+    @(156.7180 mm, 130.3020 mm): Track [VNEG150] on F.Cu, length 0.5080 mm
+[clearance]: Clearance violation (rule 'HV_clearance' clearance 0.8000 mm; actual 0.6961 mm)
+    Rule: HV_clearance; error
+    @(156.9720 mm, 129.7940 mm): Track [VNEG150] on F.Cu, length 0.5080 mm
+    @(155.1940 mm, 129.5400 mm): PTH pad 1 [GC] of RgcDiv
+[clearance]: Clearance violation (rule 'HV_clearance' clearance 0.8000 mm; actual 0.6961 mm)
+    Rule: HV_clearance; error
+    @(155.1940 mm, 129.5400 mm): PTH pad 1 [GC] of RgcDiv
+    @(157.2260 mm, 129.7940 mm): Track [VNEG150] on F.Cu, length 0.2540 mm
+[clearance]: Clearance violation (rule 'HV_clearance' clearance 0.8000 mm; actual 0.6961 mm)
+    Rule: HV_clearance; error
+    @(128.2700 mm, 58.6740 mm): Track [VNEG150] on B.Cu, length 0.2540 mm
+    @(130.0480 mm, 58.4200 mm): PTH pad 2 [GND] of Rt5
+[clearance]: Clearance violation (rule 'HV_clearance' clearance 0.8000 mm; actual 0.6961 mm)
+    Rule: HV_clearance; error
+    @(130.0480 mm, 58.4200 mm): PTH pad 2 [GND] of Rt5
+    @(128.2700 mm, 59.1820 mm): Track [VNEG150] on B.Cu, length 0.5080 mm
+[clearance]: Clearance violation (rule 'HV_clearance' clearance 0.8000 mm; actual 0.6039 mm)
+    Rule: HV_clearance; error
+    @(128.5240 mm, 59.1820 mm): Track [VNEG150] on B.Cu, length 0.2540 mm
+    @(130.0480 mm, 58.4200 mm): PTH pad 2 [GND] of Rt5
+[clearance]: Clearance violation (rule 'HV_clearance' clearance 0.8000 mm; actual 0.6452 mm)
+    Rule: HV_clearance; error
+    @(128.7780 mm, 68.8340 mm): Track [VNEG150] on B.Cu, length 4.0640 mm
+    @(130.0480 mm, 64.5160 mm): Via [GND] on F.Cu - B.Cu
+[clearance]: Clearance violation (rule 'HV_clearance' clearance 0.8000 mm; actual 0.6039 mm)
+    Rule: HV_clearance; error
+    @(128.5240 mm, 64.7700 mm): Track [VNEG150] on B.Cu, length 5.5880 mm
+    @(130.0480 mm, 58.4200 mm): PTH pad 2 [GND] of Rt5
+[clearance]: Clearance violation (rule 'HV_clearance' clearance 0.8000 mm; actual 0.6452 mm)
+    Rule: HV_clearance; error
+    @(128.7780 mm, 64.7700 mm): Track [VNEG150] on B.Cu, length 0.2540 mm
+    @(130.0480 mm, 64.5160 mm): Via [GND] on F.Cu - B.Cu
+[clearance]: Clearance violation (rule 'HV_clearance' clearance 0.8000 mm; actual 0.5776 mm)
+    Rule: HV_clearance; error
+    @(129.2860 mm, 69.3420 mm): Track [VNEG150] on B.Cu, length 0.2540 mm
+    @(134.8740 mm, 68.5800 mm): Track [GND] on B.Cu, length 4.8260 mm
+[clearance]: Clearance violation (rule 'HV_clearance' clearance 0.8000 mm; actual 0.5473 mm)
+    Rule: HV_clearance; error
+    @(129.7940 mm, 69.5960 mm): Track [VNEG150] on B.Cu, length 0.5080 mm
+    @(134.8740 mm, 68.5800 mm): Track [GND] on B.Cu, length 4.8260 mm
+[clearance]: Clearance violation (rule 'HV_clearance' clearance 0.8000 mm; actual 0.5473 mm)
+    Rule: HV_clearance; error
+    @(129.7940 mm, 69.8500 mm): Track [VNEG150] on B.Cu, length 0.2540 mm
+    @(134.8740 mm, 68.5800 mm): Track [GND] on B.Cu, length 4.8260 mm
+[clearance]: Clearance violation (rule 'HV_clearance' clearance 0.8000 mm; actual 0.7700 mm)
+    Rule: HV_clearance; error
+    @(132.0800 mm, 129.5400 mm): Track [VNEG150] on B.Cu, length 59.6900 mm
+    @(134.8740 mm, 68.5800 mm): Track [GND] on B.Cu, length 4.8260 mm
+[clearance]: Clearance violation (rule 'HV_clearance' clearance 0.8000 mm; actual 0.7700 mm)
+    Rule: HV_clearance; error
+    @(132.0800 mm, 69.8500 mm): Track [VNEG150] on B.Cu, length 2.2860 mm
+    @(134.8740 mm, 68.5800 mm): Track [GND] on B.Cu, length 4.8260 mm
+[clearance]: Clearance violation (rule 'HV_clearance' clearance 0.8000 mm; actual 0.5776 mm)
+    Rule: HV_clearance; error
+    @(129.2860 mm, 69.5960 mm): Track [VNEG150] on B.Cu, length 0.2540 mm
+    @(134.8740 mm, 68.5800 mm): Track [GND] on B.Cu, length 4.8260 mm
+[clearance]: Clearance violation (rule 'HV_clearance' clearance 0.8000 mm; actual 0.7597 mm)
+    Rule: HV_clearance; error
+    @(66.2940 mm, 10.6680 mm): Track [REF1] on B.Cu, length 0.2540 mm
+    @(64.0080 mm, 9.9060 mm): PTH pad 2 [HV180] of J4
+[clearance]: Clearance violation (rule 'HV_clearance' clearance 0.8000 mm; actual 0.7597 mm)
+    Rule: HV_clearance; error
+    @(64.0080 mm, 9.9060 mm): PTH pad 2 [HV180] of J4
+    @(66.2940 mm, 11.4300 mm): Track [REF1] on B.Cu, length 0.7620 mm
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2500 mm; actual 0.1658 mm)
+    Rule: netclass 'Default'; error
+    @(250.9520 mm, 125.2220 mm): Track [GND] on F.Cu, length 0.2540 mm
+    @(250.4440 mm, 125.9840 mm): Via [XB] on F.Cu - B.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2500 mm; actual 0.1658 mm)
+    Rule: netclass 'Default'; error
+    @(251.2060 mm, 125.2220 mm): Track [GND] on F.Cu, length 0.2540 mm
+    @(250.4440 mm, 125.9840 mm): Via [XB] on F.Cu - B.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2500 mm; actual 0.1658 mm)
+    Rule: netclass 'Default'; error
+    @(251.2060 mm, 125.4760 mm): Track [GND] on F.Cu, length 0.2540 mm
+    @(250.4440 mm, 125.9840 mm): Via [XB] on F.Cu - B.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2500 mm; actual 0.1658 mm)
+    Rule: netclass 'Default'; error
+    @(251.4600 mm, 125.4760 mm): Track [GND] on F.Cu, length 0.2540 mm
+    @(250.4440 mm, 125.9840 mm): Via [XB] on F.Cu - B.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2500 mm; actual 0.2368 mm)
+    Rule: netclass 'Default'; error
+    @(256.7940 mm, 129.5400 mm): PTH pad 1 [XA] of RdA
+    @(258.0640 mm, 128.5240 mm): Track [GND] on F.Cu, length 0.2540 mm
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2500 mm; actual 0.2368 mm)
+    Rule: netclass 'Default'; error
+    @(257.8100 mm, 128.5240 mm): Track [GND] on F.Cu, length 0.2540 mm
+    @(256.7940 mm, 129.5400 mm): PTH pad 1 [XA] of RdA
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2500 mm; actual 0.2299 mm)
+    Rule: netclass 'Default'; error
+    @(183.7020 mm, 58.4200 mm): PTH pad 1 [TL] of Ct4
+    @(184.9120 mm, 59.1820 mm): Track [GND] on F.Cu, length 0.2540 mm
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2500 mm; actual 0.1951 mm)
+    Rule: netclass 'Default'; error
+    @(184.6580 mm, 59.4360 mm): Track [GND] on F.Cu, length 0.2540 mm
+    @(183.7020 mm, 58.4200 mm): PTH pad 1 [TL] of Ct4
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2500 mm; actual 0.1951 mm)
+    Rule: netclass 'Default'; error
+    @(183.7020 mm, 58.4200 mm): PTH pad 1 [TL] of Ct4
+    @(184.9120 mm, 59.4360 mm): Track [GND] on F.Cu, length 0.2540 mm
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2500 mm; actual 0.2299 mm)
+    Rule: netclass 'Default'; error
+    @(185.1660 mm, 59.1820 mm): Track [GND] on F.Cu, length 0.2540 mm
+    @(183.7020 mm, 58.4200 mm): PTH pad 1 [TL] of Ct4
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2500 mm; actual 0.2368 mm)
+    Rule: netclass 'Default'; error
+    @(25.1460 mm, 153.4160 mm): PTH pad 1 [XB] of Rfb2
+    @(24.1300 mm, 154.4320 mm): Track [GND] on F.Cu, length 0.2540 mm
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2500 mm; actual 0.2368 mm)
+    Rule: netclass 'Default'; error
+    @(25.1460 mm, 153.4160 mm): PTH pad 1 [XB] of Rfb2
+    @(24.1300 mm, 154.6860 mm): Track [GND] on F.Cu, length 0.2540 mm
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2500 mm; actual 0.2368 mm)
+    Rule: netclass 'Default'; error
+    @(41.9100 mm, 153.4160 mm): PTH pad 1 [GB] of Rgb
+    @(42.9260 mm, 154.4320 mm): Track [GND] on F.Cu, length 0.2540 mm
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2500 mm; actual 0.2368 mm)
+    Rule: netclass 'Default'; error
+    @(43.1800 mm, 154.4320 mm): Track [GND] on F.Cu, length 0.2540 mm
+    @(41.9100 mm, 153.4160 mm): PTH pad 1 [GB] of Rgb
+[clearance]: Clearance violation (rule 'HV_clearance' clearance 0.8000 mm; actual 0.7952 mm)
+    Rule: HV_clearance; error
+    @(130.0480 mm, 58.4200 mm): Track [GND] on B.Cu, length 6.0960 mm
+    @(128.7780 mm, 68.8340 mm): Track [VNEG150] on B.Cu, length 4.0640 mm
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2500 mm; actual 0.2368 mm)
+    Rule: netclass 'Default'; error
+    @(59.6900 mm, 69.5960 mm): Track [GND] on F.Cu, length 0.2540 mm
+    @(58.4200 mm, 68.5800 mm): PTH pad 1 [K1] of Rk1
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2500 mm; actual 0.2368 mm)
+    Rule: netclass 'Default'; error
+    @(59.4360 mm, 69.5960 mm): Track [GND] on F.Cu, length 0.2540 mm
+    @(58.4200 mm, 68.5800 mm): PTH pad 1 [K1] of Rk1
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2500 mm; actual 0.2368 mm)
+    Rule: netclass 'Default'; error
+    @(24.8920 mm, 68.5800 mm): PTH pad 1 [G1] of Rg1
+    @(25.9080 mm, 69.5960 mm): Track [GND] on F.Cu, length 0.2540 mm
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2500 mm; actual 0.2368 mm)
+    Rule: netclass 'Default'; error
+    @(24.8920 mm, 68.5800 mm): PTH pad 1 [G1] of Rg1
+    @(25.9080 mm, 69.8500 mm): Track [GND] on F.Cu, length 0.2540 mm
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2500 mm; actual 0.2368 mm)
+    Rule: netclass 'Default'; error
+    @(35.3060 mm, 58.4200 mm): PTH pad 2 [BW] of RbT
+    @(36.3220 mm, 59.4360 mm): Track [GND] on B.Cu, length 0.2540 mm
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2500 mm; actual 0.2368 mm)
+    Rule: netclass 'Default'; error
+    @(35.3060 mm, 58.4200 mm): PTH pad 2 [BW] of RbT
+    @(36.3220 mm, 59.6900 mm): Track [GND] on B.Cu, length 0.2540 mm
+[clearance]: Clearance violation (rule 'HV_clearance' clearance 0.8000 mm; actual 0.7903 mm)
+    Rule: HV_clearance; error
+    @(79.7560 mm, 7.3660 mm): Track [GND] on F.Cu, length 0.2540 mm
+    @(79.2480 mm, 9.9060 mm): PTH pad 5 [VNEG150] of J4
+[clearance]: Clearance violation (rule 'HV_clearance' clearance 0.8000 mm; actual 0.7903 mm)
+    Rule: HV_clearance; error
+    @(79.2480 mm, 9.9060 mm): PTH pad 5 [VNEG150] of J4
+    @(80.5180 mm, 7.3660 mm): Track [GND] on F.Cu, length 0.7620 mm
+[clearance]: Clearance violation (rule 'HV_clearance' clearance 0.8000 mm; actual 0.7903 mm)
+    Rule: HV_clearance; error
+    @(79.2480 mm, 9.9060 mm): PTH pad 5 [VNEG150] of J4
+    @(81.7880 mm, 9.3980 mm): Track [GND] on F.Cu, length 0.7620 mm
+[clearance]: Clearance violation (rule 'HV_clearance' clearance 0.8000 mm; actual 0.7903 mm)
+    Rule: HV_clearance; error
+    @(82.0420 mm, 9.3980 mm): Track [GND] on F.Cu, length 0.2540 mm
+    @(79.2480 mm, 9.9060 mm): PTH pad 5 [VNEG150] of J4
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2500 mm; actual 0.2478 mm)
+    Rule: netclass 'Default'; error
+    @(44.4500 mm, 7.8740 mm): Track [GND] on F.Cu, length 0.2540 mm
+    @(44.1960 mm, 9.9060 mm): PTH pad 2 [XB] of J3
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2500 mm; actual 0.2478 mm)
+    Rule: netclass 'Default'; error
+    @(44.1960 mm, 9.9060 mm): PTH pad 2 [XB] of J3
+    @(45.2120 mm, 7.8740 mm): Track [GND] on F.Cu, length 0.7620 mm
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2500 mm; actual 0.1838 mm)
+    Rule: netclass 'Default'; error
+    @(45.4660 mm, 8.3820 mm): Track [GND] on F.Cu, length 0.2540 mm
+    @(44.1960 mm, 9.9060 mm): PTH pad 2 [XB] of J3
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2500 mm; actual 0.2478 mm)
+    Rule: netclass 'Default'; error
+    @(44.1960 mm, 9.9060 mm): PTH pad 2 [XB] of J3
+    @(45.4660 mm, 8.1280 mm): Track [GND] on F.Cu, length 0.2540 mm
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2500 mm; actual 0.1838 mm)
+    Rule: netclass 'Default'; error
+    @(44.1960 mm, 9.9060 mm): PTH pad 2 [XB] of J3
+    @(45.7200 mm, 8.3820 mm): Track [GND] on F.Cu, length 0.2540 mm
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2500 mm; actual 0.1838 mm)
+    Rule: netclass 'Default'; error
+    @(45.7200 mm, 8.6360 mm): Track [GND] on F.Cu, length 0.2540 mm
+    @(44.1960 mm, 9.9060 mm): PTH pad 2 [XB] of J3
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2500 mm; actual 0.2478 mm)
+    Rule: netclass 'Default'; error
+    @(44.1960 mm, 9.9060 mm): PTH pad 2 [XB] of J3
+    @(45.2120 mm, 8.1280 mm): Track [GND] on F.Cu, length 0.2540 mm
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2500 mm; actual 0.1838 mm)
+    Rule: netclass 'Default'; error
+    @(44.1960 mm, 9.9060 mm): PTH pad 2 [XB] of J3
+    @(45.9740 mm, 8.6360 mm): Track [GND] on F.Cu, length 0.2540 mm
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2500 mm; actual 0.2478 mm)
+    Rule: netclass 'Default'; error
+    @(45.9740 mm, 8.8900 mm): Track [GND] on F.Cu, length 0.2540 mm
+    @(44.1960 mm, 9.9060 mm): PTH pad 2 [XB] of J3
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2500 mm; actual 0.2478 mm)
+    Rule: netclass 'Default'; error
+    @(44.1960 mm, 9.9060 mm): PTH pad 2 [XB] of J3
+    @(46.2280 mm, 8.8900 mm): Track [GND] on F.Cu, length 0.2540 mm
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2500 mm; actual 0.2478 mm)
+    Rule: netclass 'Default'; error
+    @(44.1960 mm, 9.9060 mm): PTH pad 2 [XB] of J3
+    @(46.2280 mm, 9.6520 mm): Track [GND] on F.Cu, length 0.7620 mm
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2500 mm; actual 0.2478 mm)
+    Rule: netclass 'Default'; error
+    @(44.1960 mm, 9.9060 mm): PTH pad 2 [XB] of J3
+    @(46.4820 mm, 9.6520 mm): Track [GND] on F.Cu, length 0.2540 mm
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2500 mm; actual 0.2478 mm)
+    Rule: netclass 'Default'; error
+    @(24.6380 mm, 9.9060 mm): PTH pad 1 [OUT_RCA] of J2
+    @(25.6540 mm, 7.8740 mm): Track [GND] on F.Cu, length 0.7620 mm
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2500 mm; actual 0.2478 mm)
+    Rule: netclass 'Default'; error
+    @(24.6380 mm, 9.9060 mm): PTH pad 1 [OUT_RCA] of J2
+    @(25.6540 mm, 8.1280 mm): Track [GND] on F.Cu, length 0.2540 mm
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2500 mm; actual 0.2478 mm)
+    Rule: netclass 'Default'; error
+    @(24.6380 mm, 9.9060 mm): PTH pad 1 [OUT_RCA] of J2
+    @(24.8920 mm, 7.8740 mm): Track [GND] on F.Cu, length 0.2540 mm
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2500 mm; actual 0.2478 mm)
+    Rule: netclass 'Default'; error
+    @(24.6380 mm, 9.9060 mm): PTH pad 1 [OUT_RCA] of J2
+    @(25.9080 mm, 8.1280 mm): Track [GND] on F.Cu, length 0.2540 mm
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2500 mm; actual 0.1838 mm)
+    Rule: netclass 'Default'; error
+    @(24.6380 mm, 9.9060 mm): PTH pad 1 [OUT_RCA] of J2
+    @(25.9080 mm, 8.3820 mm): Track [GND] on F.Cu, length 0.2540 mm
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2500 mm; actual 0.1838 mm)
+    Rule: netclass 'Default'; error
+    @(24.6380 mm, 9.9060 mm): PTH pad 1 [OUT_RCA] of J2
+    @(26.1620 mm, 8.3820 mm): Track [GND] on F.Cu, length 0.2540 mm
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2500 mm; actual 0.1838 mm)
+    Rule: netclass 'Default'; error
+    @(24.6380 mm, 9.9060 mm): PTH pad 1 [OUT_RCA] of J2
+    @(26.4160 mm, 8.6360 mm): Track [GND] on F.Cu, length 0.2540 mm
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2500 mm; actual 0.1838 mm)
+    Rule: netclass 'Default'; error
+    @(24.6380 mm, 9.9060 mm): PTH pad 1 [OUT_RCA] of J2
+    @(26.1620 mm, 8.6360 mm): Track [GND] on F.Cu, length 0.2540 mm
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2500 mm; actual 0.2478 mm)
+    Rule: netclass 'Default'; error
+    @(24.6380 mm, 9.9060 mm): PTH pad 1 [OUT_RCA] of J2
+    @(26.6700 mm, 8.8900 mm): Track [GND] on F.Cu, length 0.2540 mm
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2500 mm; actual 0.2478 mm)
+    Rule: netclass 'Default'; error
+    @(26.6700 mm, 9.6520 mm): Track [GND] on F.Cu, length 0.7620 mm
+    @(24.6380 mm, 9.9060 mm): PTH pad 1 [OUT_RCA] of J2
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2500 mm; actual 0.2478 mm)
+    Rule: netclass 'Default'; error
+    @(24.6380 mm, 9.9060 mm): PTH pad 1 [OUT_RCA] of J2
+    @(26.9240 mm, 9.6520 mm): Track [GND] on F.Cu, length 0.2540 mm
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2500 mm; actual 0.2478 mm)
+    Rule: netclass 'Default'; error
+    @(24.6380 mm, 9.9060 mm): PTH pad 1 [OUT_RCA] of J2
+    @(26.4160 mm, 8.8900 mm): Track [GND] on F.Cu, length 0.2540 mm
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2500 mm; actual 0.1991 mm)
+    Rule: netclass 'Default'; error
+    @(44.1960 mm, 9.9060 mm): PTH pad 2 [XB] of J3
+    @(42.4180 mm, 10.4140 mm): Track [XA] on B.Cu, length 0.2540 mm
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2500 mm; actual 0.1991 mm)
+    Rule: netclass 'Default'; error
+    @(44.1960 mm, 9.9060 mm): PTH pad 2 [XB] of J3
+    @(42.4180 mm, 11.1760 mm): Track [XA] on B.Cu, length 0.7620 mm
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2500 mm; actual 0.1991 mm)
+    Rule: netclass 'Default'; error
+    @(44.1960 mm, 9.9060 mm): PTH pad 2 [XB] of J3
+    @(43.6880 mm, 11.9380 mm): Track [XA] on B.Cu, length 0.2540 mm
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2500 mm; actual 0.1991 mm)
+    Rule: netclass 'Default'; error
+    @(44.1960 mm, 9.9060 mm): PTH pad 2 [XB] of J3
+    @(43.6880 mm, 11.6840 mm): Track [XA] on B.Cu, length 0.7620 mm
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2500 mm; actual 0.2368 mm)
+    Rule: netclass 'Default'; error
+    @(76.4540 mm, 103.6320 mm): Track [HEAT_A] on B.Cu, length 0.2540 mm
+    @(75.4380 mm, 102.6160 mm): PTH pad 2 [KC] of Rbal1
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2500 mm; actual 0.2368 mm)
+    Rule: netclass 'Default'; error
+    @(75.4380 mm, 102.6160 mm): PTH pad 2 [KC] of Rbal1
+    @(76.4540 mm, 103.8860 mm): Track [HEAT_A] on B.Cu, length 0.2540 mm
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2500 mm; actual 0.2368 mm)
+    Rule: netclass 'Default'; error
+    @(210.8200 mm, 67.5640 mm): Track [HEAT_B] on F.Cu, length 0.2540 mm
+    @(209.8040 mm, 68.5800 mm): PTH pad 1 [K3] of Rk3
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2500 mm; actual 0.2368 mm)
+    Rule: netclass 'Default'; error
+    @(211.0740 mm, 67.5640 mm): Track [HEAT_B] on F.Cu, length 0.2540 mm
+    @(209.8040 mm, 68.5800 mm): PTH pad 1 [K3] of Rk3
+[clearance]: Clearance violation (rule 'HV_clearance' clearance 0.8000 mm; actual 0.7700 mm)
+    Rule: HV_clearance; error
+    @(51.8160 mm, 105.4100 mm): Track [HEAT_B] on B.Cu, length 5.8420 mm
+    @(58.4200 mm, 129.5400 mm): Track [HV180] on B.Cu, length 23.1140 mm
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2500 mm; actual 0.2131 mm)
+    Rule: netclass 'Default'; error
+    @(83.8200 mm, 69.3420 mm): Track [HEAT_B] on B.Cu, length 0.2540 mm
+    @(85.0100 mm, 68.5800 mm): PTH pad 2 [G2] of Cc1
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2500 mm; actual 0.2131 mm)
+    Rule: netclass 'Default'; error
+    @(83.8200 mm, 69.5960 mm): Track [HEAT_B] on B.Cu, length 0.2540 mm
+    @(85.0100 mm, 68.5800 mm): PTH pad 2 [G2] of Cc1
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2500 mm; actual 0.1814 mm)
+    Rule: netclass 'Default'; error
+    @(84.0740 mm, 69.8500 mm): Track [HEAT_B] on B.Cu, length 0.2540 mm
+    @(85.0100 mm, 68.5800 mm): PTH pad 2 [G2] of Cc1
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2500 mm; actual 0.2415 mm)
+    Rule: netclass 'Default'; error
+    @(84.3280 mm, 69.8500 mm): Track [HEAT_B] on B.Cu, length 0.2540 mm
+    @(85.0100 mm, 68.5800 mm): PTH pad 2 [G2] of Cc1
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2500 mm; actual 0.2415 mm)
+    Rule: netclass 'Default'; error
+    @(84.3280 mm, 70.1040 mm): Track [HEAT_B] on B.Cu, length 0.2540 mm
+    @(85.0100 mm, 68.5800 mm): PTH pad 2 [G2] of Cc1
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2500 mm; actual 0.1814 mm)
+    Rule: netclass 'Default'; error
+    @(84.0740 mm, 69.5960 mm): Track [HEAT_B] on B.Cu, length 0.2540 mm
+    @(85.0100 mm, 68.5800 mm): PTH pad 2 [G2] of Cc1
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2500 mm; actual 0.2368 mm)
+    Rule: netclass 'Default'; error
+    @(30.9880 mm, 30.4800 mm): Track [HEAT_B] on F.Cu, length 0.2540 mm
+    @(32.0040 mm, 31.4960 mm): PTH pad 1 [KB] of Rkb
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2500 mm; actual 0.2368 mm)
+    Rule: netclass 'Default'; error
+    @(21.5900 mm, 30.4800 mm): Track [HEAT_B] on F.Cu, length 9.3980 mm
+    @(32.0040 mm, 31.4960 mm): PTH pad 1 [KB] of Rkb
+[clearance]: Clearance violation (rule 'HV_clearance' clearance 0.8000 mm; actual 0.7276 mm)
+    Rule: HV_clearance; error
+    @(149.3520 mm, 131.0640 mm): Track [GC] on F.Cu, length 10.6680 mm
+    @(150.6220 mm, 131.8260 mm): Track [VNEG150] on F.Cu, length 0.5080 mm
+[clearance]: Clearance violation (rule 'HV_clearance' clearance 0.8000 mm; actual 0.7276 mm)
+    Rule: HV_clearance; error
+    @(149.8600 mm, 130.8100 mm): Track [GC] on F.Cu, length 0.5080 mm
+    @(155.4480 mm, 131.5720 mm): Track [VNEG150] on F.Cu, length 4.8260 mm
+[clearance]: Clearance violation (rule 'HV_clearance' clearance 0.8000 mm; actual 0.7276 mm)
+    Rule: HV_clearance; error
+    @(149.3520 mm, 130.8100 mm): Track [GC] on F.Cu, length 0.2540 mm
+    @(150.6220 mm, 131.8260 mm): Track [VNEG150] on F.Cu, length 0.5080 mm
+[clearance]: Clearance violation (rule 'HV_clearance' clearance 0.8000 mm; actual 0.7276 mm)
+    Rule: HV_clearance; error
+    @(149.8600 mm, 130.5560 mm): Track [GC] on F.Cu, length 0.2540 mm
+    @(155.4480 mm, 131.5720 mm): Track [VNEG150] on F.Cu, length 4.8260 mm
+[clearance]: Clearance violation (rule 'HV_clearance' clearance 0.8000 mm; actual 0.7859 mm)
+    Rule: HV_clearance; error
+    @(150.1140 mm, 130.5560 mm): Track [GC] on F.Cu, length 0.2540 mm
+    @(155.4480 mm, 131.5720 mm): Track [VNEG150] on F.Cu, length 4.8260 mm
+[lib_footprint_issues]: The current configuration does not include the footprint library 'TAF'
+    Local override; warning
+    @(12.4460 mm, 9.9060 mm): Footprint J1
+[lib_footprint_issues]: The current configuration does not include the footprint library 'TAF'
+    Local override; warning
+    @(27.1780 mm, 9.9060 mm): Footprint J2
+[lib_footprint_issues]: The current configuration does not include the footprint library 'TAF'
+    Local override; warning
+    @(44.1960 mm, 9.9060 mm): Footprint J3
+[lib_footprint_issues]: The current configuration does not include the footprint library 'TAF'
+    Local override; warning
+    @(76.7080 mm, 9.9060 mm): Footprint J4
+[lib_footprint_issues]: The current configuration does not include the footprint library 'TAF'
+    Local override; warning
+    @(13.4620 mm, 21.5900 mm): Footprint R1
+[lib_footprint_issues]: The current configuration does not include the footprint library 'TAF'
+    Local override; warning
+    @(28.9560 mm, 21.5900 mm): Footprint Cin0
+[lib_footprint_issues]: The current configuration does not include the footprint library 'TAF'
+    Local override; warning
+    @(44.1960 mm, 21.5900 mm): Footprint Rvol
+[lib_footprint_issues]: The current configuration does not include the footprint library 'TAF'
+    Local override; warning
+    @(60.9600 mm, 21.5900 mm): Footprint Rterm
+[lib_footprint_issues]: The current configuration does not include the footprint library 'TAF'
+    Local override; warning
+    @(17.0180 mm, 39.8780 mm): Footprint V1
+[lib_footprint_issues]: The current configuration does not include the footprint library 'TAF'
+    Local override; warning
+    @(37.0840 mm, 31.4960 mm): Footprint Rkb
+[lib_footprint_issues]: The current configuration does not include the footprint library 'TAF'
+    Local override; warning
+    @(52.3240 mm, 31.4960 mm): Footprint Cb
+[lib_footprint_issues]: The current configuration does not include the footprint library 'TAF'
+    Local override; warning
+    @(13.4620 mm, 58.4200 mm): Footprint Rt1
+[lib_footprint_issues]: The current configuration does not include the footprint library 'TAF'
+    Local override; warning
+    @(30.2260 mm, 58.4200 mm): Footprint RbT
+[lib_footprint_issues]: The current configuration does not include the footprint library 'TAF'
+    Local override; warning
+    @(46.9900 mm, 58.4200 mm): Footprint RbB
+[lib_footprint_issues]: The current configuration does not include the footprint library 'TAF'
+    Local override; warning
+    @(62.2300 mm, 58.4200 mm): Footprint Ct1
+[lib_footprint_issues]: The current configuration does not include the footprint library 'TAF'
+    Local override; warning
+    @(76.2000 mm, 58.4200 mm): Footprint Ct2
+[lib_footprint_issues]: The current configuration does not include the footprint library 'TAF'
+    Local override; warning
+    @(91.4400 mm, 58.4200 mm): Footprint Rt3
+[lib_footprint_issues]: The current configuration does not include the footprint library 'TAF'
+    Local override; warning
+    @(108.2040 mm, 58.4200 mm): Footprint Rt4
+[lib_footprint_issues]: The current configuration does not include the footprint library 'TAF'
+    Local override; warning
+    @(124.9680 mm, 58.4200 mm): Footprint Rt5
+[lib_footprint_issues]: The current configuration does not include the footprint library 'TAF'
+    Local override; warning
+    @(140.2080 mm, 58.4200 mm): Footprint Ct3
+[lib_footprint_issues]: The current configuration does not include the footprint library 'TAF'
+    Local override; warning
+    @(155.4480 mm, 58.4200 mm): Footprint RtT
+[lib_footprint_issues]: The current configuration does not include the footprint library 'TAF'
+    Local override; warning
+    @(172.2120 mm, 58.4200 mm): Footprint RtB
+[lib_footprint_issues]: The current configuration does not include the footprint library 'TAF'
+    Local override; warning
+    @(187.4520 mm, 58.4200 mm): Footprint Ct4
+[lib_footprint_issues]: The current configuration does not include the footprint library 'TAF'
+    Local override; warning
+    @(13.4620 mm, 68.5800 mm): Footprint Cin
+[lib_footprint_issues]: The current configuration does not include the footprint library 'TAF'
+    Local override; warning
+    @(29.9720 mm, 68.5800 mm): Footprint Rg1
+[lib_footprint_issues]: The current configuration does not include the footprint library 'TAF'
+    Local override; warning
+    @(46.7360 mm, 68.5800 mm): Footprint Rp1
+[lib_footprint_issues]: The current configuration does not include the footprint library 'TAF'
+    Local override; warning
+    @(63.5000 mm, 68.5800 mm): Footprint Rk1
+[lib_footprint_issues]: The current configuration does not include the footprint library 'TAF'
+    Local override; warning
+    @(80.0100 mm, 68.5800 mm): Footprint Cc1
+[lib_footprint_issues]: The current configuration does not include the footprint library 'TAF'
+    Local override; warning
+    @(96.5200 mm, 68.5800 mm): Footprint Rg2
+[lib_footprint_issues]: The current configuration does not include the footprint library 'TAF'
+    Local override; warning
+    @(113.2840 mm, 68.5800 mm): Footprint Rp2
+[lib_footprint_issues]: The current configuration does not include the footprint library 'TAF'
+    Local override; warning
+    @(129.7940 mm, 68.5800 mm): Footprint Rk2
+[lib_footprint_issues]: The current configuration does not include the footprint library 'TAF'
+    Local override; warning
+    @(144.0180 mm, 68.5800 mm): Footprint Ccomp
+[lib_footprint_issues]: The current configuration does not include the footprint library 'TAF'
+    Local override; warning
+    @(161.5440 mm, 76.9620 mm): Footprint V2
+[lib_footprint_issues]: The current configuration does not include the footprint library 'TAF'
+    Local override; warning
+    @(181.6100 mm, 68.5800 mm): Footprint Cc2
+[lib_footprint_issues]: The current configuration does not include the footprint library 'TAF'
+    Local override; warning
+    @(198.1200 mm, 68.5800 mm): Footprint Rg3
+[lib_footprint_issues]: The current configuration does not include the footprint library 'TAF'
+    Local override; warning
+    @(214.8840 mm, 68.5800 mm): Footprint Rk3
+[lib_footprint_issues]: The current configuration does not include the footprint library 'TAF'
+    Local override; warning
+    @(234.9500 mm, 76.9620 mm): Footprint V3
+[lib_footprint_issues]: The current configuration does not include the footprint library 'TAF'
+    Local override; warning
+    @(253.4920 mm, 68.5800 mm): Footprint Cout3
+[lib_footprint_issues]: The current configuration does not include the footprint library 'TAF'
+    Local override; warning
+    @(13.4620 mm, 92.4560 mm): Footprint Rleak
+[lib_footprint_issues]: The current configuration does not include the footprint library 'TAF'
+    Local override; warning
+    @(30.2260 mm, 92.4560 mm): Footprint Rfb
+[lib_footprint_issues]: The current configuration does not include the footprint library 'TAF'
+    Local override; warning
+    @(45.4660 mm, 92.4560 mm): Footprint Cfb
+[lib_footprint_issues]: The current configuration does not include the footprint library 'TAF'
+    Local override; warning
+    @(13.4620 mm, 102.6160 mm): Footprint Cc3
+[lib_footprint_issues]: The current configuration does not include the footprint library 'TAF'
+    Local override; warning
+    @(29.9720 mm, 102.6160 mm): Footprint Rg4
+[lib_footprint_issues]: The current configuration does not include the footprint library 'TAF'
+    Local override; warning
+    @(50.0380 mm, 110.9980 mm): Footprint V4
+[lib_footprint_issues]: The current configuration does not include the footprint library 'TAF'
+    Local override; warning
+    @(70.3580 mm, 102.6160 mm): Footprint Rbal1
+[lib_footprint_issues]: The current configuration does not include the footprint library 'TAF'
+    Local override; warning
+    @(86.8680 mm, 102.6160 mm): Footprint Rbal2
+[lib_footprint_issues]: The current configuration does not include the footprint library 'TAF'
+    Local override; warning
+    @(103.6320 mm, 102.6160 mm): Footprint Rkc
+[lib_footprint_issues]: The current configuration does not include the footprint library 'TAF'
+    Local override; warning
+    @(118.8720 mm, 102.6160 mm): Footprint Cout
+[lib_footprint_issues]: The current configuration does not include the footprint library 'TAF'
+    Local override; warning
+    @(13.4620 mm, 129.5400 mm): Footprint Cx
+[lib_footprint_issues]: The current configuration does not include the footprint library 'TAF'
+    Local override; warning
+    @(29.9720 mm, 129.5400 mm): Footprint Rin1
+[lib_footprint_issues]: The current configuration does not include the footprint library 'TAF'
+    Local override; warning
+    @(46.7360 mm, 129.5400 mm): Footprint RpA
+[lib_footprint_issues]: The current configuration does not include the footprint library 'TAF'
+    Local override; warning
+    @(63.5000 mm, 129.5400 mm): Footprint RpB
+[lib_footprint_issues]: The current configuration does not include the footprint library 'TAF'
+    Local override; warning
+    @(83.5660 mm, 137.9220 mm): Footprint V5
+[lib_footprint_issues]: The current configuration does not include the footprint library 'TAF'
+    Local override; warning
+    @(106.9340 mm, 137.9220 mm): Footprint V6
+[lib_footprint_issues]: The current configuration does not include the footprint library 'TAF'
+    Local override; warning
+    @(127.0000 mm, 129.5400 mm): Footprint Rkcc
+[lib_footprint_issues]: The current configuration does not include the footprint library 'TAF'
+    Local override; warning
+    @(143.7640 mm, 129.5400 mm): Footprint RgcBias
+[lib_footprint_issues]: The current configuration does not include the footprint library 'TAF'
+    Local override; warning
+    @(160.2740 mm, 129.5400 mm): Footprint RgcDiv
+[lib_footprint_issues]: The current configuration does not include the footprint library 'TAF'
+    Local override; warning
+    @(180.3400 mm, 137.9220 mm): Footprint V7
+[lib_footprint_issues]: The current configuration does not include the footprint library 'TAF'
+    Local override; warning
+    @(200.6600 mm, 129.5400 mm): Footprint RkA
+[lib_footprint_issues]: The current configuration does not include the footprint library 'TAF'
+    Local override; warning
+    @(217.1700 mm, 129.5400 mm): Footprint RkB
+[lib_footprint_issues]: The current configuration does not include the footprint library 'TAF'
+    Local override; warning
+    @(232.4100 mm, 129.5400 mm): Footprint CoA
+[lib_footprint_issues]: The current configuration does not include the footprint library 'TAF'
+    Local override; warning
+    @(246.6340 mm, 129.5400 mm): Footprint CoB
+[lib_footprint_issues]: The current configuration does not include the footprint library 'TAF'
+    Local override; warning
+    @(261.8740 mm, 129.5400 mm): Footprint RdA
+[lib_footprint_issues]: The current configuration does not include the footprint library 'TAF'
+    Local override; warning
+    @(13.4620 mm, 153.4160 mm): Footprint RdB
+[lib_footprint_issues]: The current configuration does not include the footprint library 'TAF'
+    Local override; warning
+    @(30.2260 mm, 153.4160 mm): Footprint Rfb2
+[lib_footprint_issues]: The current configuration does not include the footprint library 'TAF'
+    Local override; warning
+    @(46.9900 mm, 153.4160 mm): Footprint Rgb
+[lib_footprint_issues]: The current configuration does not include the footprint library 'TAF'
+    Local override; warning
+    @(63.5000 mm, 153.4160 mm): Footprint RfA
+
+** Found 0 unconnected pads **
+
+** Found 256 Footprint errors **
+[duplicate_footprints]: Duplicate footprints
+    Local override; warning
+    @(217.1700 mm, 129.5400 mm): Footprint RkB
+    @(37.0840 mm, 31.4960 mm): Footprint Rkb
+[footprint_symbol_mismatch]: TAF:CAP_P7.5 doesn't match footprint given by symbol (CAP_P7.5)
+    Local override; warning
+    @(52.3240 mm, 31.4960 mm): Footprint Cb
+[net_conflict]: Pad net (KB) doesn't match net given by schematic (/KB)
+    Local override; warning
+    @(48.5740 mm, 31.4960 mm): PTH pad 1 [KB] of Cb
+[net_conflict]: Pad net (TI) doesn't match net given by schematic (/TI)
+    Local override; warning
+    @(56.0740 mm, 31.4960 mm): PTH pad 2 [TI] of Cb
+[footprint_symbol_mismatch]: TAF:CAP_P10 doesn't match footprint given by symbol (CAP_P10)
+    Local override; warning
+    @(80.0100 mm, 68.5800 mm): Footprint Cc1
+[net_conflict]: Pad net (P1) doesn't match net given by schematic (/P1)
+    Local override; warning
+    @(75.0100 mm, 68.5800 mm): PTH pad 1 [P1] of Cc1
+[net_conflict]: Pad net (G2) doesn't match net given by schematic (/G2)
+    Local override; warning
+    @(85.0100 mm, 68.5800 mm): PTH pad 2 [G2] of Cc1
+[footprint_symbol_mismatch]: TAF:CAP_P10 doesn't match footprint given by symbol (CAP_P10)
+    Local override; warning
+    @(181.6100 mm, 68.5800 mm): Footprint Cc2
+[net_conflict]: Pad net (P2) doesn't match net given by schematic (/P2)
+    Local override; warning
+    @(176.6100 mm, 68.5800 mm): PTH pad 1 [P2] of Cc2
+[net_conflict]: Pad net (G3) doesn't match net given by schematic (/G3)
+    Local override; warning
+    @(186.6100 mm, 68.5800 mm): PTH pad 2 [G3] of Cc2
+[footprint_symbol_mismatch]: TAF:CAP_P10 doesn't match footprint given by symbol (CAP_P10)
+    Local override; warning
+    @(13.4620 mm, 102.6160 mm): Footprint Cc3
+[net_conflict]: Pad net (O26) doesn't match net given by schematic (/O26)
+    Local override; warning
+    @(8.4620 mm, 102.6160 mm): PTH pad 1 [O26] of Cc3
+[net_conflict]: Pad net (G4) doesn't match net given by schematic (/G4)
+    Local override; warning
+    @(18.4620 mm, 102.6160 mm): PTH pad 2 [G4] of Cc3
+[footprint_symbol_mismatch]: TAF:CAP_P5.08 doesn't match footprint given by symbol (CAP_P5.08)
+    Local override; warning
+    @(144.0180 mm, 68.5800 mm): Footprint Ccomp
+[net_conflict]: Pad net (P2) doesn't match net given by schematic (/P2)
+    Local override; warning
+    @(141.4780 mm, 68.5800 mm): PTH pad 1 [P2] of Ccomp
+[net_conflict]: Pad net (G2) doesn't match net given by schematic (/G2)
+    Local override; warning
+    @(146.5580 mm, 68.5800 mm): PTH pad 2 [G2] of Ccomp
+[footprint_symbol_mismatch]: TAF:CAP_P7.5 doesn't match footprint given by symbol (CAP_P7.5)
+    Local override; warning
+    @(45.4660 mm, 92.4560 mm): Footprint Cfb
+[net_conflict]: Pad net (FB) doesn't match net given by schematic (/FB)
+    Local override; warning
+    @(41.7160 mm, 92.4560 mm): PTH pad 1 [FB] of Cfb
+[net_conflict]: Pad net (K1) doesn't match net given by schematic (/K1)
+    Local override; warning
+    @(49.2160 mm, 92.4560 mm): PTH pad 2 [K1] of Cfb
+[footprint_symbol_mismatch]: TAF:CAP_P10 doesn't match footprint given by symbol (CAP_P10)
+    Local override; warning
+    @(13.4620 mm, 68.5800 mm): Footprint Cin
+[net_conflict]: Pad net (TO) doesn't match net given by schematic (/TO)
+    Local override; warning
+    @(8.4620 mm, 68.5800 mm): PTH pad 1 [TO] of Cin
+[net_conflict]: Pad net (G1) doesn't match net given by schematic (/G1)
+    Local override; warning
+    @(18.4620 mm, 68.5800 mm): PTH pad 2 [G1] of Cin
+[footprint_symbol_mismatch]: TAF:CAP_P7.5 doesn't match footprint given by symbol (CAP_P7.5)
+    Local override; warning
+    @(28.9560 mm, 21.5900 mm): Footprint Cin0
+[net_conflict]: Pad net (S1) doesn't match net given by schematic (/S1)
+    Local override; warning
+    @(25.2060 mm, 21.5900 mm): PTH pad 1 [S1] of Cin0
+[net_conflict]: Pad net (LIN) doesn't match net given by schematic (/LIN)
+    Local override; warning
+    @(32.7060 mm, 21.5900 mm): PTH pad 2 [LIN] of Cin0
+[footprint_symbol_mismatch]: TAF:CAP_P7.5 doesn't match footprint given by symbol (CAP_P7.5)
+    Local override; warning
+    @(232.4100 mm, 129.5400 mm): Footprint CoA
+[net_conflict]: Pad net (KA2) doesn't match net given by schematic (/KA2)
+    Local override; warning
+    @(228.6600 mm, 129.5400 mm): PTH pad 1 [KA2] of CoA
+[net_conflict]: Pad net (XA) doesn't match net given by schematic (/XA)
+    Local override; warning
+    @(236.1600 mm, 129.5400 mm): PTH pad 2 [XA] of CoA
+[footprint_symbol_mismatch]: TAF:CAP_P7.5 doesn't match footprint given by symbol (CAP_P7.5)
+    Local override; warning
+    @(246.6340 mm, 129.5400 mm): Footprint CoB
+[net_conflict]: Pad net (KB3) doesn't match net given by schematic (/KB3)
+    Local override; warning
+    @(242.8840 mm, 129.5400 mm): PTH pad 1 [KB3] of CoB
+[net_conflict]: Pad net (XB) doesn't match net given by schematic (/XB)
+    Local override; warning
+    @(250.3840 mm, 129.5400 mm): PTH pad 2 [XB] of CoB
+[footprint_symbol_mismatch]: TAF:CAP_P7.5 doesn't match footprint given by symbol (CAP_P7.5)
+    Local override; warning
+    @(118.8720 mm, 102.6160 mm): Footprint Cout
+[net_conflict]: Pad net (KC) doesn't match net given by schematic (/KC)
+    Local override; warning
+    @(115.1220 mm, 102.6160 mm): PTH pad 1 [KC] of Cout
+[net_conflict]: Pad net (OUT_RCA) doesn't match net given by schematic (/OUT_RCA)
+    Local override; warning
+    @(122.6220 mm, 102.6160 mm): PTH pad 2 [OUT_RCA] of Cout
+[footprint_symbol_mismatch]: TAF:CAP_P7.5 doesn't match footprint given by symbol (CAP_P7.5)
+    Local override; warning
+    @(253.4920 mm, 68.5800 mm): Footprint Cout3
+[net_conflict]: Pad net (K3) doesn't match net given by schematic (/K3)
+    Local override; warning
+    @(249.7420 mm, 68.5800 mm): PTH pad 1 [K3] of Cout3
+[net_conflict]: Pad net (O26) doesn't match net given by schematic (/O26)
+    Local override; warning
+    @(257.2420 mm, 68.5800 mm): PTH pad 2 [O26] of Cout3
+[footprint_symbol_mismatch]: TAF:CAP_P7.5 doesn't match footprint given by symbol (CAP_P7.5)
+    Local override; warning
+    @(62.2300 mm, 58.4200 mm): Footprint Ct1
+[net_conflict]: Pad net (TB) doesn't match net given by schematic (/TB)
+    Local override; warning
+    @(58.4800 mm, 58.4200 mm): PTH pad 1 [TB] of Ct1
+[net_conflict]: Pad net (BW) doesn't match net given by schematic (/BW)
+    Local override; warning
+    @(65.9800 mm, 58.4200 mm): PTH pad 2 [BW] of Ct1
+[footprint_symbol_mismatch]: TAF:CAP_P7.5 doesn't match footprint given by symbol (CAP_P7.5)
+    Local override; warning
+    @(76.2000 mm, 58.4200 mm): Footprint Ct2
+[net_conflict]: Pad net (BB) doesn't match net given by schematic (/BB)
+    Local override; warning
+    @(72.4500 mm, 58.4200 mm): PTH pad 1 [BB] of Ct2
+[net_conflict]: Pad net (BW) doesn't match net given by schematic (/BW)
+    Local override; warning
+    @(79.9500 mm, 58.4200 mm): PTH pad 2 [BW] of Ct2
+[footprint_symbol_mismatch]: TAF:CAP_P7.5 doesn't match footprint given by symbol (CAP_P7.5)
+    Local override; warning
+    @(140.2080 mm, 58.4200 mm): Footprint Ct3
+[net_conflict]: Pad net (TI) doesn't match net given by schematic (/TI)
+    Local override; warning
+    @(136.4580 mm, 58.4200 mm): PTH pad 1 [TI] of Ct3
+[net_conflict]: Pad net (TT) doesn't match net given by schematic (/TT)
+    Local override; warning
+    @(143.9580 mm, 58.4200 mm): PTH pad 2 [TT] of Ct3
+[footprint_symbol_mismatch]: TAF:CAP_P7.5 doesn't match footprint given by symbol (CAP_P7.5)
+    Local override; warning
+    @(187.4520 mm, 58.4200 mm): Footprint Ct4
+[net_conflict]: Pad net (TL) doesn't match net given by schematic (/TL)
+    Local override; warning
+    @(183.7020 mm, 58.4200 mm): PTH pad 1 [TL] of Ct4
+[net_conflict]: Pad net (GND) doesn't match net given by schematic (/GND)
+    Local override; warning
+    @(191.2020 mm, 58.4200 mm): PTH pad 2 [GND] of Ct4
+[footprint_symbol_mismatch]: TAF:CAP_P10 doesn't match footprint given by symbol (CAP_P10)
+    Local override; warning
+    @(13.4620 mm, 129.5400 mm): Footprint Cx
+[net_conflict]: Pad net (OUT_RCA) doesn't match net given by schematic (/OUT_RCA)
+    Local override; warning
+    @(8.4620 mm, 129.5400 mm): PTH pad 1 [OUT_RCA] of Cx
+[net_conflict]: Pad net (PI) doesn't match net given by schematic (/PI)
+    Local override; warning
+    @(18.4620 mm, 129.5400 mm): PTH pad 2 [PI] of Cx
+[footprint_symbol_mismatch]: TAF:TERM_2_P5.08 doesn't match footprint given by symbol (TERM_2_P5.08)
+    Local override; warning
+    @(12.4460 mm, 9.9060 mm): Footprint J1
+[net_conflict]: Pad net (LIN) doesn't match net given by schematic (/LIN)
+    Local override; warning
+    @(9.9060 mm, 9.9060 mm): PTH pad 1 [LIN] of J1
+[net_conflict]: Pad net (GND) doesn't match net given by schematic (/GND)
+    Local override; warning
+    @(14.9860 mm, 9.9060 mm): PTH pad 2 [GND] of J1
+[footprint_symbol_mismatch]: TAF:TERM_2_P5.08 doesn't match footprint given by symbol (TERM_2_P5.08)
+    Local override; warning
+    @(27.1780 mm, 9.9060 mm): Footprint J2
+[net_conflict]: Pad net (OUT_RCA) doesn't match net given by schematic (/OUT_RCA)
+    Local override; warning
+    @(24.6380 mm, 9.9060 mm): PTH pad 1 [OUT_RCA] of J2
+[net_conflict]: Pad net (GND) doesn't match net given by schematic (/GND)
+    Local override; warning
+    @(29.7180 mm, 9.9060 mm): PTH pad 2 [GND] of J2
+[footprint_symbol_mismatch]: TAF:TERM_3_P5.08 doesn't match footprint given by symbol (TERM_3_P5.08)
+    Local override; warning
+    @(44.1960 mm, 9.9060 mm): Footprint J3
+[net_conflict]: Pad net (XA) doesn't match net given by schematic (/XA)
+    Local override; warning
+    @(39.1160 mm, 9.9060 mm): PTH pad 1 [XA] of J3
+[net_conflict]: Pad net (XB) doesn't match net given by schematic (/XB)
+    Local override; warning
+    @(44.1960 mm, 9.9060 mm): PTH pad 2 [XB] of J3
+[net_conflict]: Pad net (GND) doesn't match net given by schematic (/GND)
+    Local override; warning
+    @(49.2760 mm, 9.9060 mm): PTH pad 3 [GND] of J3
+[footprint_symbol_mismatch]: TAF:TERM_8_P5.08 doesn't match footprint given by symbol (TERM_8_P5.08)
+    Local override; warning
+    @(76.7080 mm, 9.9060 mm): Footprint J4
+[net_conflict]: Pad net (HV250) doesn't match net given by schematic (/HV250)
+    Local override; warning
+    @(58.9280 mm, 9.9060 mm): PTH pad 1 [HV250] of J4
+[net_conflict]: Pad net (HV180) doesn't match net given by schematic (/HV180)
+    Local override; warning
+    @(64.0080 mm, 9.9060 mm): PTH pad 2 [HV180] of J4
+[net_conflict]: Pad net (REF1) doesn't match net given by schematic (/REF1)
+    Local override; warning
+    @(69.0880 mm, 9.9060 mm): PTH pad 3 [REF1] of J4
+[net_conflict]: Pad net (REF2) doesn't match net given by schematic (/REF2)
+    Local override; warning
+    @(74.1680 mm, 9.9060 mm): PTH pad 4 [REF2] of J4
+[net_conflict]: Pad net (VNEG150) doesn't match net given by schematic (/VNEG150)
+    Local override; warning
+    @(79.2480 mm, 9.9060 mm): PTH pad 5 [VNEG150] of J4
+[net_conflict]: Pad net (GND) doesn't match net given by schematic (/GND)
+    Local override; warning
+    @(84.3280 mm, 9.9060 mm): PTH pad 6 [GND] of J4
+[net_conflict]: Pad net (HEAT_A) doesn't match net given by schematic (/HEAT_A)
+    Local override; warning
+    @(89.4080 mm, 9.9060 mm): PTH pad 7 [HEAT_A] of J4
+[net_conflict]: Pad net (HEAT_B) doesn't match net given by schematic (/HEAT_B)
+    Local override; warning
+    @(94.4880 mm, 9.9060 mm): PTH pad 8 [HEAT_B] of J4
+[footprint_symbol_mismatch]: TAF:AXIAL_P10.16 doesn't match footprint given by symbol (AXIAL_P10.16)
+    Local override; warning
+    @(13.4620 mm, 21.5900 mm): Footprint R1
+[net_conflict]: Pad net (S1) doesn't match net given by schematic (/S1)
+    Local override; warning
+    @(8.3820 mm, 21.5900 mm): PTH pad 1 [S1] of R1
+[net_conflict]: Pad net (GND) doesn't match net given by schematic (/GND)
+    Local override; warning
+    @(18.5420 mm, 21.5900 mm): PTH pad 2 [GND] of R1
+[footprint_symbol_mismatch]: TAF:AXIAL_P10.16 doesn't match footprint given by symbol (AXIAL_P10.16)
+    Local override; warning
+    @(70.3580 mm, 102.6160 mm): Footprint Rbal1
+[net_conflict]: Pad net (KA) doesn't match net given by schematic (/KA)
+    Local override; warning
+    @(65.2780 mm, 102.6160 mm): PTH pad 1 [KA] of Rbal1
+[net_conflict]: Pad net (KC) doesn't match net given by schematic (/KC)
+    Local override; warning
+    @(75.4380 mm, 102.6160 mm): PTH pad 2 [KC] of Rbal1
+[footprint_symbol_mismatch]: TAF:AXIAL_P10.16 doesn't match footprint given by symbol (AXIAL_P10.16)
+    Local override; warning
+    @(86.8680 mm, 102.6160 mm): Footprint Rbal2
+[net_conflict]: Pad net (KB2) doesn't match net given by schematic (/KB2)
+    Local override; warning
+    @(81.7880 mm, 102.6160 mm): PTH pad 1 [KB2] of Rbal2
+[net_conflict]: Pad net (KC) doesn't match net given by schematic (/KC)
+    Local override; warning
+    @(91.9480 mm, 102.6160 mm): PTH pad 2 [KC] of Rbal2
+[footprint_symbol_mismatch]: TAF:AXIAL_P10.16 doesn't match footprint given by symbol (AXIAL_P10.16)
+    Local override; warning
+    @(46.9900 mm, 58.4200 mm): Footprint RbB
+[net_conflict]: Pad net (BW) doesn't match net given by schematic (/BW)
+    Local override; warning
+    @(41.9100 mm, 58.4200 mm): PTH pad 1 [BW] of RbB
+[net_conflict]: Pad net (BB) doesn't match net given by schematic (/BB)
+    Local override; warning
+    @(52.0700 mm, 58.4200 mm): PTH pad 2 [BB] of RbB
+[footprint_symbol_mismatch]: TAF:AXIAL_P10.16 doesn't match footprint given by symbol (AXIAL_P10.16)
+    Local override; warning
+    @(30.2260 mm, 58.4200 mm): Footprint RbT
+[net_conflict]: Pad net (TB) doesn't match net given by schematic (/TB)
+    Local override; warning
+    @(25.1460 mm, 58.4200 mm): PTH pad 1 [TB] of RbT
+[net_conflict]: Pad net (BW) doesn't match net given by schematic (/BW)
+    Local override; warning
+    @(35.3060 mm, 58.4200 mm): PTH pad 2 [BW] of RbT
+[footprint_symbol_mismatch]: TAF:AXIAL_P10.16 doesn't match footprint given by symbol (AXIAL_P10.16)
+    Local override; warning
+    @(261.8740 mm, 129.5400 mm): Footprint RdA
+[net_conflict]: Pad net (XA) doesn't match net given by schematic (/XA)
+    Local override; warning
+    @(256.7940 mm, 129.5400 mm): PTH pad 1 [XA] of RdA
+[net_conflict]: Pad net (GND) doesn't match net given by schematic (/GND)
+    Local override; warning
+    @(266.9540 mm, 129.5400 mm): PTH pad 2 [GND] of RdA
+[footprint_symbol_mismatch]: TAF:AXIAL_P10.16 doesn't match footprint given by symbol (AXIAL_P10.16)
+    Local override; warning
+    @(13.4620 mm, 153.4160 mm): Footprint RdB
+[net_conflict]: Pad net (XB) doesn't match net given by schematic (/XB)
+    Local override; warning
+    @(8.3820 mm, 153.4160 mm): PTH pad 1 [XB] of RdB
+[net_conflict]: Pad net (GND) doesn't match net given by schematic (/GND)
+    Local override; warning
+    @(18.5420 mm, 153.4160 mm): PTH pad 2 [GND] of RdB
+[footprint_symbol_mismatch]: TAF:AXIAL_P10.16 doesn't match footprint given by symbol (AXIAL_P10.16)
+    Local override; warning
+    @(63.5000 mm, 153.4160 mm): Footprint RfA
+[net_conflict]: Pad net (XA) doesn't match net given by schematic (/XA)
+    Local override; warning
+    @(58.4200 mm, 153.4160 mm): PTH pad 1 [XA] of RfA
+[net_conflict]: Pad net (GA) doesn't match net given by schematic (/GA)
+    Local override; warning
+    @(68.5800 mm, 153.4160 mm): PTH pad 2 [GA] of RfA
+[footprint_symbol_mismatch]: TAF:AXIAL_P10.16 doesn't match footprint given by symbol (AXIAL_P10.16)
+    Local override; warning
+    @(30.2260 mm, 92.4560 mm): Footprint Rfb
+[net_conflict]: Pad net (O26) doesn't match net given by schematic (/O26)
+    Local override; warning
+    @(25.1460 mm, 92.4560 mm): PTH pad 1 [O26] of Rfb
+[net_conflict]: Pad net (FB) doesn't match net given by schematic (/FB)
+    Local override; warning
+    @(35.3060 mm, 92.4560 mm): PTH pad 2 [FB] of Rfb
+[footprint_symbol_mismatch]: TAF:AXIAL_P10.16 doesn't match footprint given by symbol (AXIAL_P10.16)
+    Local override; warning
+    @(30.2260 mm, 153.4160 mm): Footprint Rfb2
+[net_conflict]: Pad net (XB) doesn't match net given by schematic (/XB)
+    Local override; warning
+    @(25.1460 mm, 153.4160 mm): PTH pad 1 [XB] of Rfb2
+[net_conflict]: Pad net (GB) doesn't match net given by schematic (/GB)
+    Local override; warning
+    @(35.3060 mm, 153.4160 mm): PTH pad 2 [GB] of Rfb2
+[footprint_symbol_mismatch]: TAF:AXIAL_P10.16 doesn't match footprint given by symbol (AXIAL_P10.16)
+    Local override; warning
+    @(29.9720 mm, 68.5800 mm): Footprint Rg1
+[net_conflict]: Pad net (G1) doesn't match net given by schematic (/G1)
+    Local override; warning
+    @(24.8920 mm, 68.5800 mm): PTH pad 1 [G1] of Rg1
+[net_conflict]: Pad net (GND) doesn't match net given by schematic (/GND)
+    Local override; warning
+    @(35.0520 mm, 68.5800 mm): PTH pad 2 [GND] of Rg1
+[footprint_symbol_mismatch]: TAF:AXIAL_P10.16 doesn't match footprint given by symbol (AXIAL_P10.16)
+    Local override; warning
+    @(96.5200 mm, 68.5800 mm): Footprint Rg2
+[net_conflict]: Pad net (G2) doesn't match net given by schematic (/G2)
+    Local override; warning
+    @(91.4400 mm, 68.5800 mm): PTH pad 1 [G2] of Rg2
+[net_conflict]: Pad net (GND) doesn't match net given by schematic (/GND)
+    Local override; warning
+    @(101.6000 mm, 68.5800 mm): PTH pad 2 [GND] of Rg2
+[footprint_symbol_mismatch]: TAF:AXIAL_P10.16 doesn't match footprint given by symbol (AXIAL_P10.16)
+    Local override; warning
+    @(198.1200 mm, 68.5800 mm): Footprint Rg3
+[net_conflict]: Pad net (G3) doesn't match net given by schematic (/G3)
+    Local override; warning
+    @(193.0400 mm, 68.5800 mm): PTH pad 1 [G3] of Rg3
+[net_conflict]: Pad net (REF1) doesn't match net given by schematic (/REF1)
+    Local override; warning
+    @(203.2000 mm, 68.5800 mm): PTH pad 2 [REF1] of Rg3
+[footprint_symbol_mismatch]: TAF:AXIAL_P10.16 doesn't match footprint given by symbol (AXIAL_P10.16)
+    Local override; warning
+    @(29.9720 mm, 102.6160 mm): Footprint Rg4
+[net_conflict]: Pad net (G4) doesn't match net given by schematic (/G4)
+    Local override; warning
+    @(24.8920 mm, 102.6160 mm): PTH pad 1 [G4] of Rg4
+[net_conflict]: Pad net (REF2) doesn't match net given by schematic (/REF2)
+    Local override; warning
+    @(35.0520 mm, 102.6160 mm): PTH pad 2 [REF2] of Rg4
+[footprint_symbol_mismatch]: TAF:AXIAL_P10.16 doesn't match footprint given by symbol (AXIAL_P10.16)
+    Local override; warning
+    @(46.9900 mm, 153.4160 mm): Footprint Rgb
+[net_conflict]: Pad net (GB) doesn't match net given by schematic (/GB)
+    Local override; warning
+    @(41.9100 mm, 153.4160 mm): PTH pad 1 [GB] of Rgb
+[net_conflict]: Pad net (GND) doesn't match net given by schematic (/GND)
+    Local override; warning
+    @(52.0700 mm, 153.4160 mm): PTH pad 2 [GND] of Rgb
+[footprint_symbol_mismatch]: TAF:AXIAL_P10.16 doesn't match footprint given by symbol (AXIAL_P10.16)
+    Local override; warning
+    @(143.7640 mm, 129.5400 mm): Footprint RgcBias
+[net_conflict]: Pad net (GC) doesn't match net given by schematic (/GC)
+    Local override; warning
+    @(138.6840 mm, 129.5400 mm): PTH pad 1 [GC] of RgcBias
+[net_conflict]: Pad net (GND) doesn't match net given by schematic (/GND)
+    Local override; warning
+    @(148.8440 mm, 129.5400 mm): PTH pad 2 [GND] of RgcBias
+[footprint_symbol_mismatch]: TAF:AXIAL_P10.16 doesn't match footprint given by symbol (AXIAL_P10.16)
+    Local override; warning
+    @(160.2740 mm, 129.5400 mm): Footprint RgcDiv
+[net_conflict]: Pad net (GC) doesn't match net given by schematic (/GC)
+    Local override; warning
+    @(155.1940 mm, 129.5400 mm): PTH pad 1 [GC] of RgcDiv
+[net_conflict]: Pad net (VNEG150) doesn't match net given by schematic (/VNEG150)
+    Local override; warning
+    @(165.3540 mm, 129.5400 mm): PTH pad 2 [VNEG150] of RgcDiv
+[footprint_symbol_mismatch]: TAF:AXIAL_P10.16 doesn't match footprint given by symbol (AXIAL_P10.16)
+    Local override; warning
+    @(29.9720 mm, 129.5400 mm): Footprint Rin1
+[net_conflict]: Pad net (PI) doesn't match net given by schematic (/PI)
+    Local override; warning
+    @(24.8920 mm, 129.5400 mm): PTH pad 1 [PI] of Rin1
+[net_conflict]: Pad net (GA) doesn't match net given by schematic (/GA)
+    Local override; warning
+    @(35.0520 mm, 129.5400 mm): PTH pad 2 [GA] of Rin1
+[footprint_symbol_mismatch]: TAF:AXIAL_P10.16 doesn't match footprint given by symbol (AXIAL_P10.16)
+    Local override; warning
+    @(63.5000 mm, 68.5800 mm): Footprint Rk1
+[net_conflict]: Pad net (K1) doesn't match net given by schematic (/K1)
+    Local override; warning
+    @(58.4200 mm, 68.5800 mm): PTH pad 1 [K1] of Rk1
+[net_conflict]: Pad net (GND) doesn't match net given by schematic (/GND)
+    Local override; warning
+    @(68.5800 mm, 68.5800 mm): PTH pad 2 [GND] of Rk1
+[footprint_symbol_mismatch]: TAF:AXIAL_P10.16 doesn't match footprint given by symbol (AXIAL_P10.16)
+    Local override; warning
+    @(129.7940 mm, 68.5800 mm): Footprint Rk2
+[net_conflict]: Pad net (K2) doesn't match net given by schematic (/K2)
+    Local override; warning
+    @(124.7140 mm, 68.5800 mm): PTH pad 1 [K2] of Rk2
+[net_conflict]: Pad net (GND) doesn't match net given by schematic (/GND)
+    Local override; warning
+    @(134.8740 mm, 68.5800 mm): PTH pad 2 [GND] of Rk2
+[footprint_symbol_mismatch]: TAF:AXIAL_P10.16 doesn't match footprint given by symbol (AXIAL_P10.16)
+    Local override; warning
+    @(214.8840 mm, 68.5800 mm): Footprint Rk3
+[net_conflict]: Pad net (K3) doesn't match net given by schematic (/K3)
+    Local override; warning
+    @(209.8040 mm, 68.5800 mm): PTH pad 1 [K3] of Rk3
+[net_conflict]: Pad net (GND) doesn't match net given by schematic (/GND)
+    Local override; warning
+    @(219.9640 mm, 68.5800 mm): PTH pad 2 [GND] of Rk3
+[footprint_symbol_mismatch]: TAF:AXIAL_P10.16 doesn't match footprint given by symbol (AXIAL_P10.16)
+    Local override; warning
+    @(200.6600 mm, 129.5400 mm): Footprint RkA
+[net_conflict]: Pad net (KA2) doesn't match net given by schematic (/KA2)
+    Local override; warning
+    @(195.5800 mm, 129.5400 mm): PTH pad 1 [KA2] of RkA
+[net_conflict]: Pad net (GND) doesn't match net given by schematic (/GND)
+    Local override; warning
+    @(205.7400 mm, 129.5400 mm): PTH pad 2 [GND] of RkA
+[footprint_symbol_mismatch]: TAF:AXIAL_P10.16 doesn't match footprint given by symbol (AXIAL_P10.16)
+    Local override; warning
+    @(217.1700 mm, 129.5400 mm): Footprint RkB
+[net_conflict]: Pad net (KB3) doesn't match net given by schematic (/KB3)
+    Local override; warning
+    @(212.0900 mm, 129.5400 mm): PTH pad 1 [KB3] of RkB
+[net_conflict]: Pad net (GND) doesn't match net given by schematic (/GND)
+    Local override; warning
+    @(222.2500 mm, 129.5400 mm): PTH pad 2 [GND] of RkB
+[footprint_symbol_mismatch]: TAF:AXIAL_P10.16 doesn't match footprint given by symbol (AXIAL_P10.16)
+    Local override; warning
+    @(103.6320 mm, 102.6160 mm): Footprint Rkc
+[net_conflict]: Pad net (KC) doesn't match net given by schematic (/KC)
+    Local override; warning
+    @(98.5520 mm, 102.6160 mm): PTH pad 1 [KC] of Rkc
+[net_conflict]: Pad net (GND) doesn't match net given by schematic (/GND)
+    Local override; warning
+    @(108.7120 mm, 102.6160 mm): PTH pad 2 [GND] of Rkc
+[footprint_symbol_mismatch]: TAF:AXIAL_P10.16 doesn't match footprint given by symbol (AXIAL_P10.16)
+    Local override; warning
+    @(127.0000 mm, 129.5400 mm): Footprint Rkcc
+[net_conflict]: Pad net (KC2) doesn't match net given by schematic (/KC2)
+    Local override; warning
+    @(121.9200 mm, 129.5400 mm): PTH pad 1 [KC2] of Rkcc
+[net_conflict]: Pad net (VNEG150) doesn't match net given by schematic (/VNEG150)
+    Local override; warning
+    @(132.0800 mm, 129.5400 mm): PTH pad 2 [VNEG150] of Rkcc
+[footprint_symbol_mismatch]: TAF:AXIAL_P10.16 doesn't match footprint given by symbol (AXIAL_P10.16)
+    Local override; warning
+    @(13.4620 mm, 92.4560 mm): Footprint Rleak
+[net_conflict]: Pad net (O26) doesn't match net given by schematic (/O26)
+    Local override; warning
+    @(8.3820 mm, 92.4560 mm): PTH pad 1 [O26] of Rleak
+[net_conflict]: Pad net (GND) doesn't match net given by schematic (/GND)
+    Local override; warning
+    @(18.5420 mm, 92.4560 mm): PTH pad 2 [GND] of Rleak
+[footprint_symbol_mismatch]: TAF:AXIAL_P10.16 doesn't match footprint given by symbol (AXIAL_P10.16)
+    Local override; warning
+    @(46.7360 mm, 68.5800 mm): Footprint Rp1
+[net_conflict]: Pad net (HV250) doesn't match net given by schematic (/HV250)
+    Local override; warning
+    @(41.6560 mm, 68.5800 mm): PTH pad 1 [HV250] of Rp1
+[net_conflict]: Pad net (P1) doesn't match net given by schematic (/P1)
+    Local override; warning
+    @(51.8160 mm, 68.5800 mm): PTH pad 2 [P1] of Rp1
+[footprint_symbol_mismatch]: TAF:AXIAL_P10.16 doesn't match footprint given by symbol (AXIAL_P10.16)
+    Local override; warning
+    @(113.2840 mm, 68.5800 mm): Footprint Rp2
+[net_conflict]: Pad net (HV250) doesn't match net given by schematic (/HV250)
+    Local override; warning
+    @(108.2040 mm, 68.5800 mm): PTH pad 1 [HV250] of Rp2
+[net_conflict]: Pad net (P2) doesn't match net given by schematic (/P2)
+    Local override; warning
+    @(118.3640 mm, 68.5800 mm): PTH pad 2 [P2] of Rp2
+[footprint_symbol_mismatch]: TAF:AXIAL_P10.16 doesn't match footprint given by symbol (AXIAL_P10.16)
+    Local override; warning
+    @(46.7360 mm, 129.5400 mm): Footprint RpA
+[net_conflict]: Pad net (HV180) doesn't match net given by schematic (/HV180)
+    Local override; warning
+    @(41.6560 mm, 129.5400 mm): PTH pad 1 [HV180] of RpA
+[net_conflict]: Pad net (PA) doesn't match net given by schematic (/PA)
+    Local override; warning
+    @(51.8160 mm, 129.5400 mm): PTH pad 2 [PA] of RpA
+[footprint_symbol_mismatch]: TAF:AXIAL_P10.16 doesn't match footprint given by symbol (AXIAL_P10.16)
+    Local override; warning
+    @(63.5000 mm, 129.5400 mm): Footprint RpB
+[net_conflict]: Pad net (HV180) doesn't match net given by schematic (/HV180)
+    Local override; warning
+    @(58.4200 mm, 129.5400 mm): PTH pad 1 [HV180] of RpB
+[net_conflict]: Pad net (PB) doesn't match net given by schematic (/PB)
+    Local override; warning
+    @(68.5800 mm, 129.5400 mm): PTH pad 2 [PB] of RpB
+[footprint_symbol_mismatch]: TAF:AXIAL_P10.16 doesn't match footprint given by symbol (AXIAL_P10.16)
+    Local override; warning
+    @(13.4620 mm, 58.4200 mm): Footprint Rt1
+[net_conflict]: Pad net (TI) doesn't match net given by schematic (/TI)
+    Local override; warning
+    @(8.3820 mm, 58.4200 mm): PTH pad 1 [TI] of Rt1
+[net_conflict]: Pad net (TB) doesn't match net given by schematic (/TB)
+    Local override; warning
+    @(18.5420 mm, 58.4200 mm): PTH pad 2 [TB] of Rt1
+[footprint_symbol_mismatch]: TAF:AXIAL_P10.16 doesn't match footprint given by symbol (AXIAL_P10.16)
+    Local override; warning
+    @(91.4400 mm, 58.4200 mm): Footprint Rt3
+[net_conflict]: Pad net (BB) doesn't match net given by schematic (/BB)
+    Local override; warning
+    @(86.3600 mm, 58.4200 mm): PTH pad 1 [BB] of Rt3
+[net_conflict]: Pad net (GND) doesn't match net given by schematic (/GND)
+    Local override; warning
+    @(96.5200 mm, 58.4200 mm): PTH pad 2 [GND] of Rt3
+[footprint_symbol_mismatch]: TAF:AXIAL_P10.16 doesn't match footprint given by symbol (AXIAL_P10.16)
+    Local override; warning
+    @(108.2040 mm, 58.4200 mm): Footprint Rt4
+[net_conflict]: Pad net (BW) doesn't match net given by schematic (/BW)
+    Local override; warning
+    @(103.1240 mm, 58.4200 mm): PTH pad 1 [BW] of Rt4
+[net_conflict]: Pad net (TO) doesn't match net given by schematic (/TO)
+    Local override; warning
+    @(113.2840 mm, 58.4200 mm): PTH pad 2 [TO] of Rt4
+[footprint_symbol_mismatch]: TAF:AXIAL_P10.16 doesn't match footprint given by symbol (AXIAL_P10.16)
+    Local override; warning
+    @(124.9680 mm, 58.4200 mm): Footprint Rt5
+[net_conflict]: Pad net (TO) doesn't match net given by schematic (/TO)
+    Local override; warning
+    @(119.8880 mm, 58.4200 mm): PTH pad 1 [TO] of Rt5
+[net_conflict]: Pad net (GND) doesn't match net given by schematic (/GND)
+    Local override; warning
+    @(130.0480 mm, 58.4200 mm): PTH pad 2 [GND] of Rt5
+[footprint_symbol_mismatch]: TAF:AXIAL_P10.16 doesn't match footprint given by symbol (AXIAL_P10.16)
+    Local override; warning
+    @(172.2120 mm, 58.4200 mm): Footprint RtB
+[net_conflict]: Pad net (TO) doesn't match net given by schematic (/TO)
+    Local override; warning
+    @(167.1320 mm, 58.4200 mm): PTH pad 1 [TO] of RtB
+[net_conflict]: Pad net (TL) doesn't match net given by schematic (/TL)
+    Local override; warning
+    @(177.2920 mm, 58.4200 mm): PTH pad 2 [TL] of RtB
+[footprint_symbol_mismatch]: TAF:AXIAL_P10.16 doesn't match footprint given by symbol (AXIAL_P10.16)
+    Local override; warning
+    @(60.9600 mm, 21.5900 mm): Footprint Rterm
+[net_conflict]: Pad net (VG) doesn't match net given by schematic (/VG)
+    Local override; warning
+    @(55.8800 mm, 21.5900 mm): PTH pad 1 [VG] of Rterm
+[net_conflict]: Pad net (REF1) doesn't match net given by schematic (/REF1)
+    Local override; warning
+    @(66.0400 mm, 21.5900 mm): PTH pad 2 [REF1] of Rterm
+[footprint_symbol_mismatch]: TAF:AXIAL_P10.16 doesn't match footprint given by symbol (AXIAL_P10.16)
+    Local override; warning
+    @(155.4480 mm, 58.4200 mm): Footprint RtT
+[net_conflict]: Pad net (TT) doesn't match net given by schematic (/TT)
+    Local override; warning
+    @(150.3680 mm, 58.4200 mm): PTH pad 1 [TT] of RtT
+[net_conflict]: Pad net (TO) doesn't match net given by schematic (/TO)
+    Local override; warning
+    @(160.5280 mm, 58.4200 mm): PTH pad 2 [TO] of RtT
+[footprint_symbol_mismatch]: TAF:AXIAL_P10.16 doesn't match footprint given by symbol (AXIAL_P10.16)
+    Local override; warning
+    @(44.1960 mm, 21.5900 mm): Footprint Rvol
+[net_conflict]: Pad net (LIN) doesn't match net given by schematic (/LIN)
+    Local override; warning
+    @(39.1160 mm, 21.5900 mm): PTH pad 1 [LIN] of Rvol
+[net_conflict]: Pad net (VG) doesn't match net given by schematic (/VG)
+    Local override; warning
+    @(49.2760 mm, 21.5900 mm): PTH pad 2 [VG] of Rvol
+[footprint_symbol_mismatch]: TAF:NOVAL9 doesn't match footprint given by symbol (NOVAL9)
+    Local override; warning
+    @(17.0180 mm, 39.8780 mm): Footprint V1
+[net_conflict]: Pad missing net given by schematic (unconnected-(V1-A2-Pad1))
+    Local override; warning
+    @(12.2080 mm, 36.3840 mm): PTH pad 1 [<no net>] of V1
+[net_conflict]: Pad missing net given by schematic (unconnected-(V1-G2-Pad2))
+    Local override; warning
+    @(11.0730 mm, 39.8780 mm): PTH pad 2 [<no net>] of V1
+[net_conflict]: Pad missing net given by schematic (unconnected-(V1-K2-Pad3))
+    Local override; warning
+    @(12.2080 mm, 43.3720 mm): PTH pad 3 [<no net>] of V1
+[net_conflict]: Pad net (HEAT_A) doesn't match net given by schematic (/HEAT_A)
+    Local override; warning
+    @(15.1810 mm, 45.5320 mm): PTH pad 4 [HEAT_A] of V1
+[net_conflict]: Pad net (HEAT_A) doesn't match net given by schematic (/HEAT_A)
+    Local override; warning
+    @(18.8550 mm, 45.5320 mm): PTH pad 5 [HEAT_A] of V1
+[net_conflict]: Pad net (HV180) doesn't match net given by schematic (/HV180)
+    Local override; warning
+    @(21.8280 mm, 43.3720 mm): PTH pad 6 [HV180] of V1
+[net_conflict]: Pad net (VG) doesn't match net given by schematic (/VG)
+    Local override; warning
+    @(22.9630 mm, 39.8780 mm): PTH pad 7 [VG] of V1
+[net_conflict]: Pad net (KB) doesn't match net given by schematic (/KB)
+    Local override; warning
+    @(21.8280 mm, 36.3840 mm): PTH pad 8 [KB] of V1
+[net_conflict]: Pad net (HEAT_B) doesn't match net given by schematic (/HEAT_B)
+    Local override; warning
+    @(18.8550 mm, 34.2240 mm): PTH pad 9 [HEAT_B] of V1
+[footprint_symbol_mismatch]: TAF:NOVAL9 doesn't match footprint given by symbol (NOVAL9)
+    Local override; warning
+    @(161.5440 mm, 76.9620 mm): Footprint V2
+[net_conflict]: Pad net (P2) doesn't match net given by schematic (/P2)
+    Local override; warning
+    @(156.7340 mm, 73.4680 mm): PTH pad 1 [P2] of V2
+[net_conflict]: Pad net (G2) doesn't match net given by schematic (/G2)
+    Local override; warning
+    @(155.5990 mm, 76.9620 mm): PTH pad 2 [G2] of V2
+[net_conflict]: Pad net (K2) doesn't match net given by schematic (/K2)
+    Local override; warning
+    @(156.7340 mm, 80.4560 mm): PTH pad 3 [K2] of V2
+[net_conflict]: Pad net (HEAT_A) doesn't match net given by schematic (/HEAT_A)
+    Local override; warning
+    @(159.7070 mm, 82.6160 mm): PTH pad 4 [HEAT_A] of V2
+[net_conflict]: Pad net (HEAT_A) doesn't match net given by schematic (/HEAT_A)
+    Local override; warning
+    @(163.3810 mm, 82.6160 mm): PTH pad 5 [HEAT_A] of V2
+[net_conflict]: Pad net (P1) doesn't match net given by schematic (/P1)
+    Local override; warning
+    @(166.3540 mm, 80.4560 mm): PTH pad 6 [P1] of V2
+[net_conflict]: Pad net (G1) doesn't match net given by schematic (/G1)
+    Local override; warning
+    @(167.4890 mm, 76.9620 mm): PTH pad 7 [G1] of V2
+[net_conflict]: Pad net (K1) doesn't match net given by schematic (/K1)
+    Local override; warning
+    @(166.3540 mm, 73.4680 mm): PTH pad 8 [K1] of V2
+[net_conflict]: Pad net (HEAT_B) doesn't match net given by schematic (/HEAT_B)
+    Local override; warning
+    @(163.3810 mm, 71.3080 mm): PTH pad 9 [HEAT_B] of V2
+[footprint_symbol_mismatch]: TAF:NOVAL9 doesn't match footprint given by symbol (NOVAL9)
+    Local override; warning
+    @(234.9500 mm, 76.9620 mm): Footprint V3
+[net_conflict]: Pad missing net given by schematic (unconnected-(V3-A2-Pad1))
+    Local override; warning
+    @(230.1400 mm, 73.4680 mm): PTH pad 1 [<no net>] of V3
+[net_conflict]: Pad missing net given by schematic (unconnected-(V3-G2-Pad2))
+    Local override; warning
+    @(229.0050 mm, 76.9620 mm): PTH pad 2 [<no net>] of V3
+[net_conflict]: Pad missing net given by schematic (unconnected-(V3-K2-Pad3))
+    Local override; warning
+    @(230.1400 mm, 80.4560 mm): PTH pad 3 [<no net>] of V3
+[net_conflict]: Pad net (HEAT_A) doesn't match net given by schematic (/HEAT_A)
+    Local override; warning
+    @(233.1130 mm, 82.6160 mm): PTH pad 4 [HEAT_A] of V3
+[net_conflict]: Pad net (HEAT_A) doesn't match net given by schematic (/HEAT_A)
+    Local override; warning
+    @(236.7870 mm, 82.6160 mm): PTH pad 5 [HEAT_A] of V3
+[net_conflict]: Pad net (HV250) doesn't match net given by schematic (/HV250)
+    Local override; warning
+    @(239.7600 mm, 80.4560 mm): PTH pad 6 [HV250] of V3
+[net_conflict]: Pad net (G3) doesn't match net given by schematic (/G3)
+    Local override; warning
+    @(240.8950 mm, 76.9620 mm): PTH pad 7 [G3] of V3
+[net_conflict]: Pad net (K3) doesn't match net given by schematic (/K3)
+    Local override; warning
+    @(239.7600 mm, 73.4680 mm): PTH pad 8 [K3] of V3
+[net_conflict]: Pad net (HEAT_B) doesn't match net given by schematic (/HEAT_B)
+    Local override; warning
+    @(236.7870 mm, 71.3080 mm): PTH pad 9 [HEAT_B] of V3
+[footprint_symbol_mismatch]: TAF:NOVAL9 doesn't match footprint given by symbol (NOVAL9)
+    Local override; warning
+    @(50.0380 mm, 110.9980 mm): Footprint V4
+[net_conflict]: Pad net (HV250) doesn't match net given by schematic (/HV250)
+    Local override; warning
+    @(45.2280 mm, 107.5040 mm): PTH pad 1 [HV250] of V4
+[net_conflict]: Pad net (G4) doesn't match net given by schematic (/G4)
+    Local override; warning
+    @(44.0930 mm, 110.9980 mm): PTH pad 2 [G4] of V4
+[net_conflict]: Pad net (KB2) doesn't match net given by schematic (/KB2)
+    Local override; warning
+    @(45.2280 mm, 114.4920 mm): PTH pad 3 [KB2] of V4
+[net_conflict]: Pad net (HEAT_A) doesn't match net given by schematic (/HEAT_A)
+    Local override; warning
+    @(48.2010 mm, 116.6520 mm): PTH pad 4 [HEAT_A] of V4
+[net_conflict]: Pad net (HEAT_A) doesn't match net given by schematic (/HEAT_A)
+    Local override; warning
+    @(51.8750 mm, 116.6520 mm): PTH pad 5 [HEAT_A] of V4
+[net_conflict]: Pad net (HV250) doesn't match net given by schematic (/HV250)
+    Local override; warning
+    @(54.8480 mm, 114.4920 mm): PTH pad 6 [HV250] of V4
+[net_conflict]: Pad net (G4) doesn't match net given by schematic (/G4)
+    Local override; warning
+    @(55.9830 mm, 110.9980 mm): PTH pad 7 [G4] of V4
+[net_conflict]: Pad net (KA) doesn't match net given by schematic (/KA)
+    Local override; warning
+    @(54.8480 mm, 107.5040 mm): PTH pad 8 [KA] of V4
+[net_conflict]: Pad net (HEAT_B) doesn't match net given by schematic (/HEAT_B)
+    Local override; warning
+    @(51.8750 mm, 105.3440 mm): PTH pad 9 [HEAT_B] of V4
+[footprint_symbol_mismatch]: TAF:NOVAL9 doesn't match footprint given by symbol (NOVAL9)
+    Local override; warning
+    @(83.5660 mm, 137.9220 mm): Footprint V5
+[net_conflict]: Pad net (PB) doesn't match net given by schematic (/PB)
+    Local override; warning
+    @(78.7560 mm, 134.4280 mm): PTH pad 1 [PB] of V5
+[net_conflict]: Pad net (GB) doesn't match net given by schematic (/GB)
+    Local override; warning
+    @(77.6210 mm, 137.9220 mm): PTH pad 2 [GB] of V5
+[net_conflict]: Pad net (KT) doesn't match net given by schematic (/KT)
+    Local override; warning
+    @(78.7560 mm, 141.4160 mm): PTH pad 3 [KT] of V5
+[net_conflict]: Pad net (HEAT_A) doesn't match net given by schematic (/HEAT_A)
+    Local override; warning
+    @(81.7290 mm, 143.5760 mm): PTH pad 4 [HEAT_A] of V5
+[net_conflict]: Pad net (HEAT_A) doesn't match net given by schematic (/HEAT_A)
+    Local override; warning
+    @(85.4030 mm, 143.5760 mm): PTH pad 5 [HEAT_A] of V5
+[net_conflict]: Pad net (PA) doesn't match net given by schematic (/PA)
+    Local override; warning
+    @(88.3760 mm, 141.4160 mm): PTH pad 6 [PA] of V5
+[net_conflict]: Pad net (GA) doesn't match net given by schematic (/GA)
+    Local override; warning
+    @(89.5110 mm, 137.9220 mm): PTH pad 7 [GA] of V5
+[net_conflict]: Pad net (KT) doesn't match net given by schematic (/KT)
+    Local override; warning
+    @(88.3760 mm, 134.4280 mm): PTH pad 8 [KT] of V5
+[net_conflict]: Pad net (HEAT_B) doesn't match net given by schematic (/HEAT_B)
+    Local override; warning
+    @(85.4030 mm, 132.2680 mm): PTH pad 9 [HEAT_B] of V5
+[footprint_symbol_mismatch]: TAF:NOVAL9 doesn't match footprint given by symbol (NOVAL9)
+    Local override; warning
+    @(106.9340 mm, 137.9220 mm): Footprint V6
+[net_conflict]: Pad missing net given by schematic (unconnected-(V6-A2-Pad1))
+    Local override; warning
+    @(102.1240 mm, 134.4280 mm): PTH pad 1 [<no net>] of V6
+[net_conflict]: Pad missing net given by schematic (unconnected-(V6-G2-Pad2))
+    Local override; warning
+    @(100.9890 mm, 137.9220 mm): PTH pad 2 [<no net>] of V6
+[net_conflict]: Pad missing net given by schematic (unconnected-(V6-K2-Pad3))
+    Local override; warning
+    @(102.1240 mm, 141.4160 mm): PTH pad 3 [<no net>] of V6
+[net_conflict]: Pad net (HEAT_A) doesn't match net given by schematic (/HEAT_A)
+    Local override; warning
+    @(105.0970 mm, 143.5760 mm): PTH pad 4 [HEAT_A] of V6
+[net_conflict]: Pad net (HEAT_A) doesn't match net given by schematic (/HEAT_A)
+    Local override; warning
+    @(108.7710 mm, 143.5760 mm): PTH pad 5 [HEAT_A] of V6
+[net_conflict]: Pad net (KT) doesn't match net given by schematic (/KT)
+    Local override; warning
+    @(111.7440 mm, 141.4160 mm): PTH pad 6 [KT] of V6
+[net_conflict]: Pad net (GC) doesn't match net given by schematic (/GC)
+    Local override; warning
+    @(112.8790 mm, 137.9220 mm): PTH pad 7 [GC] of V6
+[net_conflict]: Pad net (KC2) doesn't match net given by schematic (/KC2)
+    Local override; warning
+    @(111.7440 mm, 134.4280 mm): PTH pad 8 [KC2] of V6
+[net_conflict]: Pad net (HEAT_B) doesn't match net given by schematic (/HEAT_B)
+    Local override; warning
+    @(108.7710 mm, 132.2680 mm): PTH pad 9 [HEAT_B] of V6
+[footprint_symbol_mismatch]: TAF:NOVAL9 doesn't match footprint given by symbol (NOVAL9)
+    Local override; warning
+    @(180.3400 mm, 137.9220 mm): Footprint V7
+[net_conflict]: Pad net (HV180) doesn't match net given by schematic (/HV180)
+    Local override; warning
+    @(175.5300 mm, 134.4280 mm): PTH pad 1 [HV180] of V7
+[net_conflict]: Pad net (PB) doesn't match net given by schematic (/PB)
+    Local override; warning
+    @(174.3950 mm, 137.9220 mm): PTH pad 2 [PB] of V7
+[net_conflict]: Pad net (KB3) doesn't match net given by schematic (/KB3)
+    Local override; warning
+    @(175.5300 mm, 141.4160 mm): PTH pad 3 [KB3] of V7
+[net_conflict]: Pad net (HEAT_A) doesn't match net given by schematic (/HEAT_A)
+    Local override; warning
+    @(178.5030 mm, 143.5760 mm): PTH pad 4 [HEAT_A] of V7
+[net_conflict]: Pad net (HEAT_A) doesn't match net given by schematic (/HEAT_A)
+    Local override; warning
+    @(182.1770 mm, 143.5760 mm): PTH pad 5 [HEAT_A] of V7
+[net_conflict]: Pad net (HV180) doesn't match net given by schematic (/HV180)
+    Local override; warning
+    @(185.1500 mm, 141.4160 mm): PTH pad 6 [HV180] of V7
+[net_conflict]: Pad net (PA) doesn't match net given by schematic (/PA)
+    Local override; warning
+    @(186.2850 mm, 137.9220 mm): PTH pad 7 [PA] of V7
+[net_conflict]: Pad net (KA2) doesn't match net given by schematic (/KA2)
+    Local override; warning
+    @(185.1500 mm, 134.4280 mm): PTH pad 8 [KA2] of V7
+[net_conflict]: Pad net (HEAT_B) doesn't match net given by schematic (/HEAT_B)
+    Local override; warning
+    @(182.1770 mm, 132.2680 mm): PTH pad 9 [HEAT_B] of V7
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(37.0840 mm, 31.4960 mm): Footprint Rkb
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **

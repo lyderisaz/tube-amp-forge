@@ -72,3 +72,22 @@ The affected phono source levels in Section 3 used the superseded 47 kΩ externa
 | Quintet Red | 1:32 | 40 Ω | 7.8854 | 13.09 |
 
 These rows were recalculated with the corrected input network and 4096/8192-phase full-chain model. All other Section 3 source rows are unchanged. The D-026 nonlinear cascade was not rerun at these corrected levels; attenuation remains a scalar comparison to the prior 5 V RCA characterization reference, not a new overload pass.
+
+## 7. Reference re-derivation — 2026-12-05
+
+The 1.746541 V reference above is superseded. Re-running `analysis/line_stage/g3_d026_ecc99_nonlinear_cascade.py` gives **1.676977 V RMS** source for the 5.000 V RCA point (same 0.395661 V D-026 grid; chain 0.5 × 0.959813 × 0.491631). The earlier gain model is not reproducible. The lower reference is adopted because it requires more attenuation. Corrected phono levels (Section 6) are used; this table supersedes Section 3.
+
+| Cartridge | Ratio | Load | Phono 5× (V RMS) | Min. attenuation to 1.676977 V (dB) |
+|---|---:|---:|---:|---:|
+| DL-103 | 1:16 | 100 Ω | 1.9951 | 1.51 |
+| DL-103 | 1:16 | 500 Ω | 2.6029 | 3.82 |
+| DL-103 | 1:32 | 100 Ω | 4.0326 | 7.62 |
+| DL-103 | 1:32 | 500 Ω | 5.2503 | 9.91 |
+| Quintet Red | 1:16 | 40 Ω | 3.7624 | 7.02 |
+| Quintet Red | 1:16 | 100 Ω | 4.3080 | 8.20 |
+| Quintet Red | 1:16 | 500 Ω | 4.6182 | 8.80 |
+| Quintet Red | 1:32 | 40 Ω | 7.8854 | 13.45 |
+| Quintet Red | 1:32 | 100 Ω | 8.7495 | 14.35 |
+| Quintet Red | 1:32 | 500 Ω | 9.2737 | 14.85 |
+
+The worst case (Quintet Red 1:32 / 500 Ω) needs at least 14.85 dB, within the candidate 0–63.5 dB range. All limitations of Section 5 still apply.

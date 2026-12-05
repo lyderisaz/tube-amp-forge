@@ -41,7 +41,7 @@ def main():
                         d026_grid_rms * sqrt(2.0), SAMPLES
                     )
                     harmonics = line.harmonic_rms(waveform, 10)
-                    thd = line.thd_percent(harmonics)
+                    thd, _ = cascade.thd_percent(waveform)
                     output_rms = float(np.sqrt(np.mean(waveform**2)))
                     status = "SOLVED"
                     print(f"{cartridge}, 1:{ratio}, {target}, "
@@ -59,7 +59,7 @@ def main():
                 source_rms * H_SOURCE_TO_D026_GRID * sqrt(2.0), SAMPLES
             )
             harmonics = line.harmonic_rms(waveform, 10)
-            thd = line.thd_percent(harmonics)
+            thd, _ = cascade.thd_percent(waveform)
             output_rms = float(np.sqrt(np.mean(waveform**2)))
             print(f"{source_rms:.3f} V RMS source: SOLVED, "
                   f"D-026 output={output_rms:.6f} V RMS, THD={thd:.6f}%")

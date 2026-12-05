@@ -49,8 +49,18 @@ This narrow numerical transition is a solver/model-domain boundary for the state
 
 ## 6. Upstream input-network correction — 2026-12-02
 
-The LL1941 1:16 / 100 Ω DL-103 phono source used in Section 3 (1.9801 V RMS) is superseded by the corrected 49.3 kΩ connector-resistor model: the recalculated 5× phono source is 1.9951 V RMS, corresponding to 0.4520 V RMS at the D-026 grid using the same 0.226539772 V/V small-signal interface gain. The former 1:16/100 Ω source-level solver result must not be quoted as a rerun at the corrected level. The corrected level remains below the previously observed 5.286 V RMS external-source solver-feasibility boundary, but a fresh phase-solver run at 1.9951 V RMS has not been performed in this correction.
+The LL1941 1:16 / 100 Ω DL-103 phono source used in Section 3 (1.9801 V RMS) is superseded by the corrected 49.3 kΩ connector-resistor model: the recalculated 5× phono source is 1.9951 V RMS, corresponding to 0.4520 V RMS at the D-026 grid using the same 0.226539772 V/V small-signal interface gain. The former 1:16/100 Ω source-level solver result must not be quoted as a rerun at the corrected level. The corrected level remains below the previously observed 5.286 V RMS external-source solver-feasibility boundary, but the fresh phase-solver run at 1.9951 V RMS was performed on 2026-12-05 and solves (Section 7).
 
 The 1:16 Quintet Red / 40 Ω and 100 Ω and 1:32 Quintet Red / 40 Ω phono source levels also changed slightly. Their previous D-026 solver findings are superseded for those exact cases until rerun. The 1:32 Quintet Red / 100 Ω and 500 Ω and the 1:16 / 500 Ω cases retain their prior upstream source levels.
 
 This is an upstream model correction, not evidence of physical overload or safety. No D-026 re-simulation, SPICE run or hardware test is claimed.
+
+## 7. Reproduction check — 2026-12-05
+
+Script: `analysis/phono/phono_to_line_d026_feasibility_screen.py` (gain anchored to the reference pair above: 0.395661 / 1.746541 = 0.226539772 V/V).
+
+- Reproduced: 5.286 V RMS source solves (D-026 output 16.234287 V RMS, H2–H10 THD 0.042739 %); 5.287 V RMS fails (`gtol`, first cathode variable at its 0.1 V bound).
+- Reproduced: Quintet Red 1:32 / 500 Ω grid drive 2.1009 V RMS at 9.2737 V RMS source; phase solve fails for that case.
+- Corrected-level run, DL-103 1:16 / 100 Ω (1.995149 V RMS source): 0.451981 V RMS grid, 6.128895 V RMS output, 0.014485 % THD, solved.
+- Open model gap: the code chain (pad 0.5 × E88 buffer 0.959813 × line-grid gain 0.491631 = 0.235937 V/V) is ~4.2 % above the documented reference ratio. The reference value is retained for traceability; reconciling the cascade reference against the code chain remains open.
+- Solver boundary remains a numerical-domain boundary, not a validated limit.

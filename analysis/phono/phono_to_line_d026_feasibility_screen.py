@@ -18,7 +18,10 @@ from mm_full_chain_1khz_screen import evaluate, PHASE_COUNTS
 
 SAMPLES = 512
 line = cascade.line
-H_SOURCE_TO_D026_GRID = cascade.source_to_line_grid_gain()
+# Source -> D-026 grid: documented reference pair from
+# docs/G1_G4_D026_ECC99_NONLINEAR_CASCADE_REV0_1.md (0.395661 V grid / 1.746541 V source).
+# The code chain (pad*buffer*grid_gain = 0.235937) differs by ~4%; see feasibility doc section 7.
+H_SOURCE_TO_D026_GRID = 0.395661 / 1.746541
 
 
 def main():

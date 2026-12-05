@@ -2,7 +2,7 @@
 <export version="E">
   <design>
     <source>/home/runner/work/tube-amp-forge/tube-amp-forge/hardware/line_channel/line_channel.kicad_sch</source>
-    <date>2026-12-05T01:29:15</date>
+    <date>2026-12-05T01:31:57</date>
     <tool>Eeschema 10.0.8-10.0.8~ubuntu24.04.1</tool>
     <sheet number="1" name="/" tstamps="/">
       <title_block>
@@ -26,9 +26,9 @@
   <components>
     <comp ref="Cb">
       <value>22u</value>
-      <footprint>CAP_P7.5</footprint>
+      <footprint>TAF:CAP_P7.5</footprint>
       <fields>
-        <field name="Footprint">CAP_P7.5</field>
+        <field name="Footprint">TAF:CAP_P7.5</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
@@ -48,9 +48,9 @@
     </comp>
     <comp ref="Cc1">
       <value>0.47u</value>
-      <footprint>CAP_P10</footprint>
+      <footprint>TAF:CAP_P10</footprint>
       <fields>
-        <field name="Footprint">CAP_P10</field>
+        <field name="Footprint">TAF:CAP_P10</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
@@ -70,9 +70,9 @@
     </comp>
     <comp ref="Cc2">
       <value>0.47u</value>
-      <footprint>CAP_P10</footprint>
+      <footprint>TAF:CAP_P10</footprint>
       <fields>
-        <field name="Footprint">CAP_P10</field>
+        <field name="Footprint">TAF:CAP_P10</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
@@ -92,9 +92,9 @@
     </comp>
     <comp ref="Cc3">
       <value>1u</value>
-      <footprint>CAP_P10</footprint>
+      <footprint>TAF:CAP_P10</footprint>
       <fields>
-        <field name="Footprint">CAP_P10</field>
+        <field name="Footprint">TAF:CAP_P10</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
@@ -114,9 +114,9 @@
     </comp>
     <comp ref="Ccomp">
       <value>5p</value>
-      <footprint>CAP_P5.08</footprint>
+      <footprint>TAF:CAP_P5.08</footprint>
       <fields>
-        <field name="Footprint">CAP_P5.08</field>
+        <field name="Footprint">TAF:CAP_P5.08</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
@@ -136,9 +136,9 @@
     </comp>
     <comp ref="Cfb">
       <value>22u</value>
-      <footprint>CAP_P7.5</footprint>
+      <footprint>TAF:CAP_P7.5</footprint>
       <fields>
-        <field name="Footprint">CAP_P7.5</field>
+        <field name="Footprint">TAF:CAP_P7.5</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
@@ -158,9 +158,9 @@
     </comp>
     <comp ref="Cin">
       <value>0.47u</value>
-      <footprint>CAP_P10</footprint>
+      <footprint>TAF:CAP_P10</footprint>
       <fields>
-        <field name="Footprint">CAP_P10</field>
+        <field name="Footprint">TAF:CAP_P10</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
@@ -180,9 +180,9 @@
     </comp>
     <comp ref="Cin0">
       <value>2.2u</value>
-      <footprint>CAP_P7.5</footprint>
+      <footprint>TAF:CAP_P7.5</footprint>
       <fields>
-        <field name="Footprint">CAP_P7.5</field>
+        <field name="Footprint">TAF:CAP_P7.5</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
@@ -202,9 +202,9 @@
     </comp>
     <comp ref="CoA">
       <value>470u</value>
-      <footprint>CAP_P7.5</footprint>
+      <footprint>TAF:CAP_P7.5</footprint>
       <fields>
-        <field name="Footprint">CAP_P7.5</field>
+        <field name="Footprint">TAF:CAP_P7.5</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
@@ -224,9 +224,9 @@
     </comp>
     <comp ref="CoB">
       <value>470u</value>
-      <footprint>CAP_P7.5</footprint>
+      <footprint>TAF:CAP_P7.5</footprint>
       <fields>
-        <field name="Footprint">CAP_P7.5</field>
+        <field name="Footprint">TAF:CAP_P7.5</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
@@ -246,9 +246,9 @@
     </comp>
     <comp ref="Cout">
       <value>220u</value>
-      <footprint>CAP_P7.5</footprint>
+      <footprint>TAF:CAP_P7.5</footprint>
       <fields>
-        <field name="Footprint">CAP_P7.5</field>
+        <field name="Footprint">TAF:CAP_P7.5</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
@@ -268,9 +268,9 @@
     </comp>
     <comp ref="Cout3">
       <value>220u</value>
-      <footprint>CAP_P7.5</footprint>
+      <footprint>TAF:CAP_P7.5</footprint>
       <fields>
-        <field name="Footprint">CAP_P7.5</field>
+        <field name="Footprint">TAF:CAP_P7.5</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
@@ -290,9 +290,9 @@
     </comp>
     <comp ref="Ct1">
       <value>51n</value>
-      <footprint>CAP_P7.5</footprint>
+      <footprint>TAF:CAP_P7.5</footprint>
       <fields>
-        <field name="Footprint">CAP_P7.5</field>
+        <field name="Footprint">TAF:CAP_P7.5</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
@@ -312,9 +312,9 @@
     </comp>
     <comp ref="Ct2">
       <value>51n</value>
-      <footprint>CAP_P7.5</footprint>
+      <footprint>TAF:CAP_P7.5</footprint>
       <fields>
-        <field name="Footprint">CAP_P7.5</field>
+        <field name="Footprint">TAF:CAP_P7.5</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
@@ -334,9 +334,9 @@
     </comp>
     <comp ref="Ct3">
       <value>2n</value>
-      <footprint>CAP_P7.5</footprint>
+      <footprint>TAF:CAP_P7.5</footprint>
       <fields>
-        <field name="Footprint">CAP_P7.5</field>
+        <field name="Footprint">TAF:CAP_P7.5</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
@@ -356,9 +356,9 @@
     </comp>
     <comp ref="Ct4">
       <value>2n</value>
-      <footprint>CAP_P7.5</footprint>
+      <footprint>TAF:CAP_P7.5</footprint>
       <fields>
-        <field name="Footprint">CAP_P7.5</field>
+        <field name="Footprint">TAF:CAP_P7.5</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
@@ -378,9 +378,9 @@
     </comp>
     <comp ref="Cx">
       <value>4.7u</value>
-      <footprint>CAP_P10</footprint>
+      <footprint>TAF:CAP_P10</footprint>
       <fields>
-        <field name="Footprint">CAP_P10</field>
+        <field name="Footprint">TAF:CAP_P10</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
@@ -400,13 +400,13 @@
     </comp>
     <comp ref="J1">
       <value>2-pin</value>
-      <footprint>TERM_2_P5.08</footprint>
+      <footprint>TAF:TERM_2_P5.08</footprint>
       <fields>
-        <field name="Footprint">TERM_2_P5.08</field>
+        <field name="Footprint">TAF:TERM_2_P5.08</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="CONN_2_696545" description=""/>
+      <libsource lib="TAF" part="CONN_2_575529" description=""/>
       <property name="Sheetname" value="line_channel"/>
       <property name="Sheetfile" value="line_channel.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -422,13 +422,13 @@
     </comp>
     <comp ref="J2">
       <value>2-pin</value>
-      <footprint>TERM_2_P5.08</footprint>
+      <footprint>TAF:TERM_2_P5.08</footprint>
       <fields>
-        <field name="Footprint">TERM_2_P5.08</field>
+        <field name="Footprint">TAF:TERM_2_P5.08</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="CONN_2_696545" description=""/>
+      <libsource lib="TAF" part="CONN_2_575529" description=""/>
       <property name="Sheetname" value="line_channel"/>
       <property name="Sheetfile" value="line_channel.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -444,13 +444,13 @@
     </comp>
     <comp ref="J3">
       <value>3-pin</value>
-      <footprint>TERM_3_P5.08</footprint>
+      <footprint>TAF:TERM_3_P5.08</footprint>
       <fields>
-        <field name="Footprint">TERM_3_P5.08</field>
+        <field name="Footprint">TAF:TERM_3_P5.08</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="CONN_3_838783" description=""/>
+      <libsource lib="TAF" part="CONN_3_39056" description=""/>
       <property name="Sheetname" value="line_channel"/>
       <property name="Sheetfile" value="line_channel.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -467,13 +467,13 @@
     </comp>
     <comp ref="J4">
       <value>8-pin</value>
-      <footprint>TERM_8_P5.08</footprint>
+      <footprint>TAF:TERM_8_P5.08</footprint>
       <fields>
-        <field name="Footprint">TERM_8_P5.08</field>
+        <field name="Footprint">TAF:TERM_8_P5.08</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="CONN_8_930880" description=""/>
+      <libsource lib="TAF" part="CONN_8_674501" description=""/>
       <property name="Sheetname" value="line_channel"/>
       <property name="Sheetfile" value="line_channel.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -495,9 +495,9 @@
     </comp>
     <comp ref="R1">
       <value>100k</value>
-      <footprint>AXIAL_P10.16</footprint>
+      <footprint>TAF:AXIAL_P10.16</footprint>
       <fields>
-        <field name="Footprint">AXIAL_P10.16</field>
+        <field name="Footprint">TAF:AXIAL_P10.16</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
@@ -517,9 +517,9 @@
     </comp>
     <comp ref="Rbal1">
       <value>22</value>
-      <footprint>AXIAL_P10.16</footprint>
+      <footprint>TAF:AXIAL_P10.16</footprint>
       <fields>
-        <field name="Footprint">AXIAL_P10.16</field>
+        <field name="Footprint">TAF:AXIAL_P10.16</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
@@ -539,9 +539,9 @@
     </comp>
     <comp ref="Rbal2">
       <value>22</value>
-      <footprint>AXIAL_P10.16</footprint>
+      <footprint>TAF:AXIAL_P10.16</footprint>
       <fields>
-        <field name="Footprint">AXIAL_P10.16</field>
+        <field name="Footprint">TAF:AXIAL_P10.16</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
@@ -561,9 +561,9 @@
     </comp>
     <comp ref="RbB">
       <value>10k</value>
-      <footprint>AXIAL_P10.16</footprint>
+      <footprint>TAF:AXIAL_P10.16</footprint>
       <fields>
-        <field name="Footprint">AXIAL_P10.16</field>
+        <field name="Footprint">TAF:AXIAL_P10.16</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
@@ -583,9 +583,9 @@
     </comp>
     <comp ref="RbT">
       <value>10k</value>
-      <footprint>AXIAL_P10.16</footprint>
+      <footprint>TAF:AXIAL_P10.16</footprint>
       <fields>
-        <field name="Footprint">AXIAL_P10.16</field>
+        <field name="Footprint">TAF:AXIAL_P10.16</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
@@ -605,9 +605,9 @@
     </comp>
     <comp ref="RdA">
       <value>1Meg</value>
-      <footprint>AXIAL_P10.16</footprint>
+      <footprint>TAF:AXIAL_P10.16</footprint>
       <fields>
-        <field name="Footprint">AXIAL_P10.16</field>
+        <field name="Footprint">TAF:AXIAL_P10.16</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
@@ -627,9 +627,9 @@
     </comp>
     <comp ref="RdB">
       <value>1Meg</value>
-      <footprint>AXIAL_P10.16</footprint>
+      <footprint>TAF:AXIAL_P10.16</footprint>
       <fields>
-        <field name="Footprint">AXIAL_P10.16</field>
+        <field name="Footprint">TAF:AXIAL_P10.16</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
@@ -649,9 +649,9 @@
     </comp>
     <comp ref="RfA">
       <value>11k</value>
-      <footprint>AXIAL_P10.16</footprint>
+      <footprint>TAF:AXIAL_P10.16</footprint>
       <fields>
-        <field name="Footprint">AXIAL_P10.16</field>
+        <field name="Footprint">TAF:AXIAL_P10.16</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
@@ -671,9 +671,9 @@
     </comp>
     <comp ref="Rfb">
       <value>30k</value>
-      <footprint>AXIAL_P10.16</footprint>
+      <footprint>TAF:AXIAL_P10.16</footprint>
       <fields>
-        <field name="Footprint">AXIAL_P10.16</field>
+        <field name="Footprint">TAF:AXIAL_P10.16</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
@@ -693,9 +693,9 @@
     </comp>
     <comp ref="Rfb2">
       <value>11k</value>
-      <footprint>AXIAL_P10.16</footprint>
+      <footprint>TAF:AXIAL_P10.16</footprint>
       <fields>
-        <field name="Footprint">AXIAL_P10.16</field>
+        <field name="Footprint">TAF:AXIAL_P10.16</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
@@ -715,9 +715,9 @@
     </comp>
     <comp ref="Rg1">
       <value>1Meg</value>
-      <footprint>AXIAL_P10.16</footprint>
+      <footprint>TAF:AXIAL_P10.16</footprint>
       <fields>
-        <field name="Footprint">AXIAL_P10.16</field>
+        <field name="Footprint">TAF:AXIAL_P10.16</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
@@ -737,9 +737,9 @@
     </comp>
     <comp ref="Rg2">
       <value>1Meg</value>
-      <footprint>AXIAL_P10.16</footprint>
+      <footprint>TAF:AXIAL_P10.16</footprint>
       <fields>
-        <field name="Footprint">AXIAL_P10.16</field>
+        <field name="Footprint">TAF:AXIAL_P10.16</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
@@ -759,9 +759,9 @@
     </comp>
     <comp ref="Rg3">
       <value>1Meg</value>
-      <footprint>AXIAL_P10.16</footprint>
+      <footprint>TAF:AXIAL_P10.16</footprint>
       <fields>
-        <field name="Footprint">AXIAL_P10.16</field>
+        <field name="Footprint">TAF:AXIAL_P10.16</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
@@ -781,9 +781,9 @@
     </comp>
     <comp ref="Rg4">
       <value>1.95Meg</value>
-      <footprint>AXIAL_P10.16</footprint>
+      <footprint>TAF:AXIAL_P10.16</footprint>
       <fields>
-        <field name="Footprint">AXIAL_P10.16</field>
+        <field name="Footprint">TAF:AXIAL_P10.16</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
@@ -803,9 +803,9 @@
     </comp>
     <comp ref="Rgb">
       <value>10k</value>
-      <footprint>AXIAL_P10.16</footprint>
+      <footprint>TAF:AXIAL_P10.16</footprint>
       <fields>
-        <field name="Footprint">AXIAL_P10.16</field>
+        <field name="Footprint">TAF:AXIAL_P10.16</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
@@ -825,9 +825,9 @@
     </comp>
     <comp ref="RgcBias">
       <value>1Meg</value>
-      <footprint>AXIAL_P10.16</footprint>
+      <footprint>TAF:AXIAL_P10.16</footprint>
       <fields>
-        <field name="Footprint">AXIAL_P10.16</field>
+        <field name="Footprint">TAF:AXIAL_P10.16</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
@@ -847,9 +847,9 @@
     </comp>
     <comp ref="RgcDiv">
       <value>2.0Meg</value>
-      <footprint>AXIAL_P10.16</footprint>
+      <footprint>TAF:AXIAL_P10.16</footprint>
       <fields>
-        <field name="Footprint">AXIAL_P10.16</field>
+        <field name="Footprint">TAF:AXIAL_P10.16</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
@@ -869,9 +869,9 @@
     </comp>
     <comp ref="Rin1">
       <value>10k</value>
-      <footprint>AXIAL_P10.16</footprint>
+      <footprint>TAF:AXIAL_P10.16</footprint>
       <fields>
-        <field name="Footprint">AXIAL_P10.16</field>
+        <field name="Footprint">TAF:AXIAL_P10.16</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
@@ -891,9 +891,9 @@
     </comp>
     <comp ref="Rk1">
       <value>2.26k</value>
-      <footprint>AXIAL_P10.16</footprint>
+      <footprint>TAF:AXIAL_P10.16</footprint>
       <fields>
-        <field name="Footprint">AXIAL_P10.16</field>
+        <field name="Footprint">TAF:AXIAL_P10.16</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
@@ -913,9 +913,9 @@
     </comp>
     <comp ref="Rk2">
       <value>2.26k</value>
-      <footprint>AXIAL_P10.16</footprint>
+      <footprint>TAF:AXIAL_P10.16</footprint>
       <fields>
-        <field name="Footprint">AXIAL_P10.16</field>
+        <field name="Footprint">TAF:AXIAL_P10.16</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
@@ -935,9 +935,9 @@
     </comp>
     <comp ref="Rk3">
       <value>40.2k</value>
-      <footprint>AXIAL_P10.16</footprint>
+      <footprint>TAF:AXIAL_P10.16</footprint>
       <fields>
-        <field name="Footprint">AXIAL_P10.16</field>
+        <field name="Footprint">TAF:AXIAL_P10.16</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
@@ -955,11 +955,11 @@
         </unit>
       </units>
     </comp>
-    <comp ref="RkA">
-      <value>10k</value>
-      <footprint>AXIAL_P10.16</footprint>
+    <comp ref="Rkb">
+      <value>6.8k</value>
+      <footprint>TAF:AXIAL_P10.16</footprint>
       <fields>
-        <field name="Footprint">AXIAL_P10.16</field>
+        <field name="Footprint">TAF:AXIAL_P10.16</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
@@ -967,29 +967,7 @@
       <property name="Sheetname" value="line_channel"/>
       <property name="Sheetfile" value="line_channel.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>cfcfd182-ef60-564b-a9b6-45e836995bf2</tstamps>
-      <units>
-        <unit name="A">
-          <pins>
-            <pin num="1"/>
-            <pin num="2"/>
-          </pins>
-        </unit>
-      </units>
-    </comp>
-    <comp ref="RkB">
-      <value>10k</value>
-      <footprint>AXIAL_P10.16</footprint>
-      <fields>
-        <field name="Footprint">AXIAL_P10.16</field>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <libsource lib="TAF" part="R" description=""/>
-      <property name="Sheetname" value="line_channel"/>
-      <property name="Sheetfile" value="line_channel.kicad_sch"/>
-      <sheetpath names="/" tstamps="/"/>
-      <tstamps>dee0296e-41e1-51c8-a8fa-4bcb50582ec2 2527f9c7-4aec-566c-8e2a-ad7739c3ff09</tstamps>
+      <tstamps>dee0296e-41e1-51c8-a8fa-4bcb50582ec2</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -1001,9 +979,9 @@
     </comp>
     <comp ref="Rkc">
       <value>2.8k</value>
-      <footprint>AXIAL_P10.16</footprint>
+      <footprint>TAF:AXIAL_P10.16</footprint>
       <fields>
-        <field name="Footprint">AXIAL_P10.16</field>
+        <field name="Footprint">TAF:AXIAL_P10.16</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
@@ -1023,9 +1001,9 @@
     </comp>
     <comp ref="Rkcc">
       <value>6.07k</value>
-      <footprint>AXIAL_P10.16</footprint>
+      <footprint>TAF:AXIAL_P10.16</footprint>
       <fields>
-        <field name="Footprint">AXIAL_P10.16</field>
+        <field name="Footprint">TAF:AXIAL_P10.16</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
@@ -1043,11 +1021,55 @@
         </unit>
       </units>
     </comp>
+    <comp ref="RkXA">
+      <value>10k</value>
+      <footprint>TAF:AXIAL_P10.16</footprint>
+      <fields>
+        <field name="Footprint">TAF:AXIAL_P10.16</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="R" description=""/>
+      <property name="Sheetname" value="line_channel"/>
+      <property name="Sheetfile" value="line_channel.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>fc4605e0-db3b-5ec5-88ec-6c59fc1a4d4a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RkXB">
+      <value>10k</value>
+      <footprint>TAF:AXIAL_P10.16</footprint>
+      <fields>
+        <field name="Footprint">TAF:AXIAL_P10.16</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="R" description=""/>
+      <property name="Sheetname" value="line_channel"/>
+      <property name="Sheetfile" value="line_channel.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d8739b13-1409-5a8a-a0c0-2644a65228d7</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
     <comp ref="Rleak">
       <value>1Meg</value>
-      <footprint>AXIAL_P10.16</footprint>
+      <footprint>TAF:AXIAL_P10.16</footprint>
       <fields>
-        <field name="Footprint">AXIAL_P10.16</field>
+        <field name="Footprint">TAF:AXIAL_P10.16</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
@@ -1067,9 +1089,9 @@
     </comp>
     <comp ref="Rp1">
       <value>68k</value>
-      <footprint>AXIAL_P10.16</footprint>
+      <footprint>TAF:AXIAL_P10.16</footprint>
       <fields>
-        <field name="Footprint">AXIAL_P10.16</field>
+        <field name="Footprint">TAF:AXIAL_P10.16</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
@@ -1089,9 +1111,9 @@
     </comp>
     <comp ref="Rp2">
       <value>68k</value>
-      <footprint>AXIAL_P10.16</footprint>
+      <footprint>TAF:AXIAL_P10.16</footprint>
       <fields>
-        <field name="Footprint">AXIAL_P10.16</field>
+        <field name="Footprint">TAF:AXIAL_P10.16</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
@@ -1111,9 +1133,9 @@
     </comp>
     <comp ref="RpA">
       <value>10k</value>
-      <footprint>AXIAL_P10.16</footprint>
+      <footprint>TAF:AXIAL_P10.16</footprint>
       <fields>
-        <field name="Footprint">AXIAL_P10.16</field>
+        <field name="Footprint">TAF:AXIAL_P10.16</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
@@ -1133,9 +1155,9 @@
     </comp>
     <comp ref="RpB">
       <value>10k</value>
-      <footprint>AXIAL_P10.16</footprint>
+      <footprint>TAF:AXIAL_P10.16</footprint>
       <fields>
-        <field name="Footprint">AXIAL_P10.16</field>
+        <field name="Footprint">TAF:AXIAL_P10.16</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
@@ -1155,9 +1177,9 @@
     </comp>
     <comp ref="Rt1">
       <value>10k</value>
-      <footprint>AXIAL_P10.16</footprint>
+      <footprint>TAF:AXIAL_P10.16</footprint>
       <fields>
-        <field name="Footprint">AXIAL_P10.16</field>
+        <field name="Footprint">TAF:AXIAL_P10.16</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
@@ -1177,9 +1199,9 @@
     </comp>
     <comp ref="Rt3">
       <value>10k</value>
-      <footprint>AXIAL_P10.16</footprint>
+      <footprint>TAF:AXIAL_P10.16</footprint>
       <fields>
-        <field name="Footprint">AXIAL_P10.16</field>
+        <field name="Footprint">TAF:AXIAL_P10.16</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
@@ -1199,9 +1221,9 @@
     </comp>
     <comp ref="Rt4">
       <value>680</value>
-      <footprint>AXIAL_P10.16</footprint>
+      <footprint>TAF:AXIAL_P10.16</footprint>
       <fields>
-        <field name="Footprint">AXIAL_P10.16</field>
+        <field name="Footprint">TAF:AXIAL_P10.16</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
@@ -1221,9 +1243,9 @@
     </comp>
     <comp ref="Rt5">
       <value>1.5Meg</value>
-      <footprint>AXIAL_P10.16</footprint>
+      <footprint>TAF:AXIAL_P10.16</footprint>
       <fields>
-        <field name="Footprint">AXIAL_P10.16</field>
+        <field name="Footprint">TAF:AXIAL_P10.16</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
@@ -1243,9 +1265,9 @@
     </comp>
     <comp ref="RtB">
       <value>10k</value>
-      <footprint>AXIAL_P10.16</footprint>
+      <footprint>TAF:AXIAL_P10.16</footprint>
       <fields>
-        <field name="Footprint">AXIAL_P10.16</field>
+        <field name="Footprint">TAF:AXIAL_P10.16</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
@@ -1265,9 +1287,9 @@
     </comp>
     <comp ref="Rterm">
       <value>50k</value>
-      <footprint>AXIAL_P10.16</footprint>
+      <footprint>TAF:AXIAL_P10.16</footprint>
       <fields>
-        <field name="Footprint">AXIAL_P10.16</field>
+        <field name="Footprint">TAF:AXIAL_P10.16</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
@@ -1287,9 +1309,9 @@
     </comp>
     <comp ref="RtT">
       <value>10k</value>
-      <footprint>AXIAL_P10.16</footprint>
+      <footprint>TAF:AXIAL_P10.16</footprint>
       <fields>
-        <field name="Footprint">AXIAL_P10.16</field>
+        <field name="Footprint">TAF:AXIAL_P10.16</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
@@ -1309,9 +1331,9 @@
     </comp>
     <comp ref="Rvol">
       <value>50k</value>
-      <footprint>AXIAL_P10.16</footprint>
+      <footprint>TAF:AXIAL_P10.16</footprint>
       <fields>
-        <field name="Footprint">AXIAL_P10.16</field>
+        <field name="Footprint">TAF:AXIAL_P10.16</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
@@ -1331,13 +1353,13 @@
     </comp>
     <comp ref="V1">
       <value>JJ E88CC</value>
-      <footprint>NOVAL9</footprint>
+      <footprint>TAF:NOVAL9</footprint>
       <fields>
-        <field name="Footprint">NOVAL9</field>
+        <field name="Footprint">TAF:NOVAL9</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="TUBE_9_24188" description=""/>
+      <libsource lib="TAF" part="TUBE_9_469682" description=""/>
       <property name="Sheetname" value="line_channel"/>
       <property name="Sheetfile" value="line_channel.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -1360,13 +1382,13 @@
     </comp>
     <comp ref="V2">
       <value>JJ ECC83S</value>
-      <footprint>NOVAL9</footprint>
+      <footprint>TAF:NOVAL9</footprint>
       <fields>
-        <field name="Footprint">NOVAL9</field>
+        <field name="Footprint">TAF:NOVAL9</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="TUBE_9_24188" description=""/>
+      <libsource lib="TAF" part="TUBE_9_469682" description=""/>
       <property name="Sheetname" value="line_channel"/>
       <property name="Sheetfile" value="line_channel.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -1389,13 +1411,13 @@
     </comp>
     <comp ref="V3">
       <value>JJ ECC83S</value>
-      <footprint>NOVAL9</footprint>
+      <footprint>TAF:NOVAL9</footprint>
       <fields>
-        <field name="Footprint">NOVAL9</field>
+        <field name="Footprint">TAF:NOVAL9</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="TUBE_9_24188" description=""/>
+      <libsource lib="TAF" part="TUBE_9_469682" description=""/>
       <property name="Sheetname" value="line_channel"/>
       <property name="Sheetfile" value="line_channel.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -1418,13 +1440,13 @@
     </comp>
     <comp ref="V4">
       <value>JJ ECC99</value>
-      <footprint>NOVAL9</footprint>
+      <footprint>TAF:NOVAL9</footprint>
       <fields>
-        <field name="Footprint">NOVAL9</field>
+        <field name="Footprint">TAF:NOVAL9</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="TUBE_9_24188" description=""/>
+      <libsource lib="TAF" part="TUBE_9_469682" description=""/>
       <property name="Sheetname" value="line_channel"/>
       <property name="Sheetfile" value="line_channel.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -1447,13 +1469,13 @@
     </comp>
     <comp ref="V5">
       <value>JJ E88CC</value>
-      <footprint>NOVAL9</footprint>
+      <footprint>TAF:NOVAL9</footprint>
       <fields>
-        <field name="Footprint">NOVAL9</field>
+        <field name="Footprint">TAF:NOVAL9</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="TUBE_9_24188" description=""/>
+      <libsource lib="TAF" part="TUBE_9_469682" description=""/>
       <property name="Sheetname" value="line_channel"/>
       <property name="Sheetfile" value="line_channel.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -1476,13 +1498,13 @@
     </comp>
     <comp ref="V6">
       <value>JJ E88CC</value>
-      <footprint>NOVAL9</footprint>
+      <footprint>TAF:NOVAL9</footprint>
       <fields>
-        <field name="Footprint">NOVAL9</field>
+        <field name="Footprint">TAF:NOVAL9</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="TUBE_9_24188" description=""/>
+      <libsource lib="TAF" part="TUBE_9_469682" description=""/>
       <property name="Sheetname" value="line_channel"/>
       <property name="Sheetfile" value="line_channel.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -1505,13 +1527,13 @@
     </comp>
     <comp ref="V7">
       <value>JJ E88CC</value>
-      <footprint>NOVAL9</footprint>
+      <footprint>TAF:NOVAL9</footprint>
       <fields>
-        <field name="Footprint">NOVAL9</field>
+        <field name="Footprint">TAF:NOVAL9</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="TUBE_9_24188" description=""/>
+      <libsource lib="TAF" part="TUBE_9_469682" description=""/>
       <property name="Sheetname" value="line_channel"/>
       <property name="Sheetfile" value="line_channel.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -1538,7 +1560,7 @@
       <fields>
         <field name="Reference">C</field>
         <field name="Value">C</field>
-        <field name="Footprint"/>
+        <field name="Footprint">TAF:CAP_P7.5</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
@@ -1547,11 +1569,11 @@
         <pin num="2" name="2" type="passive"/>
       </pins>
     </libpart>
-    <libpart lib="TAF" part="CONN_2_696545">
+    <libpart lib="TAF" part="CONN_2_575529">
       <fields>
         <field name="Reference">J</field>
-        <field name="Value">CONN_2_696545</field>
-        <field name="Footprint"/>
+        <field name="Value">CONN_2_575529</field>
+        <field name="Footprint">TAF:TERM_2_P5.08</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
@@ -1560,11 +1582,11 @@
         <pin num="2" name="2" type="passive"/>
       </pins>
     </libpart>
-    <libpart lib="TAF" part="CONN_3_838783">
+    <libpart lib="TAF" part="CONN_3_39056">
       <fields>
         <field name="Reference">J</field>
-        <field name="Value">CONN_3_838783</field>
-        <field name="Footprint"/>
+        <field name="Value">CONN_3_39056</field>
+        <field name="Footprint">TAF:TERM_3_P5.08</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
@@ -1574,11 +1596,11 @@
         <pin num="3" name="3" type="passive"/>
       </pins>
     </libpart>
-    <libpart lib="TAF" part="CONN_8_930880">
+    <libpart lib="TAF" part="CONN_8_674501">
       <fields>
         <field name="Reference">J</field>
-        <field name="Value">CONN_8_930880</field>
-        <field name="Footprint"/>
+        <field name="Value">CONN_8_674501</field>
+        <field name="Footprint">TAF:TERM_8_P5.08</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
@@ -1597,7 +1619,7 @@
       <fields>
         <field name="Reference">C</field>
         <field name="Value">CP</field>
-        <field name="Footprint"/>
+        <field name="Footprint">TAF:CAP_P7.5</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
@@ -1610,7 +1632,7 @@
       <fields>
         <field name="Reference">R</field>
         <field name="Value">R</field>
-        <field name="Footprint"/>
+        <field name="Footprint">TAF:AXIAL_P10.16</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
@@ -1619,11 +1641,11 @@
         <pin num="2" name="2" type="passive"/>
       </pins>
     </libpart>
-    <libpart lib="TAF" part="TUBE_9_24188">
+    <libpart lib="TAF" part="TUBE_9_469682">
       <fields>
         <field name="Reference">V</field>
-        <field name="Value">TUBE_9_24188</field>
-        <field name="Footprint"/>
+        <field name="Value">TUBE_9_469682</field>
+        <field name="Footprint">TAF:NOVAL9</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
@@ -1715,8 +1737,8 @@
       <node ref="Rk1" pin="2" pinfunction="2_2" pintype="passive"/>
       <node ref="Rk2" pin="2" pinfunction="2_2" pintype="passive"/>
       <node ref="Rk3" pin="2" pinfunction="2_2" pintype="passive"/>
-      <node ref="RkA" pin="2" pinfunction="2_2" pintype="passive"/>
-      <node ref="RkB" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="RkXA" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="RkXB" pin="2" pinfunction="2_2" pintype="passive"/>
       <node ref="Rkb" pin="2" pinfunction="2_2" pintype="passive"/>
       <node ref="Rkc" pin="2" pinfunction="2_2" pintype="passive"/>
       <node ref="Rleak" pin="2" pinfunction="2_2" pintype="passive"/>
@@ -1750,7 +1772,7 @@
       <node ref="V6" pin="9" pinfunction="HCT_9" pintype="passive"/>
       <node ref="V7" pin="9" pinfunction="HCT_9" pintype="passive"/>
     </net>
-    <net code="14" name="/HV180" class="Default">
+    <net code="14" name="/HV180" class="HV">
       <node ref="J4" pin="2" pinfunction="2_2" pintype="passive"/>
       <node ref="RpA" pin="1" pinfunction="1_1" pintype="passive"/>
       <node ref="RpB" pin="1" pinfunction="1_1" pintype="passive"/>
@@ -1758,7 +1780,7 @@
       <node ref="V7" pin="1" pinfunction="A2_1" pintype="passive"/>
       <node ref="V7" pin="6" pinfunction="A1_6" pintype="passive"/>
     </net>
-    <net code="15" name="/HV250" class="Default">
+    <net code="15" name="/HV250" class="HV">
       <node ref="J4" pin="1" pinfunction="1_1" pintype="passive"/>
       <node ref="Rp1" pin="1" pinfunction="1_1" pintype="passive"/>
       <node ref="Rp2" pin="1" pinfunction="1_1" pintype="passive"/>
@@ -1786,7 +1808,7 @@
     </net>
     <net code="20" name="/KA2" class="Default">
       <node ref="CoA" pin="1" pinfunction="1_1" pintype="passive"/>
-      <node ref="RkA" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="RkXA" pin="1" pinfunction="1_1" pintype="passive"/>
       <node ref="V7" pin="8" pinfunction="K1_8" pintype="passive"/>
     </net>
     <net code="21" name="/KB" class="Default">
@@ -1800,7 +1822,7 @@
     </net>
     <net code="23" name="/KB3" class="Default">
       <node ref="CoB" pin="1" pinfunction="1_1" pintype="passive"/>
-      <node ref="RkB" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="RkXB" pin="1" pinfunction="1_1" pintype="passive"/>
       <node ref="V7" pin="3" pinfunction="K2_3" pintype="passive"/>
     </net>
     <net code="24" name="/KC" class="Default">
@@ -1902,7 +1924,7 @@
       <node ref="Rvol" pin="2" pinfunction="2_2" pintype="passive"/>
       <node ref="V1" pin="7" pinfunction="G1_7" pintype="passive"/>
     </net>
-    <net code="44" name="/VNEG150" class="Default">
+    <net code="44" name="/VNEG150" class="HV">
       <node ref="J4" pin="5" pinfunction="5_5" pintype="passive"/>
       <node ref="RgcDiv" pin="2" pinfunction="2_2" pintype="passive"/>
       <node ref="Rkcc" pin="2" pinfunction="2_2" pintype="passive"/>

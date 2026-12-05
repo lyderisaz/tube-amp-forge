@@ -48,15 +48,15 @@
     "netclass_patterns": [
       {
         "netclass": "HV",
-        "pattern": "HV250"
+        "pattern": "/HV250"
       },
       {
         "netclass": "HV",
-        "pattern": "HV180"
+        "pattern": "/HV180"
       },
       {
         "netclass": "HV",
-        "pattern": "VNEG150"
+        "pattern": "/VNEG150"
       }
     ]
   },

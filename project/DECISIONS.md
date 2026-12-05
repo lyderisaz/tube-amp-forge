@@ -408,3 +408,13 @@ A 512-phase quasi-static calculation gives line-stage H2–H10 THD of 0.002390% 
 **Affected evidence:** `docs/G2_MC_TOPOLOGY_COMPARISON.md`, `docs/G2_LL1941_RATIO_SELECTION_ENGINEERING_RECOMMENDATION_REV0_1.md`, `docs/G2_LL1941_COMPLETE_MM_INTERFACE_LOAD_RECONCILIATION_REV0_1.md`, `docs/G2_LL1941_LOADED_LM_REQUIREMENT_REV0_1.md`, `docs/G2_LL1941_E96_SELECTABLE_LOAD_PARTIAL_NOISE_REV0_1.md`, `docs/G2_MM_FULL_CHAIN_SELECTABLE_LOAD_1KHZ_SCREEN_REV0_1.md`, and `docs/G2_G3_G4_MC_PHONO_FULL_CASCADE_SCREEN_REV0_1.md`.
 
 **Supersedes:** No prior approved decision. D-009's original comparison task is complete; its approval state remains open.
+
+
+## D-029 — Power supply: GZ34S, regulated rails, +30 V heater elevation
+
+**Recorded:** 2026-12-05  
+**Status:** Engineering-selected under the user's delegated authority; analytical only, no safety review
+
+**Decision:** GZ34S capacitor-input rectifier (2×300 V AC); C1 47 µF, R1 150 Ω, C2 470 µF; series-pass MOSFET regulators at 250 V and 180 V; 1 kΩ/470 µF island decoupling; regulated DC heaters for the phono domain and AC heaters elsewhere, all referenced +30 V; 33 kΩ bleeders.  
+**Evidence:** `docs/G5_POWER_SUPPLY_DESIGN_v1.0.md`, `analysis/power/psu_design_v1_0.py`.  
+**Supersedes:** the open EZ81/GZ34S and AC/DC heater choices in the G5 comparison notes.

@@ -18,7 +18,10 @@ from mm_full_chain_1khz_screen import evaluate, PHASE_COUNTS
 
 SAMPLES = 512
 line = cascade.line
-H_SOURCE_TO_D026_GRID = cascade.source_to_line_grid_gain()
+# Source -> D-026 grid: documented reference pair from
+# docs/G1_G4_D026_ECC99_NONLINEAR_CASCADE_REV0_1.md (0.395661 V grid / 1.746541 V source).
+# The code chain (pad*buffer*grid_gain = 0.235937) differs by ~4%; see feasibility doc section 7.
+H_SOURCE_TO_D026_GRID = 0.395661 / 1.746541
 
 
 def main():
@@ -41,7 +44,7 @@ def main():
                         d026_grid_rms * sqrt(2.0), SAMPLES
                     )
                     harmonics = line.harmonic_rms(waveform, 10)
-                    thd = line.thd_percent(harmonics)
+                    thd, _ = cascade.thd_percent(waveform)
                     output_rms = float(np.sqrt(np.mean(waveform**2)))
                     status = "SOLVED"
                     print(f"{cartridge}, 1:{ratio}, {target}, "
@@ -59,7 +62,7 @@ def main():
                 source_rms * H_SOURCE_TO_D026_GRID * sqrt(2.0), SAMPLES
             )
             harmonics = line.harmonic_rms(waveform, 10)
-            thd = line.thd_percent(harmonics)
+            thd, _ = cascade.thd_percent(waveform)
             output_rms = float(np.sqrt(np.mean(waveform**2)))
             print(f"{source_rms:.3f} V RMS source: SOLVED, "
                   f"D-026 output={output_rms:.6f} V RMS, THD={thd:.6f}%")

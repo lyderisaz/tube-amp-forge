@@ -17,7 +17,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        board: [line_channel]
+        board: [line_channel, phono_channel, ladder, psu]
     steps:
       - uses: actions/checkout@v4
       - name: Install KiCad 10.0.8 and Python deps

@@ -17,7 +17,10 @@ tracks, vias, failed = route(b, outline, classes, verbose=False)
 print(f"tracks {len(tracks)} vias {len(vias)} failed {len(failed)}")
 for f in failed:
     print("  UNROUTED:", f)
-ncl = {"HV": (0.8, 0.5, [n for n, (c, w) in classes.items() if c >= 0.6])}
+ncl = {}
+for n, (c, w) in classes.items():
+    if c >= 0.6:
+        ncl.setdefault(f"HV{c:g}", (c, w, []))[2].append(n)
 write_schematic(b, out, name)
 write_pcb(b, out, name, outline, tracks, vias, ncl)
 (out / "UNROUTED.txt").write_text("\n".join(f"{n} near {p}" for n, p in failed) + "\n")

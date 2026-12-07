@@ -179,7 +179,7 @@ def route(board, outline, classes, via_cost=14, verbose=True, max_nodes=3000000,
             while s is not None:
                 path.append(s); s = parent.get(s)
             path.reverse()
-            rr = max(int(round((w / 2) / G)), 0)
+            rr = max(int(math.ceil((w / 2) / G)), 0)
             for i, s in enumerate(path):
                 tree.add(s)
                 stamp(s[0], s[1], s[2], rr, n)

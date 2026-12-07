@@ -2,7 +2,7 @@
 <export version="E">
   <design>
     <source>/home/runner/work/tube-amp-forge/tube-amp-forge/hardware/output_mute/output_mute.kicad_sch</source>
-    <date>2026-12-07T16:20:24</date>
+    <date>2026-12-07T16:28:06</date>
     <tool>Eeschema 10.0.8-10.0.8~ubuntu24.04.1</tool>
     <sheet number="1" name="/" tstamps="/">
       <title_block>
@@ -340,7 +340,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="CONN_7_831006" description=""/>
+      <libsource lib="TAF" part="CONN_7_287162" description=""/>
       <property name="Sheetname" value="output_mute"/>
       <property name="Sheetfile" value="output_mute.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -367,7 +367,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="CONN_3_285299" description=""/>
+      <libsource lib="TAF" part="CONN_3_606477" description=""/>
       <property name="Sheetname" value="output_mute"/>
       <property name="Sheetfile" value="output_mute.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -390,7 +390,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="CONN_3_285299" description=""/>
+      <libsource lib="TAF" part="CONN_3_606477" description=""/>
       <property name="Sheetname" value="output_mute"/>
       <property name="Sheetfile" value="output_mute.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -413,7 +413,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="CONN_3_285299" description=""/>
+      <libsource lib="TAF" part="CONN_3_606477" description=""/>
       <property name="Sheetname" value="output_mute"/>
       <property name="Sheetfile" value="output_mute.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -436,7 +436,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="CONN_7_831006" description=""/>
+      <libsource lib="TAF" part="CONN_7_287162" description=""/>
       <property name="Sheetname" value="output_mute"/>
       <property name="Sheetfile" value="output_mute.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -463,7 +463,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="RELAY_8_689928" description=""/>
+      <libsource lib="TAF" part="RELAY_8_100779" description=""/>
       <property name="Sheetname" value="output_mute"/>
       <property name="Sheetfile" value="output_mute.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -491,7 +491,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="RELAY_8_689928" description=""/>
+      <libsource lib="TAF" part="RELAY_8_100779" description=""/>
       <property name="Sheetname" value="output_mute"/>
       <property name="Sheetfile" value="output_mute.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -519,7 +519,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="RELAY_8_689928" description=""/>
+      <libsource lib="TAF" part="RELAY_8_100779" description=""/>
       <property name="Sheetname" value="output_mute"/>
       <property name="Sheetfile" value="output_mute.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -547,7 +547,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="RELAY_8_689928" description=""/>
+      <libsource lib="TAF" part="RELAY_8_100779" description=""/>
       <property name="Sheetname" value="output_mute"/>
       <property name="Sheetfile" value="output_mute.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -1213,7 +1213,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="IC_8_365689" description=""/>
+      <libsource lib="TAF" part="IC_8_141164" description=""/>
       <property name="Sheetname" value="output_mute"/>
       <property name="Sheetfile" value="output_mute.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -1241,7 +1241,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="IC_8_365689" description=""/>
+      <libsource lib="TAF" part="IC_8_141164" description=""/>
       <property name="Sheetname" value="output_mute"/>
       <property name="Sheetfile" value="output_mute.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -1269,7 +1269,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="IC_8_365689" description=""/>
+      <libsource lib="TAF" part="IC_8_141164" description=""/>
       <property name="Sheetname" value="output_mute"/>
       <property name="Sheetfile" value="output_mute.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -1297,7 +1297,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="IC_8_365689" description=""/>
+      <libsource lib="TAF" part="IC_8_141164" description=""/>
       <property name="Sheetname" value="output_mute"/>
       <property name="Sheetfile" value="output_mute.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -1325,7 +1325,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="IC_8_365689" description=""/>
+      <libsource lib="TAF" part="IC_8_141164" description=""/>
       <property name="Sheetname" value="output_mute"/>
       <property name="Sheetfile" value="output_mute.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -1353,7 +1353,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="IC_8_365689" description=""/>
+      <libsource lib="TAF" part="IC_8_141164" description=""/>
       <property name="Sheetname" value="output_mute"/>
       <property name="Sheetfile" value="output_mute.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -1381,7 +1381,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="IC_8_365689" description=""/>
+      <libsource lib="TAF" part="IC_8_141164" description=""/>
       <property name="Sheetname" value="output_mute"/>
       <property name="Sheetfile" value="output_mute.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -1409,7 +1409,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="IC_8_365689" description=""/>
+      <libsource lib="TAF" part="IC_8_141164" description=""/>
       <property name="Sheetname" value="output_mute"/>
       <property name="Sheetfile" value="output_mute.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -1437,7 +1437,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="IC_8_365689" description=""/>
+      <libsource lib="TAF" part="IC_8_141164" description=""/>
       <property name="Sheetname" value="output_mute"/>
       <property name="Sheetfile" value="output_mute.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -1465,7 +1465,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="IC_8_365689" description=""/>
+      <libsource lib="TAF" part="IC_8_141164" description=""/>
       <property name="Sheetname" value="output_mute"/>
       <property name="Sheetfile" value="output_mute.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -1493,7 +1493,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="IC_8_365689" description=""/>
+      <libsource lib="TAF" part="IC_8_141164" description=""/>
       <property name="Sheetname" value="output_mute"/>
       <property name="Sheetfile" value="output_mute.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -1521,7 +1521,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="IC_8_365689" description=""/>
+      <libsource lib="TAF" part="IC_8_141164" description=""/>
       <property name="Sheetname" value="output_mute"/>
       <property name="Sheetfile" value="output_mute.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -1549,7 +1549,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="IC_8_365689" description=""/>
+      <libsource lib="TAF" part="IC_8_141164" description=""/>
       <property name="Sheetname" value="output_mute"/>
       <property name="Sheetfile" value="output_mute.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -1584,10 +1584,10 @@
         <pin num="2" name="2" type="passive"/>
       </pins>
     </libpart>
-    <libpart lib="TAF" part="CONN_3_285299">
+    <libpart lib="TAF" part="CONN_3_606477">
       <fields>
         <field name="Reference">J</field>
-        <field name="Value">CONN_3_285299</field>
+        <field name="Value">CONN_3_606477</field>
         <field name="Footprint">TAF:TERM_3_P5.08</field>
         <field name="Datasheet"/>
         <field name="Description"/>
@@ -1598,10 +1598,10 @@
         <pin num="3" name="3" type="passive"/>
       </pins>
     </libpart>
-    <libpart lib="TAF" part="CONN_7_831006">
+    <libpart lib="TAF" part="CONN_7_287162">
       <fields>
         <field name="Reference">J</field>
-        <field name="Value">CONN_7_831006</field>
+        <field name="Value">CONN_7_287162</field>
         <field name="Footprint">TAF:TERM_7_P5.08</field>
         <field name="Datasheet"/>
         <field name="Description"/>
@@ -1629,10 +1629,10 @@
         <pin num="2" name="2" type="passive"/>
       </pins>
     </libpart>
-    <libpart lib="TAF" part="IC_8_365689">
+    <libpart lib="TAF" part="IC_8_141164">
       <fields>
         <field name="Reference">U</field>
-        <field name="Value">IC_8_365689</field>
+        <field name="Value">IC_8_141164</field>
         <field name="Footprint">TAF:DIP8</field>
         <field name="Datasheet"/>
         <field name="Description"/>
@@ -1661,10 +1661,10 @@
         <pin num="2" name="2" type="passive"/>
       </pins>
     </libpart>
-    <libpart lib="TAF" part="RELAY_8_689928">
+    <libpart lib="TAF" part="RELAY_8_100779">
       <fields>
         <field name="Reference">K</field>
-        <field name="Value">RELAY_8_689928</field>
+        <field name="Value">RELAY_8_100779</field>
         <field name="Footprint">TAF:RELAY_DPDT_PLACEHOLDER</field>
         <field name="Datasheet"/>
         <field name="Description"/>

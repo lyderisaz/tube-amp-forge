@@ -1,12 +1,12 @@
 (kicad_symbol_lib (version 20250114) (generator "tube_amp_forge") (generator_version "1.0")
-  (symbol "IC_7_790273" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
+  (symbol "IC_7_330333" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
     (property "Reference" "U" (at 0 8.85 0) (effects (font (size 1.27 1.27))))
-    (property "Value" "IC_7_790273" (at 0 -8.85 0) (effects (font (size 1.27 1.27))))
+    (property "Value" "IC_7_330333" (at 0 -8.85 0) (effects (font (size 1.27 1.27))))
     (property "Footprint" "TAF:HDR_1x7" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (symbol "IC_7_790273_0_1"
+    (symbol "IC_7_330333_0_1"
       (rectangle (start -7.62 6.35) (end 7.62 -6.35) (stroke (width 0) (type default)) (fill (type background))))
-    (symbol "IC_7_790273_1_1"
+    (symbol "IC_7_330333_1_1"
       (pin passive line (at -10.16 3.810 0) (length 2.540) (name "HV250" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
       (pin passive line (at -10.16 1.270 0) (length 2.540) (name "HV180" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
       (pin passive line (at -10.16 -1.270 0) (length 2.540) (name "REF1" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))
@@ -16,102 +16,102 @@
       (pin passive line (at 10.16 -2.540 180) (length 2.540) (name "GND" (effects (font (size 1.27 1.27)))) (number "7" (effects (font (size 1.27 1.27)))))
     )
   )
-  (symbol "IC_3_468047" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
+  (symbol "IC_3_845762" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
     (property "Reference" "U" (at 0 6.31 0) (effects (font (size 1.27 1.27))))
-    (property "Value" "IC_3_468047" (at 0 -6.31 0) (effects (font (size 1.27 1.27))))
+    (property "Value" "IC_3_845762" (at 0 -6.31 0) (effects (font (size 1.27 1.27))))
     (property "Footprint" "TAF:HDR_1x3" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (symbol "IC_3_468047_0_1"
+    (symbol "IC_3_845762_0_1"
       (rectangle (start -7.62 3.81) (end 7.62 -3.81) (stroke (width 0) (type default)) (fill (type background))))
-    (symbol "IC_3_468047_1_1"
+    (symbol "IC_3_845762_1_1"
       (pin passive line (at -10.16 1.270 0) (length 2.540) (name "HEATDC_P" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
       (pin passive line (at -10.16 -1.270 0) (length 2.540) (name "HEATDC_N" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
       (pin passive line (at 10.16 0.000 180) (length 2.540) (name "ELEV" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))
     )
   )
-  (symbol "IC_4_873722" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
+  (symbol "IC_4_441026" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
     (property "Reference" "U" (at 0 6.31 0) (effects (font (size 1.27 1.27))))
-    (property "Value" "IC_4_873722" (at 0 -6.31 0) (effects (font (size 1.27 1.27))))
+    (property "Value" "IC_4_441026" (at 0 -6.31 0) (effects (font (size 1.27 1.27))))
     (property "Footprint" "TAF:HDR_1x4" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (symbol "IC_4_873722_0_1"
+    (symbol "IC_4_441026_0_1"
       (rectangle (start -7.62 3.81) (end 7.62 -3.81) (stroke (width 0) (type default)) (fill (type background))))
-    (symbol "IC_4_873722_1_1"
+    (symbol "IC_4_441026_1_1"
       (pin passive line (at -10.16 1.270 0) (length 2.540) (name "HEATA_1" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
       (pin passive line (at -10.16 -1.270 0) (length 2.540) (name "HEATA_2" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
       (pin passive line (at 10.16 1.270 180) (length 2.540) (name "HEATB_1" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))
       (pin passive line (at 10.16 -1.270 180) (length 2.540) (name "HEATB_2" (effects (font (size 1.27 1.27)))) (number "4" (effects (font (size 1.27 1.27)))))
     )
   )
-  (symbol "IC_3_455329" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
+  (symbol "IC_3_940348" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
     (property "Reference" "U" (at 0 6.31 0) (effects (font (size 1.27 1.27))))
-    (property "Value" "IC_3_455329" (at 0 -6.31 0) (effects (font (size 1.27 1.27))))
+    (property "Value" "IC_3_940348" (at 0 -6.31 0) (effects (font (size 1.27 1.27))))
     (property "Footprint" "TAF:HDR_1x3" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (symbol "IC_3_455329_0_1"
+    (symbol "IC_3_940348_0_1"
       (rectangle (start -7.62 3.81) (end 7.62 -3.81) (stroke (width 0) (type default)) (fill (type background))))
-    (symbol "IC_3_455329_1_1"
+    (symbol "IC_3_940348_1_1"
       (pin passive line (at -10.16 1.270 0) (length 2.540) (name "HVAC_A" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
       (pin passive line (at -10.16 -1.270 0) (length 2.540) (name "HVAC_CT" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
       (pin passive line (at 10.16 0.000 180) (length 2.540) (name "HVAC_B" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))
     )
   )
-  (symbol "IC_2_706855" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
+  (symbol "IC_2_880548" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
     (property "Reference" "U" (at 0 5.04 0) (effects (font (size 1.27 1.27))))
-    (property "Value" "IC_2_706855" (at 0 -5.04 0) (effects (font (size 1.27 1.27))))
+    (property "Value" "IC_2_880548" (at 0 -5.04 0) (effects (font (size 1.27 1.27))))
     (property "Footprint" "TAF:HDR_1x2" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (symbol "IC_2_706855_0_1"
+    (symbol "IC_2_880548_0_1"
       (rectangle (start -7.62 2.54) (end 7.62 -2.54) (stroke (width 0) (type default)) (fill (type background))))
-    (symbol "IC_2_706855_1_1"
+    (symbol "IC_2_880548_1_1"
       (pin passive line (at -10.16 0.000 0) (length 2.540) (name "RECT_H1" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
       (pin passive line (at 10.16 0.000 180) (length 2.540) (name "RECT_H2" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
     )
   )
-  (symbol "IC_2_91344" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
+  (symbol "IC_2_647380" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
     (property "Reference" "U" (at 0 5.04 0) (effects (font (size 1.27 1.27))))
-    (property "Value" "IC_2_91344" (at 0 -5.04 0) (effects (font (size 1.27 1.27))))
+    (property "Value" "IC_2_647380" (at 0 -5.04 0) (effects (font (size 1.27 1.27))))
     (property "Footprint" "TAF:HDR_1x2" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (symbol "IC_2_91344_0_1"
+    (symbol "IC_2_647380_0_1"
       (rectangle (start -7.62 2.54) (end 7.62 -2.54) (stroke (width 0) (type default)) (fill (type background))))
-    (symbol "IC_2_91344_1_1"
+    (symbol "IC_2_647380_1_1"
       (pin passive line (at -10.16 0.000 0) (length 2.540) (name "NEGAC_A" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
       (pin passive line (at 10.16 0.000 180) (length 2.540) (name "NEGAC_B" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
     )
   )
-  (symbol "IC_2_740091" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
+  (symbol "IC_2_792022" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
     (property "Reference" "U" (at 0 5.04 0) (effects (font (size 1.27 1.27))))
-    (property "Value" "IC_2_740091" (at 0 -5.04 0) (effects (font (size 1.27 1.27))))
+    (property "Value" "IC_2_792022" (at 0 -5.04 0) (effects (font (size 1.27 1.27))))
     (property "Footprint" "TAF:HDR_1x2" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (symbol "IC_2_740091_0_1"
+    (symbol "IC_2_792022_0_1"
       (rectangle (start -7.62 2.54) (end 7.62 -2.54) (stroke (width 0) (type default)) (fill (type background))))
-    (symbol "IC_2_740091_1_1"
+    (symbol "IC_2_792022_1_1"
       (pin passive line (at -10.16 0.000 0) (length 2.540) (name "V12AC_A" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
       (pin passive line (at 10.16 0.000 180) (length 2.540) (name "V12AC_B" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
     )
   )
-  (symbol "IC_2_707666" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
+  (symbol "IC_2_384629" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
     (property "Reference" "U" (at 0 5.04 0) (effects (font (size 1.27 1.27))))
-    (property "Value" "IC_2_707666" (at 0 -5.04 0) (effects (font (size 1.27 1.27))))
+    (property "Value" "IC_2_384629" (at 0 -5.04 0) (effects (font (size 1.27 1.27))))
     (property "Footprint" "TAF:HDR_1x2" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (symbol "IC_2_707666_0_1"
+    (symbol "IC_2_384629_0_1"
       (rectangle (start -7.62 2.54) (end 7.62 -2.54) (stroke (width 0) (type default)) (fill (type background))))
-    (symbol "IC_2_707666_1_1"
+    (symbol "IC_2_384629_1_1"
       (pin passive line (at -10.16 0.000 0) (length 2.540) (name "HEAT8_A" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
       (pin passive line (at 10.16 0.000 180) (length 2.540) (name "HEAT8_B" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
     )
   )
-  (symbol "IC_6_923648" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
+  (symbol "IC_6_271384" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
     (property "Reference" "U" (at 0 7.58 0) (effects (font (size 1.27 1.27))))
-    (property "Value" "IC_6_923648" (at 0 -7.58 0) (effects (font (size 1.27 1.27))))
+    (property "Value" "IC_6_271384" (at 0 -7.58 0) (effects (font (size 1.27 1.27))))
     (property "Footprint" "TAF:HDR_1x6" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (symbol "IC_6_923648_0_1"
+    (symbol "IC_6_271384_0_1"
       (rectangle (start -7.62 5.08) (end 7.62 -5.08) (stroke (width 0) (type default)) (fill (type background))))
-    (symbol "IC_6_923648_1_1"
+    (symbol "IC_6_271384_1_1"
       (pin passive line (at -10.16 2.540 0) (length 2.540) (name "HEATA_1" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
       (pin passive line (at -10.16 0.000 0) (length 2.540) (name "HEATA_CT" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
       (pin passive line (at -10.16 -2.540 0) (length 2.540) (name "HEATA_2" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))
@@ -120,86 +120,86 @@
       (pin passive line (at 10.16 -2.540 180) (length 2.540) (name "HEATB_2" (effects (font (size 1.27 1.27)))) (number "6" (effects (font (size 1.27 1.27)))))
     )
   )
-  (symbol "IC_2_589656" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
+  (symbol "IC_2_482486" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
     (property "Reference" "U" (at 0 5.04 0) (effects (font (size 1.27 1.27))))
-    (property "Value" "IC_2_589656" (at 0 -5.04 0) (effects (font (size 1.27 1.27))))
+    (property "Value" "IC_2_482486" (at 0 -5.04 0) (effects (font (size 1.27 1.27))))
     (property "Footprint" "TAF:HDR_1x2" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (symbol "IC_2_589656_0_1"
+    (symbol "IC_2_482486_0_1"
       (rectangle (start -7.62 2.54) (end 7.62 -2.54) (stroke (width 0) (type default)) (fill (type background))))
-    (symbol "IC_2_589656_1_1"
+    (symbol "IC_2_482486_1_1"
       (pin passive line (at -10.16 0.000 0) (length 2.540) (name "MC_L" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
       (pin passive line (at 10.16 0.000 180) (length 2.540) (name "MCG_L" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
     )
   )
-  (symbol "IC_2_103002" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
+  (symbol "IC_2_711767" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
     (property "Reference" "U" (at 0 5.04 0) (effects (font (size 1.27 1.27))))
-    (property "Value" "IC_2_103002" (at 0 -5.04 0) (effects (font (size 1.27 1.27))))
+    (property "Value" "IC_2_711767" (at 0 -5.04 0) (effects (font (size 1.27 1.27))))
     (property "Footprint" "TAF:HDR_1x2" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (symbol "IC_2_103002_0_1"
+    (symbol "IC_2_711767_0_1"
       (rectangle (start -7.62 2.54) (end 7.62 -2.54) (stroke (width 0) (type default)) (fill (type background))))
-    (symbol "IC_2_103002_1_1"
+    (symbol "IC_2_711767_1_1"
       (pin passive line (at -10.16 0.000 0) (length 2.540) (name "MC_R" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
       (pin passive line (at 10.16 0.000 180) (length 2.540) (name "MCG_R" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
     )
   )
-  (symbol "IC_2_679456" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
+  (symbol "IC_2_373884" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
     (property "Reference" "U" (at 0 5.04 0) (effects (font (size 1.27 1.27))))
-    (property "Value" "IC_2_679456" (at 0 -5.04 0) (effects (font (size 1.27 1.27))))
+    (property "Value" "IC_2_373884" (at 0 -5.04 0) (effects (font (size 1.27 1.27))))
     (property "Footprint" "TAF:HDR_1x2" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (symbol "IC_2_679456_0_1"
+    (symbol "IC_2_373884_0_1"
       (rectangle (start -7.62 2.54) (end 7.62 -2.54) (stroke (width 0) (type default)) (fill (type background))))
-    (symbol "IC_2_679456_1_1"
+    (symbol "IC_2_373884_1_1"
       (pin passive line (at -10.16 0.000 0) (length 2.540) (name "MM_L" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
       (pin passive line (at 10.16 0.000 180) (length 2.540) (name "GND" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
     )
   )
-  (symbol "IC_2_381180" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
+  (symbol "IC_2_264711" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
     (property "Reference" "U" (at 0 5.04 0) (effects (font (size 1.27 1.27))))
-    (property "Value" "IC_2_381180" (at 0 -5.04 0) (effects (font (size 1.27 1.27))))
+    (property "Value" "IC_2_264711" (at 0 -5.04 0) (effects (font (size 1.27 1.27))))
     (property "Footprint" "TAF:HDR_1x2" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (symbol "IC_2_381180_0_1"
+    (symbol "IC_2_264711_0_1"
       (rectangle (start -7.62 2.54) (end 7.62 -2.54) (stroke (width 0) (type default)) (fill (type background))))
-    (symbol "IC_2_381180_1_1"
+    (symbol "IC_2_264711_1_1"
       (pin passive line (at -10.16 0.000 0) (length 2.540) (name "MM_R" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
       (pin passive line (at 10.16 0.000 180) (length 2.540) (name "GND" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
     )
   )
-  (symbol "IC_2_714190" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
+  (symbol "IC_2_7993" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
     (property "Reference" "U" (at 0 5.04 0) (effects (font (size 1.27 1.27))))
-    (property "Value" "IC_2_714190" (at 0 -5.04 0) (effects (font (size 1.27 1.27))))
+    (property "Value" "IC_2_7993" (at 0 -5.04 0) (effects (font (size 1.27 1.27))))
     (property "Footprint" "TAF:HDR_1x2" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (symbol "IC_2_714190_0_1"
+    (symbol "IC_2_7993_0_1"
       (rectangle (start -7.62 2.54) (end 7.62 -2.54) (stroke (width 0) (type default)) (fill (type background))))
-    (symbol "IC_2_714190_1_1"
+    (symbol "IC_2_7993_1_1"
       (pin passive line (at -10.16 0.000 0) (length 2.540) (name "PH_IN" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
       (pin passive line (at 10.16 0.000 180) (length 2.540) (name "GND" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
     )
   )
-  (symbol "IC_2_441008" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
+  (symbol "IC_2_421739" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
     (property "Reference" "U" (at 0 5.04 0) (effects (font (size 1.27 1.27))))
-    (property "Value" "IC_2_441008" (at 0 -5.04 0) (effects (font (size 1.27 1.27))))
+    (property "Value" "IC_2_421739" (at 0 -5.04 0) (effects (font (size 1.27 1.27))))
     (property "Footprint" "TAF:HDR_1x2" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (symbol "IC_2_441008_0_1"
+    (symbol "IC_2_421739_0_1"
       (rectangle (start -7.62 2.54) (end 7.62 -2.54) (stroke (width 0) (type default)) (fill (type background))))
-    (symbol "IC_2_441008_1_1"
+    (symbol "IC_2_421739_1_1"
       (pin passive line (at -10.16 0.000 0) (length 2.540) (name "PH_OUT" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
       (pin passive line (at 10.16 0.000 180) (length 2.540) (name "GND" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
     )
   )
-  (symbol "IC_6_608103" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
+  (symbol "IC_6_132730" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
     (property "Reference" "U" (at 0 7.58 0) (effects (font (size 1.27 1.27))))
-    (property "Value" "IC_6_608103" (at 0 -7.58 0) (effects (font (size 1.27 1.27))))
+    (property "Value" "IC_6_132730" (at 0 -7.58 0) (effects (font (size 1.27 1.27))))
     (property "Footprint" "TAF:HDR_1x6" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (symbol "IC_6_608103_0_1"
+    (symbol "IC_6_132730_0_1"
       (rectangle (start -7.62 5.08) (end 7.62 -5.08) (stroke (width 0) (type default)) (fill (type background))))
-    (symbol "IC_6_608103_1_1"
+    (symbol "IC_6_132730_1_1"
       (pin passive line (at -10.16 2.540 0) (length 2.540) (name "HV250" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
       (pin passive line (at -10.16 0.000 0) (length 2.540) (name "HV180" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
       (pin passive line (at -10.16 -2.540 0) (length 2.540) (name "REF1" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))
@@ -208,92 +208,92 @@
       (pin passive line (at 10.16 -2.540 180) (length 2.540) (name "HEATDC_N" (effects (font (size 1.27 1.27)))) (number "6" (effects (font (size 1.27 1.27)))))
     )
   )
-  (symbol "IC_3_457931" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
+  (symbol "IC_3_569594" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
     (property "Reference" "U" (at 0 6.31 0) (effects (font (size 1.27 1.27))))
-    (property "Value" "IC_3_457931" (at 0 -6.31 0) (effects (font (size 1.27 1.27))))
+    (property "Value" "IC_3_569594" (at 0 -6.31 0) (effects (font (size 1.27 1.27))))
     (property "Footprint" "TAF:HDR_1x3" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (symbol "IC_3_457931_0_1"
+    (symbol "IC_3_569594_0_1"
       (rectangle (start -7.62 3.81) (end 7.62 -3.81) (stroke (width 0) (type default)) (fill (type background))))
-    (symbol "IC_3_457931_1_1"
+    (symbol "IC_3_569594_1_1"
       (pin passive line (at -10.16 1.270 0) (length 2.540) (name "LINE1_L" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
       (pin passive line (at -10.16 -1.270 0) (length 2.540) (name "LINE1_R" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
       (pin passive line (at 10.16 0.000 180) (length 2.540) (name "GND" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))
     )
   )
-  (symbol "IC_3_746695" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
+  (symbol "IC_3_917279" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
     (property "Reference" "U" (at 0 6.31 0) (effects (font (size 1.27 1.27))))
-    (property "Value" "IC_3_746695" (at 0 -6.31 0) (effects (font (size 1.27 1.27))))
+    (property "Value" "IC_3_917279" (at 0 -6.31 0) (effects (font (size 1.27 1.27))))
     (property "Footprint" "TAF:HDR_1x3" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (symbol "IC_3_746695_0_1"
+    (symbol "IC_3_917279_0_1"
       (rectangle (start -7.62 3.81) (end 7.62 -3.81) (stroke (width 0) (type default)) (fill (type background))))
-    (symbol "IC_3_746695_1_1"
+    (symbol "IC_3_917279_1_1"
       (pin passive line (at -10.16 1.270 0) (length 2.540) (name "LINE2_L" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
       (pin passive line (at -10.16 -1.270 0) (length 2.540) (name "LINE2_R" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
       (pin passive line (at 10.16 0.000 180) (length 2.540) (name "GND" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))
     )
   )
-  (symbol "IC_3_139609" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
+  (symbol "IC_3_452019" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
     (property "Reference" "U" (at 0 6.31 0) (effects (font (size 1.27 1.27))))
-    (property "Value" "IC_3_139609" (at 0 -6.31 0) (effects (font (size 1.27 1.27))))
+    (property "Value" "IC_3_452019" (at 0 -6.31 0) (effects (font (size 1.27 1.27))))
     (property "Footprint" "TAF:HDR_1x3" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (symbol "IC_3_139609_0_1"
+    (symbol "IC_3_452019_0_1"
       (rectangle (start -7.62 3.81) (end 7.62 -3.81) (stroke (width 0) (type default)) (fill (type background))))
-    (symbol "IC_3_139609_1_1"
+    (symbol "IC_3_452019_1_1"
       (pin passive line (at -10.16 1.270 0) (length 2.540) (name "PH_L" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
       (pin passive line (at -10.16 -1.270 0) (length 2.540) (name "PH_R" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
       (pin passive line (at 10.16 0.000 180) (length 2.540) (name "GND" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))
     )
   )
-  (symbol "IC_3_130596" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
+  (symbol "IC_3_168226" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
     (property "Reference" "U" (at 0 6.31 0) (effects (font (size 1.27 1.27))))
-    (property "Value" "IC_3_130596" (at 0 -6.31 0) (effects (font (size 1.27 1.27))))
+    (property "Value" "IC_3_168226" (at 0 -6.31 0) (effects (font (size 1.27 1.27))))
     (property "Footprint" "TAF:HDR_1x3" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (symbol "IC_3_130596_0_1"
+    (symbol "IC_3_168226_0_1"
       (rectangle (start -7.62 3.81) (end 7.62 -3.81) (stroke (width 0) (type default)) (fill (type background))))
-    (symbol "IC_3_130596_1_1"
+    (symbol "IC_3_168226_1_1"
       (pin passive line (at -10.16 1.270 0) (length 2.540) (name "BT_L" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
       (pin passive line (at -10.16 -1.270 0) (length 2.540) (name "BT_R" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
       (pin passive line (at 10.16 0.000 180) (length 2.540) (name "GND" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))
     )
   )
-  (symbol "IC_3_60957" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
+  (symbol "IC_3_133890" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
     (property "Reference" "U" (at 0 6.31 0) (effects (font (size 1.27 1.27))))
-    (property "Value" "IC_3_60957" (at 0 -6.31 0) (effects (font (size 1.27 1.27))))
+    (property "Value" "IC_3_133890" (at 0 -6.31 0) (effects (font (size 1.27 1.27))))
     (property "Footprint" "TAF:HDR_1x3" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (symbol "IC_3_60957_0_1"
+    (symbol "IC_3_133890_0_1"
       (rectangle (start -7.62 3.81) (end 7.62 -3.81) (stroke (width 0) (type default)) (fill (type background))))
-    (symbol "IC_3_60957_1_1"
+    (symbol "IC_3_133890_1_1"
       (pin passive line (at -10.16 1.270 0) (length 2.540) (name "SP_L" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
       (pin passive line (at -10.16 -1.270 0) (length 2.540) (name "SP_R" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
       (pin passive line (at 10.16 0.000 180) (length 2.540) (name "GND" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))
     )
   )
-  (symbol "IC_3_588214" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
+  (symbol "IC_3_258325" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
     (property "Reference" "U" (at 0 6.31 0) (effects (font (size 1.27 1.27))))
-    (property "Value" "IC_3_588214" (at 0 -6.31 0) (effects (font (size 1.27 1.27))))
+    (property "Value" "IC_3_258325" (at 0 -6.31 0) (effects (font (size 1.27 1.27))))
     (property "Footprint" "TAF:HDR_1x3" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (symbol "IC_3_588214_0_1"
+    (symbol "IC_3_258325_0_1"
       (rectangle (start -7.62 3.81) (end 7.62 -3.81) (stroke (width 0) (type default)) (fill (type background))))
-    (symbol "IC_3_588214_1_1"
+    (symbol "IC_3_258325_1_1"
       (pin passive line (at -10.16 1.270 0) (length 2.540) (name "L_IN" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
       (pin passive line (at -10.16 -1.270 0) (length 2.540) (name "R_IN" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
       (pin passive line (at 10.16 0.000 180) (length 2.540) (name "GND" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))
     )
   )
-  (symbol "IC_7_843479" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
+  (symbol "IC_7_321976" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
     (property "Reference" "U" (at 0 8.85 0) (effects (font (size 1.27 1.27))))
-    (property "Value" "IC_7_843479" (at 0 -8.85 0) (effects (font (size 1.27 1.27))))
+    (property "Value" "IC_7_321976" (at 0 -8.85 0) (effects (font (size 1.27 1.27))))
     (property "Footprint" "TAF:HDR_1x7" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (symbol "IC_7_843479_0_1"
+    (symbol "IC_7_321976_0_1"
       (rectangle (start -7.62 6.35) (end 7.62 -6.35) (stroke (width 0) (type default)) (fill (type background))))
-    (symbol "IC_7_843479_1_1"
+    (symbol "IC_7_321976_1_1"
       (pin passive line (at -10.16 3.810 0) (length 2.540) (name "+12V" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
       (pin passive line (at -10.16 1.270 0) (length 2.540) (name "COIL_SEL0" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
       (pin passive line (at -10.16 -1.270 0) (length 2.540) (name "COIL_SEL1" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))
@@ -303,14 +303,14 @@
       (pin passive line (at 10.16 -2.540 180) (length 2.540) (name "GND" (effects (font (size 1.27 1.27)))) (number "7" (effects (font (size 1.27 1.27)))))
     )
   )
-  (symbol "IC_9_804659" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
+  (symbol "IC_9_789232" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
     (property "Reference" "U" (at 0 10.12 0) (effects (font (size 1.27 1.27))))
-    (property "Value" "IC_9_804659" (at 0 -10.12 0) (effects (font (size 1.27 1.27))))
+    (property "Value" "IC_9_789232" (at 0 -10.12 0) (effects (font (size 1.27 1.27))))
     (property "Footprint" "TAF:HDR_1x9" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (symbol "IC_9_804659_0_1"
+    (symbol "IC_9_789232_0_1"
       (rectangle (start -7.62 7.619999999999999) (end 7.62 -7.619999999999999) (stroke (width 0) (type default)) (fill (type background))))
-    (symbol "IC_9_804659_1_1"
+    (symbol "IC_9_789232_1_1"
       (pin passive line (at -10.16 5.080 0) (length 2.540) (name "CTL0" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
       (pin passive line (at -10.16 2.540 0) (length 2.540) (name "CTL1" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
       (pin passive line (at -10.16 0.000 0) (length 2.540) (name "CTL2" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))
@@ -322,64 +322,64 @@
       (pin passive line (at 10.16 -3.810 180) (length 2.540) (name "GND" (effects (font (size 1.27 1.27)))) (number "9" (effects (font (size 1.27 1.27)))))
     )
   )
-  (symbol "IC_3_708882" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
+  (symbol "IC_3_671835" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
     (property "Reference" "U" (at 0 6.31 0) (effects (font (size 1.27 1.27))))
-    (property "Value" "IC_3_708882" (at 0 -6.31 0) (effects (font (size 1.27 1.27))))
+    (property "Value" "IC_3_671835" (at 0 -6.31 0) (effects (font (size 1.27 1.27))))
     (property "Footprint" "TAF:HDR_1x3" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (symbol "IC_3_708882_0_1"
+    (symbol "IC_3_671835_0_1"
       (rectangle (start -7.62 3.81) (end 7.62 -3.81) (stroke (width 0) (type default)) (fill (type background))))
-    (symbol "IC_3_708882_1_1"
+    (symbol "IC_3_671835_1_1"
       (pin passive line (at -10.16 1.270 0) (length 2.540) (name "L_OUT" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
       (pin passive line (at -10.16 -1.270 0) (length 2.540) (name "R_OUT" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
       (pin passive line (at 10.16 0.000 180) (length 2.540) (name "GND" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))
     )
   )
-  (symbol "IC_2_160262" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
+  (symbol "IC_2_943464" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
     (property "Reference" "U" (at 0 5.04 0) (effects (font (size 1.27 1.27))))
-    (property "Value" "IC_2_160262" (at 0 -5.04 0) (effects (font (size 1.27 1.27))))
+    (property "Value" "IC_2_943464" (at 0 -5.04 0) (effects (font (size 1.27 1.27))))
     (property "Footprint" "TAF:HDR_1x2" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (symbol "IC_2_160262_0_1"
+    (symbol "IC_2_943464_0_1"
       (rectangle (start -7.62 2.54) (end 7.62 -2.54) (stroke (width 0) (type default)) (fill (type background))))
-    (symbol "IC_2_160262_1_1"
+    (symbol "IC_2_943464_1_1"
       (pin passive line (at -10.16 0.000 0) (length 2.540) (name "LIN" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
       (pin passive line (at 10.16 0.000 180) (length 2.540) (name "GND" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
     )
   )
-  (symbol "IC_2_770952" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
+  (symbol "IC_2_348726" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
     (property "Reference" "U" (at 0 5.04 0) (effects (font (size 1.27 1.27))))
-    (property "Value" "IC_2_770952" (at 0 -5.04 0) (effects (font (size 1.27 1.27))))
+    (property "Value" "IC_2_348726" (at 0 -5.04 0) (effects (font (size 1.27 1.27))))
     (property "Footprint" "TAF:HDR_1x2" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (symbol "IC_2_770952_0_1"
+    (symbol "IC_2_348726_0_1"
       (rectangle (start -7.62 2.54) (end 7.62 -2.54) (stroke (width 0) (type default)) (fill (type background))))
-    (symbol "IC_2_770952_1_1"
+    (symbol "IC_2_348726_1_1"
       (pin passive line (at -10.16 0.000 0) (length 2.540) (name "OUT_RCA" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
       (pin passive line (at 10.16 0.000 180) (length 2.540) (name "GND" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
     )
   )
-  (symbol "IC_3_297760" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
+  (symbol "IC_3_57024" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
     (property "Reference" "U" (at 0 6.31 0) (effects (font (size 1.27 1.27))))
-    (property "Value" "IC_3_297760" (at 0 -6.31 0) (effects (font (size 1.27 1.27))))
+    (property "Value" "IC_3_57024" (at 0 -6.31 0) (effects (font (size 1.27 1.27))))
     (property "Footprint" "TAF:HDR_1x3" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (symbol "IC_3_297760_0_1"
+    (symbol "IC_3_57024_0_1"
       (rectangle (start -7.62 3.81) (end 7.62 -3.81) (stroke (width 0) (type default)) (fill (type background))))
-    (symbol "IC_3_297760_1_1"
+    (symbol "IC_3_57024_1_1"
       (pin passive line (at -10.16 1.270 0) (length 2.540) (name "XA" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
       (pin passive line (at -10.16 -1.270 0) (length 2.540) (name "XB" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
       (pin passive line (at 10.16 0.000 180) (length 2.540) (name "GND" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))
     )
   )
-  (symbol "IC_6_690173" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
+  (symbol "IC_6_558981" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
     (property "Reference" "U" (at 0 7.58 0) (effects (font (size 1.27 1.27))))
-    (property "Value" "IC_6_690173" (at 0 -7.58 0) (effects (font (size 1.27 1.27))))
+    (property "Value" "IC_6_558981" (at 0 -7.58 0) (effects (font (size 1.27 1.27))))
     (property "Footprint" "TAF:HDR_1x6" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (symbol "IC_6_690173_0_1"
+    (symbol "IC_6_558981_0_1"
       (rectangle (start -7.62 5.08) (end 7.62 -5.08) (stroke (width 0) (type default)) (fill (type background))))
-    (symbol "IC_6_690173_1_1"
+    (symbol "IC_6_558981_1_1"
       (pin passive line (at -10.16 2.540 0) (length 2.540) (name "HV250" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
       (pin passive line (at -10.16 0.000 0) (length 2.540) (name "HV180" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
       (pin passive line (at -10.16 -2.540 0) (length 2.540) (name "REF1" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))
@@ -388,40 +388,40 @@
       (pin passive line (at 10.16 -2.540 180) (length 2.540) (name "GND" (effects (font (size 1.27 1.27)))) (number "6" (effects (font (size 1.27 1.27)))))
     )
   )
-  (symbol "IC_4_303847" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
+  (symbol "IC_4_25419" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
     (property "Reference" "U" (at 0 6.31 0) (effects (font (size 1.27 1.27))))
-    (property "Value" "IC_4_303847" (at 0 -6.31 0) (effects (font (size 1.27 1.27))))
+    (property "Value" "IC_4_25419" (at 0 -6.31 0) (effects (font (size 1.27 1.27))))
     (property "Footprint" "TAF:HDR_1x4" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (symbol "IC_4_303847_0_1"
+    (symbol "IC_4_25419_0_1"
       (rectangle (start -7.62 3.81) (end 7.62 -3.81) (stroke (width 0) (type default)) (fill (type background))))
-    (symbol "IC_4_303847_1_1"
+    (symbol "IC_4_25419_1_1"
       (pin passive line (at -10.16 1.270 0) (length 2.540) (name "HLB_1" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
       (pin passive line (at -10.16 -1.270 0) (length 2.540) (name "HLB_2" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
       (pin passive line (at 10.16 1.270 180) (length 2.540) (name "HOA_1" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))
       (pin passive line (at 10.16 -1.270 180) (length 2.540) (name "HOA_2" (effects (font (size 1.27 1.27)))) (number "4" (effects (font (size 1.27 1.27)))))
     )
   )
-  (symbol "IC_2_860983" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
+  (symbol "IC_2_775901" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
     (property "Reference" "U" (at 0 5.04 0) (effects (font (size 1.27 1.27))))
-    (property "Value" "IC_2_860983" (at 0 -5.04 0) (effects (font (size 1.27 1.27))))
+    (property "Value" "IC_2_775901" (at 0 -5.04 0) (effects (font (size 1.27 1.27))))
     (property "Footprint" "TAF:HDR_1x2" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (symbol "IC_2_860983_0_1"
+    (symbol "IC_2_775901_0_1"
       (rectangle (start -7.62 2.54) (end 7.62 -2.54) (stroke (width 0) (type default)) (fill (type background))))
-    (symbol "IC_2_860983_1_1"
+    (symbol "IC_2_775901_1_1"
       (pin passive line (at -10.16 0.000 0) (length 2.540) (name "+12V" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
       (pin passive line (at 10.16 0.000 180) (length 2.540) (name "COIL_DIR" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
     )
   )
-  (symbol "IC_6_827232" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
+  (symbol "IC_6_725327" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
     (property "Reference" "U" (at 0 7.58 0) (effects (font (size 1.27 1.27))))
-    (property "Value" "IC_6_827232" (at 0 -7.58 0) (effects (font (size 1.27 1.27))))
+    (property "Value" "IC_6_725327" (at 0 -7.58 0) (effects (font (size 1.27 1.27))))
     (property "Footprint" "TAF:HDR_1x6" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (symbol "IC_6_827232_0_1"
+    (symbol "IC_6_725327_0_1"
       (rectangle (start -7.62 5.08) (end 7.62 -5.08) (stroke (width 0) (type default)) (fill (type background))))
-    (symbol "IC_6_827232_1_1"
+    (symbol "IC_6_725327_1_1"
       (pin passive line (at -10.16 2.540 0) (length 2.540) (name "TB" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
       (pin passive line (at -10.16 0.000 0) (length 2.540) (name "BW" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
       (pin passive line (at -10.16 -2.540 0) (length 2.540) (name "BB" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))
@@ -430,14 +430,14 @@
       (pin passive line (at 10.16 -2.540 180) (length 2.540) (name "TL" (effects (font (size 1.27 1.27)))) (number "6" (effects (font (size 1.27 1.27)))))
     )
   )
-  (symbol "IC_7_88529" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
+  (symbol "IC_7_293028" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
     (property "Reference" "U" (at 0 8.85 0) (effects (font (size 1.27 1.27))))
-    (property "Value" "IC_7_88529" (at 0 -8.85 0) (effects (font (size 1.27 1.27))))
+    (property "Value" "IC_7_293028" (at 0 -8.85 0) (effects (font (size 1.27 1.27))))
     (property "Footprint" "TAF:HDR_1x7" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (symbol "IC_7_88529_0_1"
+    (symbol "IC_7_293028_0_1"
       (rectangle (start -7.62 6.35) (end 7.62 -6.35) (stroke (width 0) (type default)) (fill (type background))))
-    (symbol "IC_7_88529_1_1"
+    (symbol "IC_7_293028_1_1"
       (pin passive line (at -10.16 3.810 0) (length 2.540) (name "RCA_L" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
       (pin passive line (at -10.16 1.270 0) (length 2.540) (name "RCA_R" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
       (pin passive line (at -10.16 -1.270 0) (length 2.540) (name "XA_L" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))
@@ -447,53 +447,53 @@
       (pin passive line (at 10.16 -2.540 180) (length 2.540) (name "GND" (effects (font (size 1.27 1.27)))) (number "7" (effects (font (size 1.27 1.27)))))
     )
   )
-  (symbol "IC_3_855070" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
+  (symbol "IC_3_382427" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
     (property "Reference" "U" (at 0 6.31 0) (effects (font (size 1.27 1.27))))
-    (property "Value" "IC_3_855070" (at 0 -6.31 0) (effects (font (size 1.27 1.27))))
+    (property "Value" "IC_3_382427" (at 0 -6.31 0) (effects (font (size 1.27 1.27))))
     (property "Footprint" "TAF:HDR_1x3" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (symbol "IC_3_855070_0_1"
+    (symbol "IC_3_382427_0_1"
       (rectangle (start -7.62 3.81) (end 7.62 -3.81) (stroke (width 0) (type default)) (fill (type background))))
-    (symbol "IC_3_855070_1_1"
+    (symbol "IC_3_382427_1_1"
       (pin passive line (at -10.16 1.270 0) (length 2.540) (name "RCA_L_OUT" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
       (pin passive line (at -10.16 -1.270 0) (length 2.540) (name "RCA_R_OUT" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
       (pin passive line (at 10.16 0.000 180) (length 2.540) (name "GND" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))
     )
   )
-  (symbol "IC_3_350852" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
+  (symbol "IC_3_333867" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
     (property "Reference" "U" (at 0 6.31 0) (effects (font (size 1.27 1.27))))
-    (property "Value" "IC_3_350852" (at 0 -6.31 0) (effects (font (size 1.27 1.27))))
+    (property "Value" "IC_3_333867" (at 0 -6.31 0) (effects (font (size 1.27 1.27))))
     (property "Footprint" "TAF:HDR_1x3" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (symbol "IC_3_350852_0_1"
+    (symbol "IC_3_333867_0_1"
       (rectangle (start -7.62 3.81) (end 7.62 -3.81) (stroke (width 0) (type default)) (fill (type background))))
-    (symbol "IC_3_350852_1_1"
+    (symbol "IC_3_333867_1_1"
       (pin passive line (at -10.16 1.270 0) (length 2.540) (name "XL_H" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
       (pin passive line (at -10.16 -1.270 0) (length 2.540) (name "XL_C" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
       (pin passive line (at 10.16 0.000 180) (length 2.540) (name "GND" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))
     )
   )
-  (symbol "IC_3_457891" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
+  (symbol "IC_3_84003" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
     (property "Reference" "U" (at 0 6.31 0) (effects (font (size 1.27 1.27))))
-    (property "Value" "IC_3_457891" (at 0 -6.31 0) (effects (font (size 1.27 1.27))))
+    (property "Value" "IC_3_84003" (at 0 -6.31 0) (effects (font (size 1.27 1.27))))
     (property "Footprint" "TAF:HDR_1x3" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (symbol "IC_3_457891_0_1"
+    (symbol "IC_3_84003_0_1"
       (rectangle (start -7.62 3.81) (end 7.62 -3.81) (stroke (width 0) (type default)) (fill (type background))))
-    (symbol "IC_3_457891_1_1"
+    (symbol "IC_3_84003_1_1"
       (pin passive line (at -10.16 1.270 0) (length 2.540) (name "XR_H" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
       (pin passive line (at -10.16 -1.270 0) (length 2.540) (name "XR_C" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
       (pin passive line (at 10.16 0.000 180) (length 2.540) (name "GND" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))
     )
   )
-  (symbol "IC_7_102437" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
+  (symbol "IC_7_559613" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
     (property "Reference" "U" (at 0 8.85 0) (effects (font (size 1.27 1.27))))
-    (property "Value" "IC_7_102437" (at 0 -8.85 0) (effects (font (size 1.27 1.27))))
+    (property "Value" "IC_7_559613" (at 0 -8.85 0) (effects (font (size 1.27 1.27))))
     (property "Footprint" "TAF:HDR_1x7" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (symbol "IC_7_102437_0_1"
+    (symbol "IC_7_559613_0_1"
       (rectangle (start -7.62 6.35) (end 7.62 -6.35) (stroke (width 0) (type default)) (fill (type background))))
-    (symbol "IC_7_102437_1_1"
+    (symbol "IC_7_559613_1_1"
       (pin passive line (at -10.16 3.810 0) (length 2.540) (name "+12V" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
       (pin passive line (at -10.16 1.270 0) (length 2.540) (name "COIL_RCA" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
       (pin passive line (at -10.16 -1.270 0) (length 2.540) (name "COIL_XL" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))
@@ -503,26 +503,26 @@
       (pin passive line (at 10.16 -2.540 180) (length 2.540) (name "GND" (effects (font (size 1.27 1.27)))) (number "7" (effects (font (size 1.27 1.27)))))
     )
   )
-  (symbol "IC_2_778938" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
+  (symbol "IC_2_751933" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
     (property "Reference" "U" (at 0 5.04 0) (effects (font (size 1.27 1.27))))
-    (property "Value" "IC_2_778938" (at 0 -5.04 0) (effects (font (size 1.27 1.27))))
+    (property "Value" "IC_2_751933" (at 0 -5.04 0) (effects (font (size 1.27 1.27))))
     (property "Footprint" "TAF:HDR_1x2" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (symbol "IC_2_778938_0_1"
+    (symbol "IC_2_751933_0_1"
       (rectangle (start -7.62 2.54) (end 7.62 -2.54) (stroke (width 0) (type default)) (fill (type background))))
-    (symbol "IC_2_778938_1_1"
+    (symbol "IC_2_751933_1_1"
       (pin passive line (at -10.16 0.000 0) (length 2.540) (name "+12V" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
       (pin passive line (at 10.16 0.000 180) (length 2.540) (name "GND" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
     )
   )
-  (symbol "IC_7_381333" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
+  (symbol "IC_7_420082" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
     (property "Reference" "U" (at 0 8.85 0) (effects (font (size 1.27 1.27))))
-    (property "Value" "IC_7_381333" (at 0 -8.85 0) (effects (font (size 1.27 1.27))))
+    (property "Value" "IC_7_420082" (at 0 -8.85 0) (effects (font (size 1.27 1.27))))
     (property "Footprint" "TAF:HDR_1x7" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (symbol "IC_7_381333_0_1"
+    (symbol "IC_7_420082_0_1"
       (rectangle (start -7.62 6.35) (end 7.62 -6.35) (stroke (width 0) (type default)) (fill (type background))))
-    (symbol "IC_7_381333_1_1"
+    (symbol "IC_7_420082_1_1"
       (pin passive line (at -10.16 3.810 0) (length 2.540) (name "COIL_SEL0" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
       (pin passive line (at -10.16 1.270 0) (length 2.540) (name "COIL_SEL1" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
       (pin passive line (at -10.16 -1.270 0) (length 2.540) (name "COIL_SEL2" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))
@@ -532,28 +532,28 @@
       (pin passive line (at 10.16 -2.540 180) (length 2.540) (name "GND" (effects (font (size 1.27 1.27)))) (number "7" (effects (font (size 1.27 1.27)))))
     )
   )
-  (symbol "IC_4_225949" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
+  (symbol "IC_4_654014" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
     (property "Reference" "U" (at 0 6.31 0) (effects (font (size 1.27 1.27))))
-    (property "Value" "IC_4_225949" (at 0 -6.31 0) (effects (font (size 1.27 1.27))))
+    (property "Value" "IC_4_654014" (at 0 -6.31 0) (effects (font (size 1.27 1.27))))
     (property "Footprint" "TAF:HDR_1x4" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (symbol "IC_4_225949_0_1"
+    (symbol "IC_4_654014_0_1"
       (rectangle (start -7.62 3.81) (end 7.62 -3.81) (stroke (width 0) (type default)) (fill (type background))))
-    (symbol "IC_4_225949_1_1"
+    (symbol "IC_4_654014_1_1"
       (pin passive line (at -10.16 1.270 0) (length 2.540) (name "COIL_DIR_L" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
       (pin passive line (at -10.16 -1.270 0) (length 2.540) (name "COIL_DIR_R" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
       (pin passive line (at 10.16 1.270 180) (length 2.540) (name "+12V" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))
       (pin passive line (at 10.16 -1.270 180) (length 2.540) (name "GND" (effects (font (size 1.27 1.27)))) (number "4" (effects (font (size 1.27 1.27)))))
     )
   )
-  (symbol "IC_7_388137" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
+  (symbol "IC_7_378311" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
     (property "Reference" "U" (at 0 8.85 0) (effects (font (size 1.27 1.27))))
-    (property "Value" "IC_7_388137" (at 0 -8.85 0) (effects (font (size 1.27 1.27))))
+    (property "Value" "IC_7_378311" (at 0 -8.85 0) (effects (font (size 1.27 1.27))))
     (property "Footprint" "TAF:HDR_1x7" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (symbol "IC_7_388137_0_1"
+    (symbol "IC_7_378311_0_1"
       (rectangle (start -7.62 6.35) (end 7.62 -6.35) (stroke (width 0) (type default)) (fill (type background))))
-    (symbol "IC_7_388137_1_1"
+    (symbol "IC_7_378311_1_1"
       (pin passive line (at -10.16 3.810 0) (length 2.540) (name "COIL_RCA" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
       (pin passive line (at -10.16 1.270 0) (length 2.540) (name "COIL_XL" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
       (pin passive line (at -10.16 -1.270 0) (length 2.540) (name "COIL_XR" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))
@@ -563,14 +563,14 @@
       (pin passive line (at 10.16 -2.540 180) (length 2.540) (name "GND" (effects (font (size 1.27 1.27)))) (number "7" (effects (font (size 1.27 1.27)))))
     )
   )
-  (symbol "IC_5_288514" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
+  (symbol "IC_5_880107" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
     (property "Reference" "U" (at 0 7.58 0) (effects (font (size 1.27 1.27))))
-    (property "Value" "IC_5_288514" (at 0 -7.58 0) (effects (font (size 1.27 1.27))))
+    (property "Value" "IC_5_880107" (at 0 -7.58 0) (effects (font (size 1.27 1.27))))
     (property "Footprint" "TAF:HDR_1x5" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (symbol "IC_5_288514_0_1"
+    (symbol "IC_5_880107_0_1"
       (rectangle (start -7.62 5.08) (end 7.62 -5.08) (stroke (width 0) (type default)) (fill (type background))))
-    (symbol "IC_5_288514_1_1"
+    (symbol "IC_5_880107_1_1"
       (pin passive line (at -10.16 2.540 0) (length 2.540) (name "ENC_A" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
       (pin passive line (at -10.16 0.000 0) (length 2.540) (name "ENC_B" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
       (pin passive line (at -10.16 -2.540 0) (length 2.540) (name "ENC_SW" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))
@@ -578,220 +578,220 @@
       (pin passive line (at 10.16 -1.270 180) (length 2.540) (name "GND" (effects (font (size 1.27 1.27)))) (number "5" (effects (font (size 1.27 1.27)))))
     )
   )
-  (symbol "IC_3_249052" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
+  (symbol "IC_3_326096" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
     (property "Reference" "U" (at 0 6.31 0) (effects (font (size 1.27 1.27))))
-    (property "Value" "IC_3_249052" (at 0 -6.31 0) (effects (font (size 1.27 1.27))))
+    (property "Value" "IC_3_326096" (at 0 -6.31 0) (effects (font (size 1.27 1.27))))
     (property "Footprint" "TAF:HDR_1x3" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (symbol "IC_3_249052_0_1"
+    (symbol "IC_3_326096_0_1"
       (rectangle (start -7.62 3.81) (end 7.62 -3.81) (stroke (width 0) (type default)) (fill (type background))))
-    (symbol "IC_3_249052_1_1"
+    (symbol "IC_3_326096_1_1"
       (pin passive line (at -10.16 1.270 0) (length 2.540) (name "IR_OUT" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
       (pin passive line (at -10.16 -1.270 0) (length 2.540) (name "GND" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
       (pin passive line (at 10.16 0.000 180) (length 2.540) (name "+3V3" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))
     )
   )
-  (symbol "IC_2_561013" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
+  (symbol "IC_2_139125" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
     (property "Reference" "U" (at 0 5.04 0) (effects (font (size 1.27 1.27))))
-    (property "Value" "IC_2_561013" (at 0 -5.04 0) (effects (font (size 1.27 1.27))))
+    (property "Value" "IC_2_139125" (at 0 -5.04 0) (effects (font (size 1.27 1.27))))
     (property "Footprint" "TAF:HDR_1x2" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (symbol "IC_2_561013_0_1"
+    (symbol "IC_2_139125_0_1"
       (rectangle (start -7.62 2.54) (end 7.62 -2.54) (stroke (width 0) (type default)) (fill (type background))))
-    (symbol "IC_2_561013_1_1"
+    (symbol "IC_2_139125_1_1"
       (pin passive line (at -10.16 0.000 0) (length 2.540) (name "SW_DIRECT" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
       (pin passive line (at 10.16 0.000 180) (length 2.540) (name "GND" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
     )
   )
-  (symbol "IC_2_571360" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
+  (symbol "IC_2_900765" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
     (property "Reference" "U" (at 0 5.04 0) (effects (font (size 1.27 1.27))))
-    (property "Value" "IC_2_571360" (at 0 -5.04 0) (effects (font (size 1.27 1.27))))
+    (property "Value" "IC_2_900765" (at 0 -5.04 0) (effects (font (size 1.27 1.27))))
     (property "Footprint" "TAF:HDR_1x2" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (symbol "IC_2_571360_0_1"
+    (symbol "IC_2_900765_0_1"
       (rectangle (start -7.62 2.54) (end 7.62 -2.54) (stroke (width 0) (type default)) (fill (type background))))
-    (symbol "IC_2_571360_1_1"
+    (symbol "IC_2_900765_1_1"
       (pin passive line (at -10.16 0.000 0) (length 2.540) (name "+5V" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
       (pin passive line (at 10.16 0.000 180) (length 2.540) (name "GND" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
     )
   )
-  (symbol "IC_3_226939" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
+  (symbol "IC_3_398621" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
     (property "Reference" "U" (at 0 6.31 0) (effects (font (size 1.27 1.27))))
-    (property "Value" "IC_3_226939" (at 0 -6.31 0) (effects (font (size 1.27 1.27))))
+    (property "Value" "IC_3_398621" (at 0 -6.31 0) (effects (font (size 1.27 1.27))))
     (property "Footprint" "TAF:HDR_1x3" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (symbol "IC_3_226939_0_1"
+    (symbol "IC_3_398621_0_1"
       (rectangle (start -7.62 3.81) (end 7.62 -3.81) (stroke (width 0) (type default)) (fill (type background))))
-    (symbol "IC_3_226939_1_1"
+    (symbol "IC_3_398621_1_1"
       (pin passive line (at -10.16 1.270 0) (length 2.540) (name "IND_L" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
       (pin passive line (at -10.16 -1.270 0) (length 2.540) (name "IND_R" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
       (pin passive line (at 10.16 0.000 180) (length 2.540) (name "GND" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))
     )
   )
-  (symbol "IC_3_247652" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
+  (symbol "IC_3_130902" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
     (property "Reference" "U" (at 0 6.31 0) (effects (font (size 1.27 1.27))))
-    (property "Value" "IC_3_247652" (at 0 -6.31 0) (effects (font (size 1.27 1.27))))
+    (property "Value" "IC_3_130902" (at 0 -6.31 0) (effects (font (size 1.27 1.27))))
     (property "Footprint" "TAF:HDR_1x3" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (symbol "IC_3_247652_0_1"
+    (symbol "IC_3_130902_0_1"
       (rectangle (start -7.62 3.81) (end 7.62 -3.81) (stroke (width 0) (type default)) (fill (type background))))
-    (symbol "IC_3_247652_1_1"
+    (symbol "IC_3_130902_1_1"
       (pin passive line (at -10.16 1.270 0) (length 2.540) (name "HV250" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
       (pin passive line (at -10.16 -1.270 0) (length 2.540) (name "+12V" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
       (pin passive line (at 10.16 0.000 180) (length 2.540) (name "GND" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))
     )
   )
-  (symbol "IC_3_679888" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
+  (symbol "IC_3_478673" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
     (property "Reference" "U" (at 0 6.31 0) (effects (font (size 1.27 1.27))))
-    (property "Value" "IC_3_679888" (at 0 -6.31 0) (effects (font (size 1.27 1.27))))
+    (property "Value" "IC_3_478673" (at 0 -6.31 0) (effects (font (size 1.27 1.27))))
     (property "Footprint" "TAF:HDR_1x3" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (symbol "IC_3_679888_0_1"
+    (symbol "IC_3_478673_0_1"
       (rectangle (start -7.62 3.81) (end 7.62 -3.81) (stroke (width 0) (type default)) (fill (type background))))
-    (symbol "IC_3_679888_1_1"
+    (symbol "IC_3_478673_1_1"
       (pin passive line (at -10.16 1.270 0) (length 2.540) (name "HEB_1" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
       (pin passive line (at -10.16 -1.270 0) (length 2.540) (name "HEB_2" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
       (pin passive line (at 10.16 0.000 180) (length 2.540) (name "ELEV" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))
     )
   )
-  (symbol "CONN_3_457931" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
+  (symbol "CONN_3_569594" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
     (property "Reference" "J" (at 0 6.31 0) (effects (font (size 1.27 1.27))))
-    (property "Value" "CONN_3_457931" (at 0 -6.31 0) (effects (font (size 1.27 1.27))))
+    (property "Value" "CONN_3_569594" (at 0 -6.31 0) (effects (font (size 1.27 1.27))))
     (property "Footprint" "TAF:TERM_3_P5.08" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (symbol "CONN_3_457931_0_1"
+    (symbol "CONN_3_569594_0_1"
       (rectangle (start -7.62 3.81) (end 7.62 -3.81) (stroke (width 0) (type default)) (fill (type background))))
-    (symbol "CONN_3_457931_1_1"
+    (symbol "CONN_3_569594_1_1"
       (pin passive line (at -10.16 1.270 0) (length 2.540) (name "LINE1_L" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
       (pin passive line (at -10.16 -1.270 0) (length 2.540) (name "LINE1_R" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
       (pin passive line (at 10.16 0.000 180) (length 2.540) (name "GND" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))
     )
   )
-  (symbol "CONN_3_746695" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
+  (symbol "CONN_3_917279" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
     (property "Reference" "J" (at 0 6.31 0) (effects (font (size 1.27 1.27))))
-    (property "Value" "CONN_3_746695" (at 0 -6.31 0) (effects (font (size 1.27 1.27))))
+    (property "Value" "CONN_3_917279" (at 0 -6.31 0) (effects (font (size 1.27 1.27))))
     (property "Footprint" "TAF:TERM_3_P5.08" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (symbol "CONN_3_746695_0_1"
+    (symbol "CONN_3_917279_0_1"
       (rectangle (start -7.62 3.81) (end 7.62 -3.81) (stroke (width 0) (type default)) (fill (type background))))
-    (symbol "CONN_3_746695_1_1"
+    (symbol "CONN_3_917279_1_1"
       (pin passive line (at -10.16 1.270 0) (length 2.540) (name "LINE2_L" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
       (pin passive line (at -10.16 -1.270 0) (length 2.540) (name "LINE2_R" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
       (pin passive line (at 10.16 0.000 180) (length 2.540) (name "GND" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))
     )
   )
-  (symbol "CONN_3_91673" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
+  (symbol "CONN_3_972545" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
     (property "Reference" "J" (at 0 6.31 0) (effects (font (size 1.27 1.27))))
-    (property "Value" "CONN_3_91673" (at 0 -6.31 0) (effects (font (size 1.27 1.27))))
+    (property "Value" "CONN_3_972545" (at 0 -6.31 0) (effects (font (size 1.27 1.27))))
     (property "Footprint" "TAF:TERM_3_P5.08" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (symbol "CONN_3_91673_0_1"
+    (symbol "CONN_3_972545_0_1"
       (rectangle (start -7.62 3.81) (end 7.62 -3.81) (stroke (width 0) (type default)) (fill (type background))))
-    (symbol "CONN_3_91673_1_1"
+    (symbol "CONN_3_972545_1_1"
       (pin passive line (at -10.16 1.270 0) (length 2.540) (name "PHIN_L" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
       (pin passive line (at -10.16 -1.270 0) (length 2.540) (name "PHIN_R" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
       (pin passive line (at 10.16 0.000 180) (length 2.540) (name "GND" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))
     )
   )
-  (symbol "CONN_4_807449" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
+  (symbol "CONN_4_781756" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
     (property "Reference" "J" (at 0 6.31 0) (effects (font (size 1.27 1.27))))
-    (property "Value" "CONN_4_807449" (at 0 -6.31 0) (effects (font (size 1.27 1.27))))
+    (property "Value" "CONN_4_781756" (at 0 -6.31 0) (effects (font (size 1.27 1.27))))
     (property "Footprint" "TAF:TERM_4_P5.08" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (symbol "CONN_4_807449_0_1"
+    (symbol "CONN_4_781756_0_1"
       (rectangle (start -7.62 3.81) (end 7.62 -3.81) (stroke (width 0) (type default)) (fill (type background))))
-    (symbol "CONN_4_807449_1_1"
+    (symbol "CONN_4_781756_1_1"
       (pin passive line (at -10.16 1.270 0) (length 2.540) (name "MC_L" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
       (pin passive line (at -10.16 -1.270 0) (length 2.540) (name "MCG_L" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
       (pin passive line (at 10.16 1.270 180) (length 2.540) (name "MC_R" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))
       (pin passive line (at 10.16 -1.270 180) (length 2.540) (name "MCG_R" (effects (font (size 1.27 1.27)))) (number "4" (effects (font (size 1.27 1.27)))))
     )
   )
-  (symbol "CONN_3_60957" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
+  (symbol "CONN_3_133890" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
     (property "Reference" "J" (at 0 6.31 0) (effects (font (size 1.27 1.27))))
-    (property "Value" "CONN_3_60957" (at 0 -6.31 0) (effects (font (size 1.27 1.27))))
+    (property "Value" "CONN_3_133890" (at 0 -6.31 0) (effects (font (size 1.27 1.27))))
     (property "Footprint" "TAF:TERM_3_P5.08" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (symbol "CONN_3_60957_0_1"
+    (symbol "CONN_3_133890_0_1"
       (rectangle (start -7.62 3.81) (end 7.62 -3.81) (stroke (width 0) (type default)) (fill (type background))))
-    (symbol "CONN_3_60957_1_1"
+    (symbol "CONN_3_133890_1_1"
       (pin passive line (at -10.16 1.270 0) (length 2.540) (name "SP_L" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
       (pin passive line (at -10.16 -1.270 0) (length 2.540) (name "SP_R" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
       (pin passive line (at 10.16 0.000 180) (length 2.540) (name "GND" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))
     )
   )
-  (symbol "CONN_3_130596" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
+  (symbol "CONN_3_168226" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
     (property "Reference" "J" (at 0 6.31 0) (effects (font (size 1.27 1.27))))
-    (property "Value" "CONN_3_130596" (at 0 -6.31 0) (effects (font (size 1.27 1.27))))
+    (property "Value" "CONN_3_168226" (at 0 -6.31 0) (effects (font (size 1.27 1.27))))
     (property "Footprint" "TAF:TERM_3_P5.08" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (symbol "CONN_3_130596_0_1"
+    (symbol "CONN_3_168226_0_1"
       (rectangle (start -7.62 3.81) (end 7.62 -3.81) (stroke (width 0) (type default)) (fill (type background))))
-    (symbol "CONN_3_130596_1_1"
+    (symbol "CONN_3_168226_1_1"
       (pin passive line (at -10.16 1.270 0) (length 2.540) (name "BT_L" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
       (pin passive line (at -10.16 -1.270 0) (length 2.540) (name "BT_R" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
       (pin passive line (at 10.16 0.000 180) (length 2.540) (name "GND" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))
     )
   )
-  (symbol "CONN_2_571360" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
+  (symbol "CONN_2_900765" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
     (property "Reference" "J" (at 0 5.04 0) (effects (font (size 1.27 1.27))))
-    (property "Value" "CONN_2_571360" (at 0 -5.04 0) (effects (font (size 1.27 1.27))))
+    (property "Value" "CONN_2_900765" (at 0 -5.04 0) (effects (font (size 1.27 1.27))))
     (property "Footprint" "TAF:TERM_2_P5.08" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (symbol "CONN_2_571360_0_1"
+    (symbol "CONN_2_900765_0_1"
       (rectangle (start -7.62 2.54) (end 7.62 -2.54) (stroke (width 0) (type default)) (fill (type background))))
-    (symbol "CONN_2_571360_1_1"
+    (symbol "CONN_2_900765_1_1"
       (pin passive line (at -10.16 0.000 0) (length 2.540) (name "+5V" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
       (pin passive line (at 10.16 0.000 180) (length 2.540) (name "GND" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
     )
   )
-  (symbol "CONN_3_31446" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
+  (symbol "CONN_3_600461" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
     (property "Reference" "J" (at 0 6.31 0) (effects (font (size 1.27 1.27))))
-    (property "Value" "CONN_3_31446" (at 0 -6.31 0) (effects (font (size 1.27 1.27))))
+    (property "Value" "CONN_3_600461" (at 0 -6.31 0) (effects (font (size 1.27 1.27))))
     (property "Footprint" "TAF:TERM_3_P5.08" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (symbol "CONN_3_31446_0_1"
+    (symbol "CONN_3_600461_0_1"
       (rectangle (start -7.62 3.81) (end 7.62 -3.81) (stroke (width 0) (type default)) (fill (type background))))
-    (symbol "CONN_3_31446_1_1"
+    (symbol "CONN_3_600461_1_1"
       (pin passive line (at -10.16 1.270 0) (length 2.540) (name "OUT_RCA_L" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
       (pin passive line (at -10.16 -1.270 0) (length 2.540) (name "OUT_RCA_R" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
       (pin passive line (at 10.16 0.000 180) (length 2.540) (name "GND" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))
     )
   )
-  (symbol "CONN_3_239713" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
+  (symbol "CONN_3_551331" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
     (property "Reference" "J" (at 0 6.31 0) (effects (font (size 1.27 1.27))))
-    (property "Value" "CONN_3_239713" (at 0 -6.31 0) (effects (font (size 1.27 1.27))))
+    (property "Value" "CONN_3_551331" (at 0 -6.31 0) (effects (font (size 1.27 1.27))))
     (property "Footprint" "TAF:TERM_3_P5.08" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (symbol "CONN_3_239713_0_1"
+    (symbol "CONN_3_551331_0_1"
       (rectangle (start -7.62 3.81) (end 7.62 -3.81) (stroke (width 0) (type default)) (fill (type background))))
-    (symbol "CONN_3_239713_1_1"
+    (symbol "CONN_3_551331_1_1"
       (pin passive line (at -10.16 1.270 0) (length 2.540) (name "OUT_XL_H" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
       (pin passive line (at -10.16 -1.270 0) (length 2.540) (name "OUT_XL_C" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
       (pin passive line (at 10.16 0.000 180) (length 2.540) (name "GND" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))
     )
   )
-  (symbol "CONN_3_628421" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
+  (symbol "CONN_3_260448" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
     (property "Reference" "J" (at 0 6.31 0) (effects (font (size 1.27 1.27))))
-    (property "Value" "CONN_3_628421" (at 0 -6.31 0) (effects (font (size 1.27 1.27))))
+    (property "Value" "CONN_3_260448" (at 0 -6.31 0) (effects (font (size 1.27 1.27))))
     (property "Footprint" "TAF:TERM_3_P5.08" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (symbol "CONN_3_628421_0_1"
+    (symbol "CONN_3_260448_0_1"
       (rectangle (start -7.62 3.81) (end 7.62 -3.81) (stroke (width 0) (type default)) (fill (type background))))
-    (symbol "CONN_3_628421_1_1"
+    (symbol "CONN_3_260448_1_1"
       (pin passive line (at -10.16 1.270 0) (length 2.540) (name "OUT_XR_H" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
       (pin passive line (at -10.16 -1.270 0) (length 2.540) (name "OUT_XR_C" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
       (pin passive line (at 10.16 0.000 180) (length 2.540) (name "GND" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))
     )
   )
-  (symbol "CONN_6_817421" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
+  (symbol "CONN_6_233587" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
     (property "Reference" "J" (at 0 7.58 0) (effects (font (size 1.27 1.27))))
-    (property "Value" "CONN_6_817421" (at 0 -7.58 0) (effects (font (size 1.27 1.27))))
+    (property "Value" "CONN_6_233587" (at 0 -7.58 0) (effects (font (size 1.27 1.27))))
     (property "Footprint" "TAF:TERM_6_P5.08" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (symbol "CONN_6_817421_0_1"
+    (symbol "CONN_6_233587_0_1"
       (rectangle (start -7.62 5.08) (end 7.62 -5.08) (stroke (width 0) (type default)) (fill (type background))))
-    (symbol "CONN_6_817421_1_1"
+    (symbol "CONN_6_233587_1_1"
       (pin passive line (at -10.16 2.540 0) (length 2.540) (name "TB_L" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
       (pin passive line (at -10.16 0.000 0) (length 2.540) (name "BW_L" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
       (pin passive line (at -10.16 -2.540 0) (length 2.540) (name "BB_L" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))
@@ -800,14 +800,14 @@
       (pin passive line (at 10.16 -2.540 180) (length 2.540) (name "TL_L" (effects (font (size 1.27 1.27)))) (number "6" (effects (font (size 1.27 1.27)))))
     )
   )
-  (symbol "CONN_6_711569" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
+  (symbol "CONN_6_301903" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
     (property "Reference" "J" (at 0 7.58 0) (effects (font (size 1.27 1.27))))
-    (property "Value" "CONN_6_711569" (at 0 -7.58 0) (effects (font (size 1.27 1.27))))
+    (property "Value" "CONN_6_301903" (at 0 -7.58 0) (effects (font (size 1.27 1.27))))
     (property "Footprint" "TAF:TERM_6_P5.08" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (symbol "CONN_6_711569_0_1"
+    (symbol "CONN_6_301903_0_1"
       (rectangle (start -7.62 5.08) (end 7.62 -5.08) (stroke (width 0) (type default)) (fill (type background))))
-    (symbol "CONN_6_711569_1_1"
+    (symbol "CONN_6_301903_1_1"
       (pin passive line (at -10.16 2.540 0) (length 2.540) (name "TB_R" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
       (pin passive line (at -10.16 0.000 0) (length 2.540) (name "BW_R" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
       (pin passive line (at -10.16 -2.540 0) (length 2.540) (name "BB_R" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))
@@ -816,14 +816,14 @@
       (pin passive line (at 10.16 -2.540 180) (length 2.540) (name "TL_R" (effects (font (size 1.27 1.27)))) (number "6" (effects (font (size 1.27 1.27)))))
     )
   )
-  (symbol "CONN_5_288514" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
+  (symbol "CONN_5_880107" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
     (property "Reference" "J" (at 0 7.58 0) (effects (font (size 1.27 1.27))))
-    (property "Value" "CONN_5_288514" (at 0 -7.58 0) (effects (font (size 1.27 1.27))))
+    (property "Value" "CONN_5_880107" (at 0 -7.58 0) (effects (font (size 1.27 1.27))))
     (property "Footprint" "TAF:TERM_5_P5.08" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (symbol "CONN_5_288514_0_1"
+    (symbol "CONN_5_880107_0_1"
       (rectangle (start -7.62 5.08) (end 7.62 -5.08) (stroke (width 0) (type default)) (fill (type background))))
-    (symbol "CONN_5_288514_1_1"
+    (symbol "CONN_5_880107_1_1"
       (pin passive line (at -10.16 2.540 0) (length 2.540) (name "ENC_A" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
       (pin passive line (at -10.16 0.000 0) (length 2.540) (name "ENC_B" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
       (pin passive line (at -10.16 -2.540 0) (length 2.540) (name "ENC_SW" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))
@@ -831,39 +831,39 @@
       (pin passive line (at 10.16 -1.270 180) (length 2.540) (name "GND" (effects (font (size 1.27 1.27)))) (number "5" (effects (font (size 1.27 1.27)))))
     )
   )
-  (symbol "CONN_3_249052" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
+  (symbol "CONN_3_326096" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
     (property "Reference" "J" (at 0 6.31 0) (effects (font (size 1.27 1.27))))
-    (property "Value" "CONN_3_249052" (at 0 -6.31 0) (effects (font (size 1.27 1.27))))
+    (property "Value" "CONN_3_326096" (at 0 -6.31 0) (effects (font (size 1.27 1.27))))
     (property "Footprint" "TAF:TERM_3_P5.08" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (symbol "CONN_3_249052_0_1"
+    (symbol "CONN_3_326096_0_1"
       (rectangle (start -7.62 3.81) (end 7.62 -3.81) (stroke (width 0) (type default)) (fill (type background))))
-    (symbol "CONN_3_249052_1_1"
+    (symbol "CONN_3_326096_1_1"
       (pin passive line (at -10.16 1.270 0) (length 2.540) (name "IR_OUT" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
       (pin passive line (at -10.16 -1.270 0) (length 2.540) (name "GND" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
       (pin passive line (at 10.16 0.000 180) (length 2.540) (name "+3V3" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))
     )
   )
-  (symbol "CONN_2_561013" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
+  (symbol "CONN_2_139125" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
     (property "Reference" "J" (at 0 5.04 0) (effects (font (size 1.27 1.27))))
-    (property "Value" "CONN_2_561013" (at 0 -5.04 0) (effects (font (size 1.27 1.27))))
+    (property "Value" "CONN_2_139125" (at 0 -5.04 0) (effects (font (size 1.27 1.27))))
     (property "Footprint" "TAF:TERM_2_P5.08" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (symbol "CONN_2_561013_0_1"
+    (symbol "CONN_2_139125_0_1"
       (rectangle (start -7.62 2.54) (end 7.62 -2.54) (stroke (width 0) (type default)) (fill (type background))))
-    (symbol "CONN_2_561013_1_1"
+    (symbol "CONN_2_139125_1_1"
       (pin passive line (at -10.16 0.000 0) (length 2.540) (name "SW_DIRECT" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
       (pin passive line (at 10.16 0.000 180) (length 2.540) (name "GND" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
     )
   )
-  (symbol "IC_17_327186" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
+  (symbol "IC_17_97414" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
     (property "Reference" "U" (at 0 15.20 0) (effects (font (size 1.27 1.27))))
-    (property "Value" "IC_17_327186" (at 0 -15.20 0) (effects (font (size 1.27 1.27))))
+    (property "Value" "IC_17_97414" (at 0 -15.20 0) (effects (font (size 1.27 1.27))))
     (property "Footprint" "TAF:HDR_1x17" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (symbol "IC_17_327186_0_1"
+    (symbol "IC_17_97414_0_1"
       (rectangle (start -7.62 12.7) (end 7.62 -12.7) (stroke (width 0) (type default)) (fill (type background))))
-    (symbol "IC_17_327186_1_1"
+    (symbol "IC_17_97414_1_1"
       (pin passive line (at -10.16 10.160 0) (length 2.540) (name "HVAC_A" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
       (pin passive line (at -10.16 7.620 0) (length 2.540) (name "HVAC_CT" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
       (pin passive line (at -10.16 5.080 0) (length 2.540) (name "HVAC_B" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))

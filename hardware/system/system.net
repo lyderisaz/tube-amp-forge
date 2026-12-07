@@ -2,7 +2,7 @@
 <export version="E">
   <design>
     <source>/home/runner/work/tube-amp-forge/tube-amp-forge/hardware/system/system.kicad_sch</source>
-    <date>2026-12-07T16:20:10</date>
+    <date>2026-12-07T16:31:34</date>
     <tool>Eeschema 10.0.8-10.0.8~ubuntu24.04.1</tool>
     <sheet number="1" name="/" tstamps="/">
       <title_block>
@@ -32,7 +32,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="IC_2_778938" description=""/>
+      <libsource lib="TAF" part="IC_2_751933" description=""/>
       <property name="Sheetname" value="Root"/>
       <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -54,7 +54,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="IC_7_381333" description=""/>
+      <libsource lib="TAF" part="IC_7_420082" description=""/>
       <property name="Sheetname" value="Root"/>
       <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -81,7 +81,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="IC_4_225949" description=""/>
+      <libsource lib="TAF" part="IC_4_654014" description=""/>
       <property name="Sheetname" value="Root"/>
       <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -105,7 +105,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="IC_7_388137" description=""/>
+      <libsource lib="TAF" part="IC_7_378311" description=""/>
       <property name="Sheetname" value="Root"/>
       <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -132,7 +132,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="IC_9_804659" description=""/>
+      <libsource lib="TAF" part="IC_9_789232" description=""/>
       <property name="Sheetname" value="Root"/>
       <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -161,7 +161,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="IC_5_288514" description=""/>
+      <libsource lib="TAF" part="IC_5_880107" description=""/>
       <property name="Sheetname" value="Root"/>
       <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -186,7 +186,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="IC_3_249052" description=""/>
+      <libsource lib="TAF" part="IC_3_326096" description=""/>
       <property name="Sheetname" value="Root"/>
       <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -209,7 +209,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="IC_2_561013" description=""/>
+      <libsource lib="TAF" part="IC_2_139125" description=""/>
       <property name="Sheetname" value="Root"/>
       <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -231,7 +231,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="IC_2_571360" description=""/>
+      <libsource lib="TAF" part="IC_2_900765" description=""/>
       <property name="Sheetname" value="Root"/>
       <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -253,7 +253,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="IC_3_226939" description=""/>
+      <libsource lib="TAF" part="IC_3_398621" description=""/>
       <property name="Sheetname" value="Root"/>
       <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -276,7 +276,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="IC_3_247652" description=""/>
+      <libsource lib="TAF" part="IC_3_130902" description=""/>
       <property name="Sheetname" value="Root"/>
       <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -299,7 +299,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="IC_3_679888" description=""/>
+      <libsource lib="TAF" part="IC_3_478673" description=""/>
       <property name="Sheetname" value="Root"/>
       <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -322,7 +322,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="IC_9_804659" description=""/>
+      <libsource lib="TAF" part="IC_9_789232" description=""/>
       <property name="Sheetname" value="Root"/>
       <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -351,7 +351,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="IC_3_588214" description=""/>
+      <libsource lib="TAF" part="IC_3_258325" description=""/>
       <property name="Sheetname" value="Root"/>
       <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -374,7 +374,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="IC_3_708882" description=""/>
+      <libsource lib="TAF" part="IC_3_671835" description=""/>
       <property name="Sheetname" value="Root"/>
       <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -397,7 +397,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="IC_2_160262" description=""/>
+      <libsource lib="TAF" part="IC_2_943464" description=""/>
       <property name="Sheetname" value="Root"/>
       <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -419,7 +419,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="IC_2_770952" description=""/>
+      <libsource lib="TAF" part="IC_2_348726" description=""/>
       <property name="Sheetname" value="Root"/>
       <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -441,7 +441,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="IC_3_297760" description=""/>
+      <libsource lib="TAF" part="IC_3_57024" description=""/>
       <property name="Sheetname" value="Root"/>
       <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -464,7 +464,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="IC_6_690173" description=""/>
+      <libsource lib="TAF" part="IC_6_558981" description=""/>
       <property name="Sheetname" value="Root"/>
       <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -490,7 +490,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="IC_6_827232" description=""/>
+      <libsource lib="TAF" part="IC_6_725327" description=""/>
       <property name="Sheetname" value="Root"/>
       <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -516,7 +516,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="IC_4_303847" description=""/>
+      <libsource lib="TAF" part="IC_4_25419" description=""/>
       <property name="Sheetname" value="Root"/>
       <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -540,7 +540,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="IC_2_860983" description=""/>
+      <libsource lib="TAF" part="IC_2_775901" description=""/>
       <property name="Sheetname" value="Root"/>
       <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -562,7 +562,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="IC_2_160262" description=""/>
+      <libsource lib="TAF" part="IC_2_943464" description=""/>
       <property name="Sheetname" value="Root"/>
       <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -584,7 +584,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="IC_2_770952" description=""/>
+      <libsource lib="TAF" part="IC_2_348726" description=""/>
       <property name="Sheetname" value="Root"/>
       <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -606,7 +606,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="IC_3_297760" description=""/>
+      <libsource lib="TAF" part="IC_3_57024" description=""/>
       <property name="Sheetname" value="Root"/>
       <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -629,7 +629,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="IC_6_690173" description=""/>
+      <libsource lib="TAF" part="IC_6_558981" description=""/>
       <property name="Sheetname" value="Root"/>
       <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -655,7 +655,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="IC_6_827232" description=""/>
+      <libsource lib="TAF" part="IC_6_725327" description=""/>
       <property name="Sheetname" value="Root"/>
       <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -681,7 +681,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="IC_4_303847" description=""/>
+      <libsource lib="TAF" part="IC_4_25419" description=""/>
       <property name="Sheetname" value="Root"/>
       <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -705,7 +705,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="IC_2_860983" description=""/>
+      <libsource lib="TAF" part="IC_2_775901" description=""/>
       <property name="Sheetname" value="Root"/>
       <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -727,7 +727,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="IC_2_589656" description=""/>
+      <libsource lib="TAF" part="IC_2_482486" description=""/>
       <property name="Sheetname" value="Root"/>
       <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -749,7 +749,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="IC_2_679456" description=""/>
+      <libsource lib="TAF" part="IC_2_373884" description=""/>
       <property name="Sheetname" value="Root"/>
       <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -771,7 +771,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="IC_2_103002" description=""/>
+      <libsource lib="TAF" part="IC_2_711767" description=""/>
       <property name="Sheetname" value="Root"/>
       <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -793,7 +793,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="IC_2_381180" description=""/>
+      <libsource lib="TAF" part="IC_2_264711" description=""/>
       <property name="Sheetname" value="Root"/>
       <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -815,7 +815,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="IC_7_88529" description=""/>
+      <libsource lib="TAF" part="IC_7_293028" description=""/>
       <property name="Sheetname" value="Root"/>
       <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -842,7 +842,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="IC_3_855070" description=""/>
+      <libsource lib="TAF" part="IC_3_382427" description=""/>
       <property name="Sheetname" value="Root"/>
       <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -865,7 +865,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="IC_3_350852" description=""/>
+      <libsource lib="TAF" part="IC_3_333867" description=""/>
       <property name="Sheetname" value="Root"/>
       <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -888,7 +888,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="IC_3_457891" description=""/>
+      <libsource lib="TAF" part="IC_3_84003" description=""/>
       <property name="Sheetname" value="Root"/>
       <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -911,7 +911,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="IC_7_102437" description=""/>
+      <libsource lib="TAF" part="IC_7_559613" description=""/>
       <property name="Sheetname" value="Root"/>
       <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -938,7 +938,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="IC_2_714190" description=""/>
+      <libsource lib="TAF" part="IC_2_7993" description=""/>
       <property name="Sheetname" value="Root"/>
       <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -960,7 +960,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="IC_2_441008" description=""/>
+      <libsource lib="TAF" part="IC_2_421739" description=""/>
       <property name="Sheetname" value="Root"/>
       <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -982,7 +982,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="IC_6_608103" description=""/>
+      <libsource lib="TAF" part="IC_6_132730" description=""/>
       <property name="Sheetname" value="Root"/>
       <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -1008,7 +1008,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="IC_2_714190" description=""/>
+      <libsource lib="TAF" part="IC_2_7993" description=""/>
       <property name="Sheetname" value="Root"/>
       <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -1030,7 +1030,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="IC_2_441008" description=""/>
+      <libsource lib="TAF" part="IC_2_421739" description=""/>
       <property name="Sheetname" value="Root"/>
       <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -1052,7 +1052,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="IC_6_608103" description=""/>
+      <libsource lib="TAF" part="IC_6_132730" description=""/>
       <property name="Sheetname" value="Root"/>
       <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -1078,7 +1078,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="IC_3_455329" description=""/>
+      <libsource lib="TAF" part="IC_3_940348" description=""/>
       <property name="Sheetname" value="Root"/>
       <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -1101,7 +1101,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="IC_2_706855" description=""/>
+      <libsource lib="TAF" part="IC_2_880548" description=""/>
       <property name="Sheetname" value="Root"/>
       <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -1123,7 +1123,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="IC_2_91344" description=""/>
+      <libsource lib="TAF" part="IC_2_647380" description=""/>
       <property name="Sheetname" value="Root"/>
       <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -1145,7 +1145,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="IC_2_740091" description=""/>
+      <libsource lib="TAF" part="IC_2_792022" description=""/>
       <property name="Sheetname" value="Root"/>
       <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -1167,7 +1167,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="IC_2_707666" description=""/>
+      <libsource lib="TAF" part="IC_2_384629" description=""/>
       <property name="Sheetname" value="Root"/>
       <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -1189,7 +1189,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="IC_7_790273" description=""/>
+      <libsource lib="TAF" part="IC_7_330333" description=""/>
       <property name="Sheetname" value="Root"/>
       <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -1216,7 +1216,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="IC_3_468047" description=""/>
+      <libsource lib="TAF" part="IC_3_845762" description=""/>
       <property name="Sheetname" value="Root"/>
       <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -1239,7 +1239,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="IC_6_923648" description=""/>
+      <libsource lib="TAF" part="IC_6_271384" description=""/>
       <property name="Sheetname" value="Root"/>
       <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -1265,7 +1265,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="IC_4_873722" description=""/>
+      <libsource lib="TAF" part="IC_4_441026" description=""/>
       <property name="Sheetname" value="Root"/>
       <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -1289,7 +1289,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="CONN_3_130596" description=""/>
+      <libsource lib="TAF" part="CONN_3_168226" description=""/>
       <property name="Sheetname" value="Root"/>
       <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -1312,7 +1312,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="CONN_2_571360" description=""/>
+      <libsource lib="TAF" part="CONN_2_900765" description=""/>
       <property name="Sheetname" value="Root"/>
       <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -1334,7 +1334,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="CONN_2_561013" description=""/>
+      <libsource lib="TAF" part="CONN_2_139125" description=""/>
       <property name="Sheetname" value="Root"/>
       <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -1356,7 +1356,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="CONN_5_288514" description=""/>
+      <libsource lib="TAF" part="CONN_5_880107" description=""/>
       <property name="Sheetname" value="Root"/>
       <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -1381,7 +1381,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="CONN_3_249052" description=""/>
+      <libsource lib="TAF" part="CONN_3_326096" description=""/>
       <property name="Sheetname" value="Root"/>
       <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -1404,7 +1404,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="CONN_3_457931" description=""/>
+      <libsource lib="TAF" part="CONN_3_569594" description=""/>
       <property name="Sheetname" value="Root"/>
       <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -1427,7 +1427,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="CONN_3_746695" description=""/>
+      <libsource lib="TAF" part="CONN_3_917279" description=""/>
       <property name="Sheetname" value="Root"/>
       <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -1450,7 +1450,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="CONN_4_807449" description=""/>
+      <libsource lib="TAF" part="CONN_4_781756" description=""/>
       <property name="Sheetname" value="Root"/>
       <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -1474,7 +1474,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="CONN_3_91673" description=""/>
+      <libsource lib="TAF" part="CONN_3_972545" description=""/>
       <property name="Sheetname" value="Root"/>
       <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -1497,7 +1497,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="CONN_3_31446" description=""/>
+      <libsource lib="TAF" part="CONN_3_600461" description=""/>
       <property name="Sheetname" value="Root"/>
       <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -1520,7 +1520,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="CONN_3_239713" description=""/>
+      <libsource lib="TAF" part="CONN_3_551331" description=""/>
       <property name="Sheetname" value="Root"/>
       <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -1543,7 +1543,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="CONN_3_628421" description=""/>
+      <libsource lib="TAF" part="CONN_3_260448" description=""/>
       <property name="Sheetname" value="Root"/>
       <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -1566,7 +1566,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="CONN_3_60957" description=""/>
+      <libsource lib="TAF" part="CONN_3_133890" description=""/>
       <property name="Sheetname" value="Root"/>
       <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -1589,7 +1589,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="CONN_6_817421" description=""/>
+      <libsource lib="TAF" part="CONN_6_233587" description=""/>
       <property name="Sheetname" value="Root"/>
       <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -1615,7 +1615,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="CONN_6_711569" description=""/>
+      <libsource lib="TAF" part="CONN_6_301903" description=""/>
       <property name="Sheetname" value="Root"/>
       <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -1641,7 +1641,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="IC_17_327186" description=""/>
+      <libsource lib="TAF" part="IC_17_97414" description=""/>
       <property name="Sheetname" value="Root"/>
       <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -1678,7 +1678,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="IC_3_457931" description=""/>
+      <libsource lib="TAF" part="IC_3_569594" description=""/>
       <property name="Sheetname" value="Root"/>
       <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -1701,7 +1701,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="IC_3_746695" description=""/>
+      <libsource lib="TAF" part="IC_3_917279" description=""/>
       <property name="Sheetname" value="Root"/>
       <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -1724,7 +1724,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="IC_3_139609" description=""/>
+      <libsource lib="TAF" part="IC_3_452019" description=""/>
       <property name="Sheetname" value="Root"/>
       <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -1747,7 +1747,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="IC_3_130596" description=""/>
+      <libsource lib="TAF" part="IC_3_168226" description=""/>
       <property name="Sheetname" value="Root"/>
       <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -1770,7 +1770,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="IC_3_60957" description=""/>
+      <libsource lib="TAF" part="IC_3_133890" description=""/>
       <property name="Sheetname" value="Root"/>
       <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -1793,7 +1793,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="IC_3_588214" description=""/>
+      <libsource lib="TAF" part="IC_3_258325" description=""/>
       <property name="Sheetname" value="Root"/>
       <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -1816,7 +1816,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="IC_7_843479" description=""/>
+      <libsource lib="TAF" part="IC_7_321976" description=""/>
       <property name="Sheetname" value="Root"/>
       <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -1837,10 +1837,10 @@
     </comp>
   </components>
   <libparts>
-    <libpart lib="TAF" part="CONN_2_561013">
+    <libpart lib="TAF" part="CONN_2_139125">
       <fields>
         <field name="Reference">J</field>
-        <field name="Value">CONN_2_561013</field>
+        <field name="Value">CONN_2_139125</field>
         <field name="Footprint">TAF:TERM_2_P5.08</field>
         <field name="Datasheet"/>
         <field name="Description"/>
@@ -1850,10 +1850,10 @@
         <pin num="2" name="GND" type="passive"/>
       </pins>
     </libpart>
-    <libpart lib="TAF" part="CONN_2_571360">
+    <libpart lib="TAF" part="CONN_2_900765">
       <fields>
         <field name="Reference">J</field>
-        <field name="Value">CONN_2_571360</field>
+        <field name="Value">CONN_2_900765</field>
         <field name="Footprint">TAF:TERM_2_P5.08</field>
         <field name="Datasheet"/>
         <field name="Description"/>
@@ -1863,80 +1863,10 @@
         <pin num="2" name="GND" type="passive"/>
       </pins>
     </libpart>
-    <libpart lib="TAF" part="CONN_3_130596">
+    <libpart lib="TAF" part="CONN_3_133890">
       <fields>
         <field name="Reference">J</field>
-        <field name="Value">CONN_3_130596</field>
-        <field name="Footprint">TAF:TERM_3_P5.08</field>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <pins>
-        <pin num="1" name="BT_L" type="passive"/>
-        <pin num="2" name="BT_R" type="passive"/>
-        <pin num="3" name="GND" type="passive"/>
-      </pins>
-    </libpart>
-    <libpart lib="TAF" part="CONN_3_239713">
-      <fields>
-        <field name="Reference">J</field>
-        <field name="Value">CONN_3_239713</field>
-        <field name="Footprint">TAF:TERM_3_P5.08</field>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <pins>
-        <pin num="1" name="OUT_XL_H" type="passive"/>
-        <pin num="2" name="OUT_XL_C" type="passive"/>
-        <pin num="3" name="GND" type="passive"/>
-      </pins>
-    </libpart>
-    <libpart lib="TAF" part="CONN_3_249052">
-      <fields>
-        <field name="Reference">J</field>
-        <field name="Value">CONN_3_249052</field>
-        <field name="Footprint">TAF:TERM_3_P5.08</field>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <pins>
-        <pin num="1" name="IR_OUT" type="passive"/>
-        <pin num="2" name="GND" type="passive"/>
-        <pin num="3" name="+3V3" type="passive"/>
-      </pins>
-    </libpart>
-    <libpart lib="TAF" part="CONN_3_31446">
-      <fields>
-        <field name="Reference">J</field>
-        <field name="Value">CONN_3_31446</field>
-        <field name="Footprint">TAF:TERM_3_P5.08</field>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <pins>
-        <pin num="1" name="OUT_RCA_L" type="passive"/>
-        <pin num="2" name="OUT_RCA_R" type="passive"/>
-        <pin num="3" name="GND" type="passive"/>
-      </pins>
-    </libpart>
-    <libpart lib="TAF" part="CONN_3_457931">
-      <fields>
-        <field name="Reference">J</field>
-        <field name="Value">CONN_3_457931</field>
-        <field name="Footprint">TAF:TERM_3_P5.08</field>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <pins>
-        <pin num="1" name="LINE1_L" type="passive"/>
-        <pin num="2" name="LINE1_R" type="passive"/>
-        <pin num="3" name="GND" type="passive"/>
-      </pins>
-    </libpart>
-    <libpart lib="TAF" part="CONN_3_60957">
-      <fields>
-        <field name="Reference">J</field>
-        <field name="Value">CONN_3_60957</field>
+        <field name="Value">CONN_3_133890</field>
         <field name="Footprint">TAF:TERM_3_P5.08</field>
         <field name="Datasheet"/>
         <field name="Description"/>
@@ -1947,10 +1877,24 @@
         <pin num="3" name="GND" type="passive"/>
       </pins>
     </libpart>
-    <libpart lib="TAF" part="CONN_3_628421">
+    <libpart lib="TAF" part="CONN_3_168226">
       <fields>
         <field name="Reference">J</field>
-        <field name="Value">CONN_3_628421</field>
+        <field name="Value">CONN_3_168226</field>
+        <field name="Footprint">TAF:TERM_3_P5.08</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="BT_L" type="passive"/>
+        <pin num="2" name="BT_R" type="passive"/>
+        <pin num="3" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="TAF" part="CONN_3_260448">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">CONN_3_260448</field>
         <field name="Footprint">TAF:TERM_3_P5.08</field>
         <field name="Datasheet"/>
         <field name="Description"/>
@@ -1961,10 +1905,66 @@
         <pin num="3" name="GND" type="passive"/>
       </pins>
     </libpart>
-    <libpart lib="TAF" part="CONN_3_746695">
+    <libpart lib="TAF" part="CONN_3_326096">
       <fields>
         <field name="Reference">J</field>
-        <field name="Value">CONN_3_746695</field>
+        <field name="Value">CONN_3_326096</field>
+        <field name="Footprint">TAF:TERM_3_P5.08</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="IR_OUT" type="passive"/>
+        <pin num="2" name="GND" type="passive"/>
+        <pin num="3" name="+3V3" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="TAF" part="CONN_3_551331">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">CONN_3_551331</field>
+        <field name="Footprint">TAF:TERM_3_P5.08</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="OUT_XL_H" type="passive"/>
+        <pin num="2" name="OUT_XL_C" type="passive"/>
+        <pin num="3" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="TAF" part="CONN_3_569594">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">CONN_3_569594</field>
+        <field name="Footprint">TAF:TERM_3_P5.08</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="LINE1_L" type="passive"/>
+        <pin num="2" name="LINE1_R" type="passive"/>
+        <pin num="3" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="TAF" part="CONN_3_600461">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">CONN_3_600461</field>
+        <field name="Footprint">TAF:TERM_3_P5.08</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="OUT_RCA_L" type="passive"/>
+        <pin num="2" name="OUT_RCA_R" type="passive"/>
+        <pin num="3" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="TAF" part="CONN_3_917279">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">CONN_3_917279</field>
         <field name="Footprint">TAF:TERM_3_P5.08</field>
         <field name="Datasheet"/>
         <field name="Description"/>
@@ -1975,10 +1975,10 @@
         <pin num="3" name="GND" type="passive"/>
       </pins>
     </libpart>
-    <libpart lib="TAF" part="CONN_3_91673">
+    <libpart lib="TAF" part="CONN_3_972545">
       <fields>
         <field name="Reference">J</field>
-        <field name="Value">CONN_3_91673</field>
+        <field name="Value">CONN_3_972545</field>
         <field name="Footprint">TAF:TERM_3_P5.08</field>
         <field name="Datasheet"/>
         <field name="Description"/>
@@ -1989,10 +1989,10 @@
         <pin num="3" name="GND" type="passive"/>
       </pins>
     </libpart>
-    <libpart lib="TAF" part="CONN_4_807449">
+    <libpart lib="TAF" part="CONN_4_781756">
       <fields>
         <field name="Reference">J</field>
-        <field name="Value">CONN_4_807449</field>
+        <field name="Value">CONN_4_781756</field>
         <field name="Footprint">TAF:TERM_4_P5.08</field>
         <field name="Datasheet"/>
         <field name="Description"/>
@@ -2004,10 +2004,10 @@
         <pin num="4" name="MCG_R" type="passive"/>
       </pins>
     </libpart>
-    <libpart lib="TAF" part="CONN_5_288514">
+    <libpart lib="TAF" part="CONN_5_880107">
       <fields>
         <field name="Reference">J</field>
-        <field name="Value">CONN_5_288514</field>
+        <field name="Value">CONN_5_880107</field>
         <field name="Footprint">TAF:TERM_5_P5.08</field>
         <field name="Datasheet"/>
         <field name="Description"/>
@@ -2020,27 +2020,10 @@
         <pin num="5" name="GND" type="passive"/>
       </pins>
     </libpart>
-    <libpart lib="TAF" part="CONN_6_711569">
+    <libpart lib="TAF" part="CONN_6_233587">
       <fields>
         <field name="Reference">J</field>
-        <field name="Value">CONN_6_711569</field>
-        <field name="Footprint">TAF:TERM_6_P5.08</field>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <pins>
-        <pin num="1" name="TB_R" type="passive"/>
-        <pin num="2" name="BW_R" type="passive"/>
-        <pin num="3" name="BB_R" type="passive"/>
-        <pin num="4" name="TT_R" type="passive"/>
-        <pin num="5" name="TO_R" type="passive"/>
-        <pin num="6" name="TL_R" type="passive"/>
-      </pins>
-    </libpart>
-    <libpart lib="TAF" part="CONN_6_817421">
-      <fields>
-        <field name="Reference">J</field>
-        <field name="Value">CONN_6_817421</field>
+        <field name="Value">CONN_6_233587</field>
         <field name="Footprint">TAF:TERM_6_P5.08</field>
         <field name="Datasheet"/>
         <field name="Description"/>
@@ -2054,10 +2037,27 @@
         <pin num="6" name="TL_L" type="passive"/>
       </pins>
     </libpart>
-    <libpart lib="TAF" part="IC_17_327186">
+    <libpart lib="TAF" part="CONN_6_301903">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">CONN_6_301903</field>
+        <field name="Footprint">TAF:TERM_6_P5.08</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="TB_R" type="passive"/>
+        <pin num="2" name="BW_R" type="passive"/>
+        <pin num="3" name="BB_R" type="passive"/>
+        <pin num="4" name="TT_R" type="passive"/>
+        <pin num="5" name="TO_R" type="passive"/>
+        <pin num="6" name="TL_R" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="TAF" part="IC_17_97414">
       <fields>
         <field name="Reference">U</field>
-        <field name="Value">IC_17_327186</field>
+        <field name="Value">IC_17_97414</field>
         <field name="Footprint">TAF:HDR_1x17</field>
         <field name="Datasheet"/>
         <field name="Description"/>
@@ -2082,62 +2082,10 @@
         <pin num="17" name="HEATB_2" type="passive"/>
       </pins>
     </libpart>
-    <libpart lib="TAF" part="IC_2_103002">
+    <libpart lib="TAF" part="IC_2_139125">
       <fields>
         <field name="Reference">U</field>
-        <field name="Value">IC_2_103002</field>
-        <field name="Footprint">TAF:HDR_1x2</field>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <pins>
-        <pin num="1" name="MC_R" type="passive"/>
-        <pin num="2" name="MCG_R" type="passive"/>
-      </pins>
-    </libpart>
-    <libpart lib="TAF" part="IC_2_160262">
-      <fields>
-        <field name="Reference">U</field>
-        <field name="Value">IC_2_160262</field>
-        <field name="Footprint">TAF:HDR_1x2</field>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <pins>
-        <pin num="1" name="LIN" type="passive"/>
-        <pin num="2" name="GND" type="passive"/>
-      </pins>
-    </libpart>
-    <libpart lib="TAF" part="IC_2_381180">
-      <fields>
-        <field name="Reference">U</field>
-        <field name="Value">IC_2_381180</field>
-        <field name="Footprint">TAF:HDR_1x2</field>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <pins>
-        <pin num="1" name="MM_R" type="passive"/>
-        <pin num="2" name="GND" type="passive"/>
-      </pins>
-    </libpart>
-    <libpart lib="TAF" part="IC_2_441008">
-      <fields>
-        <field name="Reference">U</field>
-        <field name="Value">IC_2_441008</field>
-        <field name="Footprint">TAF:HDR_1x2</field>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <pins>
-        <pin num="1" name="PH_OUT" type="passive"/>
-        <pin num="2" name="GND" type="passive"/>
-      </pins>
-    </libpart>
-    <libpart lib="TAF" part="IC_2_561013">
-      <fields>
-        <field name="Reference">U</field>
-        <field name="Value">IC_2_561013</field>
+        <field name="Value">IC_2_139125</field>
         <field name="Footprint">TAF:HDR_1x2</field>
         <field name="Datasheet"/>
         <field name="Description"/>
@@ -2147,101 +2095,23 @@
         <pin num="2" name="GND" type="passive"/>
       </pins>
     </libpart>
-    <libpart lib="TAF" part="IC_2_571360">
+    <libpart lib="TAF" part="IC_2_264711">
       <fields>
         <field name="Reference">U</field>
-        <field name="Value">IC_2_571360</field>
+        <field name="Value">IC_2_264711</field>
         <field name="Footprint">TAF:HDR_1x2</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <pins>
-        <pin num="1" name="+5V" type="passive"/>
+        <pin num="1" name="MM_R" type="passive"/>
         <pin num="2" name="GND" type="passive"/>
       </pins>
     </libpart>
-    <libpart lib="TAF" part="IC_2_589656">
+    <libpart lib="TAF" part="IC_2_348726">
       <fields>
         <field name="Reference">U</field>
-        <field name="Value">IC_2_589656</field>
-        <field name="Footprint">TAF:HDR_1x2</field>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <pins>
-        <pin num="1" name="MC_L" type="passive"/>
-        <pin num="2" name="MCG_L" type="passive"/>
-      </pins>
-    </libpart>
-    <libpart lib="TAF" part="IC_2_679456">
-      <fields>
-        <field name="Reference">U</field>
-        <field name="Value">IC_2_679456</field>
-        <field name="Footprint">TAF:HDR_1x2</field>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <pins>
-        <pin num="1" name="MM_L" type="passive"/>
-        <pin num="2" name="GND" type="passive"/>
-      </pins>
-    </libpart>
-    <libpart lib="TAF" part="IC_2_706855">
-      <fields>
-        <field name="Reference">U</field>
-        <field name="Value">IC_2_706855</field>
-        <field name="Footprint">TAF:HDR_1x2</field>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <pins>
-        <pin num="1" name="RECT_H1" type="passive"/>
-        <pin num="2" name="RECT_H2" type="passive"/>
-      </pins>
-    </libpart>
-    <libpart lib="TAF" part="IC_2_707666">
-      <fields>
-        <field name="Reference">U</field>
-        <field name="Value">IC_2_707666</field>
-        <field name="Footprint">TAF:HDR_1x2</field>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <pins>
-        <pin num="1" name="HEAT8_A" type="passive"/>
-        <pin num="2" name="HEAT8_B" type="passive"/>
-      </pins>
-    </libpart>
-    <libpart lib="TAF" part="IC_2_714190">
-      <fields>
-        <field name="Reference">U</field>
-        <field name="Value">IC_2_714190</field>
-        <field name="Footprint">TAF:HDR_1x2</field>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <pins>
-        <pin num="1" name="PH_IN" type="passive"/>
-        <pin num="2" name="GND" type="passive"/>
-      </pins>
-    </libpart>
-    <libpart lib="TAF" part="IC_2_740091">
-      <fields>
-        <field name="Reference">U</field>
-        <field name="Value">IC_2_740091</field>
-        <field name="Footprint">TAF:HDR_1x2</field>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <pins>
-        <pin num="1" name="V12AC_A" type="passive"/>
-        <pin num="2" name="V12AC_B" type="passive"/>
-      </pins>
-    </libpart>
-    <libpart lib="TAF" part="IC_2_770952">
-      <fields>
-        <field name="Reference">U</field>
-        <field name="Value">IC_2_770952</field>
+        <field name="Value">IC_2_348726</field>
         <field name="Footprint">TAF:HDR_1x2</field>
         <field name="Datasheet"/>
         <field name="Description"/>
@@ -2251,36 +2121,62 @@
         <pin num="2" name="GND" type="passive"/>
       </pins>
     </libpart>
-    <libpart lib="TAF" part="IC_2_778938">
+    <libpart lib="TAF" part="IC_2_373884">
       <fields>
         <field name="Reference">U</field>
-        <field name="Value">IC_2_778938</field>
+        <field name="Value">IC_2_373884</field>
         <field name="Footprint">TAF:HDR_1x2</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <pins>
-        <pin num="1" name="+12V" type="passive"/>
+        <pin num="1" name="MM_L" type="passive"/>
         <pin num="2" name="GND" type="passive"/>
       </pins>
     </libpart>
-    <libpart lib="TAF" part="IC_2_860983">
+    <libpart lib="TAF" part="IC_2_384629">
       <fields>
         <field name="Reference">U</field>
-        <field name="Value">IC_2_860983</field>
+        <field name="Value">IC_2_384629</field>
         <field name="Footprint">TAF:HDR_1x2</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <pins>
-        <pin num="1" name="+12V" type="passive"/>
-        <pin num="2" name="COIL_DIR" type="passive"/>
+        <pin num="1" name="HEAT8_A" type="passive"/>
+        <pin num="2" name="HEAT8_B" type="passive"/>
       </pins>
     </libpart>
-    <libpart lib="TAF" part="IC_2_91344">
+    <libpart lib="TAF" part="IC_2_421739">
       <fields>
         <field name="Reference">U</field>
-        <field name="Value">IC_2_91344</field>
+        <field name="Value">IC_2_421739</field>
+        <field name="Footprint">TAF:HDR_1x2</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="PH_OUT" type="passive"/>
+        <pin num="2" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="TAF" part="IC_2_482486">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">IC_2_482486</field>
+        <field name="Footprint">TAF:HDR_1x2</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="MC_L" type="passive"/>
+        <pin num="2" name="MCG_L" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="TAF" part="IC_2_647380">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">IC_2_647380</field>
         <field name="Footprint">TAF:HDR_1x2</field>
         <field name="Datasheet"/>
         <field name="Description"/>
@@ -2290,52 +2186,114 @@
         <pin num="2" name="NEGAC_B" type="passive"/>
       </pins>
     </libpart>
-    <libpart lib="TAF" part="IC_3_130596">
+    <libpart lib="TAF" part="IC_2_711767">
       <fields>
         <field name="Reference">U</field>
-        <field name="Value">IC_3_130596</field>
-        <field name="Footprint">TAF:HDR_1x3</field>
+        <field name="Value">IC_2_711767</field>
+        <field name="Footprint">TAF:HDR_1x2</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <pins>
-        <pin num="1" name="BT_L" type="passive"/>
-        <pin num="2" name="BT_R" type="passive"/>
-        <pin num="3" name="GND" type="passive"/>
+        <pin num="1" name="MC_R" type="passive"/>
+        <pin num="2" name="MCG_R" type="passive"/>
       </pins>
     </libpart>
-    <libpart lib="TAF" part="IC_3_139609">
+    <libpart lib="TAF" part="IC_2_751933">
       <fields>
         <field name="Reference">U</field>
-        <field name="Value">IC_3_139609</field>
-        <field name="Footprint">TAF:HDR_1x3</field>
+        <field name="Value">IC_2_751933</field>
+        <field name="Footprint">TAF:HDR_1x2</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <pins>
-        <pin num="1" name="PH_L" type="passive"/>
-        <pin num="2" name="PH_R" type="passive"/>
-        <pin num="3" name="GND" type="passive"/>
+        <pin num="1" name="+12V" type="passive"/>
+        <pin num="2" name="GND" type="passive"/>
       </pins>
     </libpart>
-    <libpart lib="TAF" part="IC_3_226939">
+    <libpart lib="TAF" part="IC_2_775901">
       <fields>
         <field name="Reference">U</field>
-        <field name="Value">IC_3_226939</field>
-        <field name="Footprint">TAF:HDR_1x3</field>
+        <field name="Value">IC_2_775901</field>
+        <field name="Footprint">TAF:HDR_1x2</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <pins>
-        <pin num="1" name="IND_L" type="passive"/>
-        <pin num="2" name="IND_R" type="passive"/>
-        <pin num="3" name="GND" type="passive"/>
+        <pin num="1" name="+12V" type="passive"/>
+        <pin num="2" name="COIL_DIR" type="passive"/>
       </pins>
     </libpart>
-    <libpart lib="TAF" part="IC_3_247652">
+    <libpart lib="TAF" part="IC_2_792022">
       <fields>
         <field name="Reference">U</field>
-        <field name="Value">IC_3_247652</field>
+        <field name="Value">IC_2_792022</field>
+        <field name="Footprint">TAF:HDR_1x2</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="V12AC_A" type="passive"/>
+        <pin num="2" name="V12AC_B" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="TAF" part="IC_2_7993">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">IC_2_7993</field>
+        <field name="Footprint">TAF:HDR_1x2</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="PH_IN" type="passive"/>
+        <pin num="2" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="TAF" part="IC_2_880548">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">IC_2_880548</field>
+        <field name="Footprint">TAF:HDR_1x2</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="RECT_H1" type="passive"/>
+        <pin num="2" name="RECT_H2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="TAF" part="IC_2_900765">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">IC_2_900765</field>
+        <field name="Footprint">TAF:HDR_1x2</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="+5V" type="passive"/>
+        <pin num="2" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="TAF" part="IC_2_943464">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">IC_2_943464</field>
+        <field name="Footprint">TAF:HDR_1x2</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="LIN" type="passive"/>
+        <pin num="2" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="TAF" part="IC_3_130902">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">IC_3_130902</field>
         <field name="Footprint">TAF:HDR_1x3</field>
         <field name="Datasheet"/>
         <field name="Description"/>
@@ -2346,122 +2304,10 @@
         <pin num="3" name="GND" type="passive"/>
       </pins>
     </libpart>
-    <libpart lib="TAF" part="IC_3_249052">
+    <libpart lib="TAF" part="IC_3_133890">
       <fields>
         <field name="Reference">U</field>
-        <field name="Value">IC_3_249052</field>
-        <field name="Footprint">TAF:HDR_1x3</field>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <pins>
-        <pin num="1" name="IR_OUT" type="passive"/>
-        <pin num="2" name="GND" type="passive"/>
-        <pin num="3" name="+3V3" type="passive"/>
-      </pins>
-    </libpart>
-    <libpart lib="TAF" part="IC_3_297760">
-      <fields>
-        <field name="Reference">U</field>
-        <field name="Value">IC_3_297760</field>
-        <field name="Footprint">TAF:HDR_1x3</field>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <pins>
-        <pin num="1" name="XA" type="passive"/>
-        <pin num="2" name="XB" type="passive"/>
-        <pin num="3" name="GND" type="passive"/>
-      </pins>
-    </libpart>
-    <libpart lib="TAF" part="IC_3_350852">
-      <fields>
-        <field name="Reference">U</field>
-        <field name="Value">IC_3_350852</field>
-        <field name="Footprint">TAF:HDR_1x3</field>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <pins>
-        <pin num="1" name="XL_H" type="passive"/>
-        <pin num="2" name="XL_C" type="passive"/>
-        <pin num="3" name="GND" type="passive"/>
-      </pins>
-    </libpart>
-    <libpart lib="TAF" part="IC_3_455329">
-      <fields>
-        <field name="Reference">U</field>
-        <field name="Value">IC_3_455329</field>
-        <field name="Footprint">TAF:HDR_1x3</field>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <pins>
-        <pin num="1" name="HVAC_A" type="passive"/>
-        <pin num="2" name="HVAC_CT" type="passive"/>
-        <pin num="3" name="HVAC_B" type="passive"/>
-      </pins>
-    </libpart>
-    <libpart lib="TAF" part="IC_3_457891">
-      <fields>
-        <field name="Reference">U</field>
-        <field name="Value">IC_3_457891</field>
-        <field name="Footprint">TAF:HDR_1x3</field>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <pins>
-        <pin num="1" name="XR_H" type="passive"/>
-        <pin num="2" name="XR_C" type="passive"/>
-        <pin num="3" name="GND" type="passive"/>
-      </pins>
-    </libpart>
-    <libpart lib="TAF" part="IC_3_457931">
-      <fields>
-        <field name="Reference">U</field>
-        <field name="Value">IC_3_457931</field>
-        <field name="Footprint">TAF:HDR_1x3</field>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <pins>
-        <pin num="1" name="LINE1_L" type="passive"/>
-        <pin num="2" name="LINE1_R" type="passive"/>
-        <pin num="3" name="GND" type="passive"/>
-      </pins>
-    </libpart>
-    <libpart lib="TAF" part="IC_3_468047">
-      <fields>
-        <field name="Reference">U</field>
-        <field name="Value">IC_3_468047</field>
-        <field name="Footprint">TAF:HDR_1x3</field>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <pins>
-        <pin num="1" name="HEATDC_P" type="passive"/>
-        <pin num="2" name="HEATDC_N" type="passive"/>
-        <pin num="3" name="ELEV" type="passive"/>
-      </pins>
-    </libpart>
-    <libpart lib="TAF" part="IC_3_588214">
-      <fields>
-        <field name="Reference">U</field>
-        <field name="Value">IC_3_588214</field>
-        <field name="Footprint">TAF:HDR_1x3</field>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <pins>
-        <pin num="1" name="L_IN" type="passive"/>
-        <pin num="2" name="R_IN" type="passive"/>
-        <pin num="3" name="GND" type="passive"/>
-      </pins>
-    </libpart>
-    <libpart lib="TAF" part="IC_3_60957">
-      <fields>
-        <field name="Reference">U</field>
-        <field name="Value">IC_3_60957</field>
+        <field name="Value">IC_3_133890</field>
         <field name="Footprint">TAF:HDR_1x3</field>
         <field name="Datasheet"/>
         <field name="Description"/>
@@ -2472,52 +2318,66 @@
         <pin num="3" name="GND" type="passive"/>
       </pins>
     </libpart>
-    <libpart lib="TAF" part="IC_3_679888">
+    <libpart lib="TAF" part="IC_3_168226">
       <fields>
         <field name="Reference">U</field>
-        <field name="Value">IC_3_679888</field>
+        <field name="Value">IC_3_168226</field>
         <field name="Footprint">TAF:HDR_1x3</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <pins>
-        <pin num="1" name="HEB_1" type="passive"/>
-        <pin num="2" name="HEB_2" type="passive"/>
-        <pin num="3" name="ELEV" type="passive"/>
-      </pins>
-    </libpart>
-    <libpart lib="TAF" part="IC_3_708882">
-      <fields>
-        <field name="Reference">U</field>
-        <field name="Value">IC_3_708882</field>
-        <field name="Footprint">TAF:HDR_1x3</field>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <pins>
-        <pin num="1" name="L_OUT" type="passive"/>
-        <pin num="2" name="R_OUT" type="passive"/>
+        <pin num="1" name="BT_L" type="passive"/>
+        <pin num="2" name="BT_R" type="passive"/>
         <pin num="3" name="GND" type="passive"/>
       </pins>
     </libpart>
-    <libpart lib="TAF" part="IC_3_746695">
+    <libpart lib="TAF" part="IC_3_258325">
       <fields>
         <field name="Reference">U</field>
-        <field name="Value">IC_3_746695</field>
+        <field name="Value">IC_3_258325</field>
         <field name="Footprint">TAF:HDR_1x3</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <pins>
-        <pin num="1" name="LINE2_L" type="passive"/>
-        <pin num="2" name="LINE2_R" type="passive"/>
+        <pin num="1" name="L_IN" type="passive"/>
+        <pin num="2" name="R_IN" type="passive"/>
         <pin num="3" name="GND" type="passive"/>
       </pins>
     </libpart>
-    <libpart lib="TAF" part="IC_3_855070">
+    <libpart lib="TAF" part="IC_3_326096">
       <fields>
         <field name="Reference">U</field>
-        <field name="Value">IC_3_855070</field>
+        <field name="Value">IC_3_326096</field>
+        <field name="Footprint">TAF:HDR_1x3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="IR_OUT" type="passive"/>
+        <pin num="2" name="GND" type="passive"/>
+        <pin num="3" name="+3V3" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="TAF" part="IC_3_333867">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">IC_3_333867</field>
+        <field name="Footprint">TAF:HDR_1x3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="XL_H" type="passive"/>
+        <pin num="2" name="XL_C" type="passive"/>
+        <pin num="3" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="TAF" part="IC_3_382427">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">IC_3_382427</field>
         <field name="Footprint">TAF:HDR_1x3</field>
         <field name="Datasheet"/>
         <field name="Description"/>
@@ -2528,25 +2388,150 @@
         <pin num="3" name="GND" type="passive"/>
       </pins>
     </libpart>
-    <libpart lib="TAF" part="IC_4_225949">
+    <libpart lib="TAF" part="IC_3_398621">
       <fields>
         <field name="Reference">U</field>
-        <field name="Value">IC_4_225949</field>
-        <field name="Footprint">TAF:HDR_1x4</field>
+        <field name="Value">IC_3_398621</field>
+        <field name="Footprint">TAF:HDR_1x3</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <pins>
-        <pin num="1" name="COIL_DIR_L" type="passive"/>
-        <pin num="2" name="COIL_DIR_R" type="passive"/>
-        <pin num="3" name="+12V" type="passive"/>
-        <pin num="4" name="GND" type="passive"/>
+        <pin num="1" name="IND_L" type="passive"/>
+        <pin num="2" name="IND_R" type="passive"/>
+        <pin num="3" name="GND" type="passive"/>
       </pins>
     </libpart>
-    <libpart lib="TAF" part="IC_4_303847">
+    <libpart lib="TAF" part="IC_3_452019">
       <fields>
         <field name="Reference">U</field>
-        <field name="Value">IC_4_303847</field>
+        <field name="Value">IC_3_452019</field>
+        <field name="Footprint">TAF:HDR_1x3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="PH_L" type="passive"/>
+        <pin num="2" name="PH_R" type="passive"/>
+        <pin num="3" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="TAF" part="IC_3_478673">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">IC_3_478673</field>
+        <field name="Footprint">TAF:HDR_1x3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="HEB_1" type="passive"/>
+        <pin num="2" name="HEB_2" type="passive"/>
+        <pin num="3" name="ELEV" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="TAF" part="IC_3_569594">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">IC_3_569594</field>
+        <field name="Footprint">TAF:HDR_1x3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="LINE1_L" type="passive"/>
+        <pin num="2" name="LINE1_R" type="passive"/>
+        <pin num="3" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="TAF" part="IC_3_57024">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">IC_3_57024</field>
+        <field name="Footprint">TAF:HDR_1x3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="XA" type="passive"/>
+        <pin num="2" name="XB" type="passive"/>
+        <pin num="3" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="TAF" part="IC_3_671835">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">IC_3_671835</field>
+        <field name="Footprint">TAF:HDR_1x3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="L_OUT" type="passive"/>
+        <pin num="2" name="R_OUT" type="passive"/>
+        <pin num="3" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="TAF" part="IC_3_84003">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">IC_3_84003</field>
+        <field name="Footprint">TAF:HDR_1x3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="XR_H" type="passive"/>
+        <pin num="2" name="XR_C" type="passive"/>
+        <pin num="3" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="TAF" part="IC_3_845762">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">IC_3_845762</field>
+        <field name="Footprint">TAF:HDR_1x3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="HEATDC_P" type="passive"/>
+        <pin num="2" name="HEATDC_N" type="passive"/>
+        <pin num="3" name="ELEV" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="TAF" part="IC_3_917279">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">IC_3_917279</field>
+        <field name="Footprint">TAF:HDR_1x3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="LINE2_L" type="passive"/>
+        <pin num="2" name="LINE2_R" type="passive"/>
+        <pin num="3" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="TAF" part="IC_3_940348">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">IC_3_940348</field>
+        <field name="Footprint">TAF:HDR_1x3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="HVAC_A" type="passive"/>
+        <pin num="2" name="HVAC_CT" type="passive"/>
+        <pin num="3" name="HVAC_B" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="TAF" part="IC_4_25419">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">IC_4_25419</field>
         <field name="Footprint">TAF:HDR_1x4</field>
         <field name="Datasheet"/>
         <field name="Description"/>
@@ -2558,10 +2543,10 @@
         <pin num="4" name="HOA_2" type="passive"/>
       </pins>
     </libpart>
-    <libpart lib="TAF" part="IC_4_873722">
+    <libpart lib="TAF" part="IC_4_441026">
       <fields>
         <field name="Reference">U</field>
-        <field name="Value">IC_4_873722</field>
+        <field name="Value">IC_4_441026</field>
         <field name="Footprint">TAF:HDR_1x4</field>
         <field name="Datasheet"/>
         <field name="Description"/>
@@ -2573,10 +2558,25 @@
         <pin num="4" name="HEATB_2" type="passive"/>
       </pins>
     </libpart>
-    <libpart lib="TAF" part="IC_5_288514">
+    <libpart lib="TAF" part="IC_4_654014">
       <fields>
         <field name="Reference">U</field>
-        <field name="Value">IC_5_288514</field>
+        <field name="Value">IC_4_654014</field>
+        <field name="Footprint">TAF:HDR_1x4</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="COIL_DIR_L" type="passive"/>
+        <pin num="2" name="COIL_DIR_R" type="passive"/>
+        <pin num="3" name="+12V" type="passive"/>
+        <pin num="4" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="TAF" part="IC_5_880107">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">IC_5_880107</field>
         <field name="Footprint">TAF:HDR_1x5</field>
         <field name="Datasheet"/>
         <field name="Description"/>
@@ -2589,10 +2589,10 @@
         <pin num="5" name="GND" type="passive"/>
       </pins>
     </libpart>
-    <libpart lib="TAF" part="IC_6_608103">
+    <libpart lib="TAF" part="IC_6_132730">
       <fields>
         <field name="Reference">U</field>
-        <field name="Value">IC_6_608103</field>
+        <field name="Value">IC_6_132730</field>
         <field name="Footprint">TAF:HDR_1x6</field>
         <field name="Datasheet"/>
         <field name="Description"/>
@@ -2606,44 +2606,10 @@
         <pin num="6" name="HEATDC_N" type="passive"/>
       </pins>
     </libpart>
-    <libpart lib="TAF" part="IC_6_690173">
+    <libpart lib="TAF" part="IC_6_271384">
       <fields>
         <field name="Reference">U</field>
-        <field name="Value">IC_6_690173</field>
-        <field name="Footprint">TAF:HDR_1x6</field>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <pins>
-        <pin num="1" name="HV250" type="passive"/>
-        <pin num="2" name="HV180" type="passive"/>
-        <pin num="3" name="REF1" type="passive"/>
-        <pin num="4" name="REF2" type="passive"/>
-        <pin num="5" name="VNEG150" type="passive"/>
-        <pin num="6" name="GND" type="passive"/>
-      </pins>
-    </libpart>
-    <libpart lib="TAF" part="IC_6_827232">
-      <fields>
-        <field name="Reference">U</field>
-        <field name="Value">IC_6_827232</field>
-        <field name="Footprint">TAF:HDR_1x6</field>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <pins>
-        <pin num="1" name="TB" type="passive"/>
-        <pin num="2" name="BW" type="passive"/>
-        <pin num="3" name="BB" type="passive"/>
-        <pin num="4" name="TT" type="passive"/>
-        <pin num="5" name="TO" type="passive"/>
-        <pin num="6" name="TL" type="passive"/>
-      </pins>
-    </libpart>
-    <libpart lib="TAF" part="IC_6_923648">
-      <fields>
-        <field name="Reference">U</field>
-        <field name="Value">IC_6_923648</field>
+        <field name="Value">IC_6_271384</field>
         <field name="Footprint">TAF:HDR_1x6</field>
         <field name="Datasheet"/>
         <field name="Description"/>
@@ -2657,65 +2623,11 @@
         <pin num="6" name="HEATB_2" type="passive"/>
       </pins>
     </libpart>
-    <libpart lib="TAF" part="IC_7_102437">
+    <libpart lib="TAF" part="IC_6_558981">
       <fields>
         <field name="Reference">U</field>
-        <field name="Value">IC_7_102437</field>
-        <field name="Footprint">TAF:HDR_1x7</field>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <pins>
-        <pin num="1" name="+12V" type="passive"/>
-        <pin num="2" name="COIL_RCA" type="passive"/>
-        <pin num="3" name="COIL_XL" type="passive"/>
-        <pin num="4" name="COIL_XR" type="passive"/>
-        <pin num="5" name="COIL_MUTE" type="passive"/>
-        <pin num="6" name="TRIP_N" type="passive"/>
-        <pin num="7" name="GND" type="passive"/>
-      </pins>
-    </libpart>
-    <libpart lib="TAF" part="IC_7_381333">
-      <fields>
-        <field name="Reference">U</field>
-        <field name="Value">IC_7_381333</field>
-        <field name="Footprint">TAF:HDR_1x7</field>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <pins>
-        <pin num="1" name="COIL_SEL0" type="passive"/>
-        <pin num="2" name="COIL_SEL1" type="passive"/>
-        <pin num="3" name="COIL_SEL2" type="passive"/>
-        <pin num="4" name="COIL_SEL3" type="passive"/>
-        <pin num="5" name="COIL_SEL4" type="passive"/>
-        <pin num="6" name="+12V" type="passive"/>
-        <pin num="7" name="GND" type="passive"/>
-      </pins>
-    </libpart>
-    <libpart lib="TAF" part="IC_7_388137">
-      <fields>
-        <field name="Reference">U</field>
-        <field name="Value">IC_7_388137</field>
-        <field name="Footprint">TAF:HDR_1x7</field>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <pins>
-        <pin num="1" name="COIL_RCA" type="passive"/>
-        <pin num="2" name="COIL_XL" type="passive"/>
-        <pin num="3" name="COIL_XR" type="passive"/>
-        <pin num="4" name="COIL_MUTE" type="passive"/>
-        <pin num="5" name="TRIP_N" type="passive"/>
-        <pin num="6" name="+12V" type="passive"/>
-        <pin num="7" name="GND" type="passive"/>
-      </pins>
-    </libpart>
-    <libpart lib="TAF" part="IC_7_790273">
-      <fields>
-        <field name="Reference">U</field>
-        <field name="Value">IC_7_790273</field>
-        <field name="Footprint">TAF:HDR_1x7</field>
+        <field name="Value">IC_6_558981</field>
+        <field name="Footprint">TAF:HDR_1x6</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
@@ -2725,32 +2637,30 @@
         <pin num="3" name="REF1" type="passive"/>
         <pin num="4" name="REF2" type="passive"/>
         <pin num="5" name="VNEG150" type="passive"/>
-        <pin num="6" name="+12V" type="passive"/>
-        <pin num="7" name="GND" type="passive"/>
+        <pin num="6" name="GND" type="passive"/>
       </pins>
     </libpart>
-    <libpart lib="TAF" part="IC_7_843479">
+    <libpart lib="TAF" part="IC_6_725327">
       <fields>
         <field name="Reference">U</field>
-        <field name="Value">IC_7_843479</field>
-        <field name="Footprint">TAF:HDR_1x7</field>
+        <field name="Value">IC_6_725327</field>
+        <field name="Footprint">TAF:HDR_1x6</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <pins>
-        <pin num="1" name="+12V" type="passive"/>
-        <pin num="2" name="COIL_SEL0" type="passive"/>
-        <pin num="3" name="COIL_SEL1" type="passive"/>
-        <pin num="4" name="COIL_SEL2" type="passive"/>
-        <pin num="5" name="COIL_SEL3" type="passive"/>
-        <pin num="6" name="COIL_SEL4" type="passive"/>
-        <pin num="7" name="GND" type="passive"/>
+        <pin num="1" name="TB" type="passive"/>
+        <pin num="2" name="BW" type="passive"/>
+        <pin num="3" name="BB" type="passive"/>
+        <pin num="4" name="TT" type="passive"/>
+        <pin num="5" name="TO" type="passive"/>
+        <pin num="6" name="TL" type="passive"/>
       </pins>
     </libpart>
-    <libpart lib="TAF" part="IC_7_88529">
+    <libpart lib="TAF" part="IC_7_293028">
       <fields>
         <field name="Reference">U</field>
-        <field name="Value">IC_7_88529</field>
+        <field name="Value">IC_7_293028</field>
         <field name="Footprint">TAF:HDR_1x7</field>
         <field name="Datasheet"/>
         <field name="Description"/>
@@ -2765,10 +2675,100 @@
         <pin num="7" name="GND" type="passive"/>
       </pins>
     </libpart>
-    <libpart lib="TAF" part="IC_9_804659">
+    <libpart lib="TAF" part="IC_7_321976">
       <fields>
         <field name="Reference">U</field>
-        <field name="Value">IC_9_804659</field>
+        <field name="Value">IC_7_321976</field>
+        <field name="Footprint">TAF:HDR_1x7</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="+12V" type="passive"/>
+        <pin num="2" name="COIL_SEL0" type="passive"/>
+        <pin num="3" name="COIL_SEL1" type="passive"/>
+        <pin num="4" name="COIL_SEL2" type="passive"/>
+        <pin num="5" name="COIL_SEL3" type="passive"/>
+        <pin num="6" name="COIL_SEL4" type="passive"/>
+        <pin num="7" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="TAF" part="IC_7_330333">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">IC_7_330333</field>
+        <field name="Footprint">TAF:HDR_1x7</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="HV250" type="passive"/>
+        <pin num="2" name="HV180" type="passive"/>
+        <pin num="3" name="REF1" type="passive"/>
+        <pin num="4" name="REF2" type="passive"/>
+        <pin num="5" name="VNEG150" type="passive"/>
+        <pin num="6" name="+12V" type="passive"/>
+        <pin num="7" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="TAF" part="IC_7_378311">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">IC_7_378311</field>
+        <field name="Footprint">TAF:HDR_1x7</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="COIL_RCA" type="passive"/>
+        <pin num="2" name="COIL_XL" type="passive"/>
+        <pin num="3" name="COIL_XR" type="passive"/>
+        <pin num="4" name="COIL_MUTE" type="passive"/>
+        <pin num="5" name="TRIP_N" type="passive"/>
+        <pin num="6" name="+12V" type="passive"/>
+        <pin num="7" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="TAF" part="IC_7_420082">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">IC_7_420082</field>
+        <field name="Footprint">TAF:HDR_1x7</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="COIL_SEL0" type="passive"/>
+        <pin num="2" name="COIL_SEL1" type="passive"/>
+        <pin num="3" name="COIL_SEL2" type="passive"/>
+        <pin num="4" name="COIL_SEL3" type="passive"/>
+        <pin num="5" name="COIL_SEL4" type="passive"/>
+        <pin num="6" name="+12V" type="passive"/>
+        <pin num="7" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="TAF" part="IC_7_559613">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">IC_7_559613</field>
+        <field name="Footprint">TAF:HDR_1x7</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="+12V" type="passive"/>
+        <pin num="2" name="COIL_RCA" type="passive"/>
+        <pin num="3" name="COIL_XL" type="passive"/>
+        <pin num="4" name="COIL_XR" type="passive"/>
+        <pin num="5" name="COIL_MUTE" type="passive"/>
+        <pin num="6" name="TRIP_N" type="passive"/>
+        <pin num="7" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="TAF" part="IC_9_789232">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">IC_9_789232</field>
         <field name="Footprint">TAF:HDR_1x9</field>
         <field name="Datasheet"/>
         <field name="Description"/>

@@ -1,24 +1,24 @@
 (kicad_symbol_lib (version 20250114) (generator "tube_amp_forge") (generator_version "1.0")
-  (symbol "CONN_2_75368" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
+  (symbol "CONN_2_615877" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
     (property "Reference" "J" (at 0 5.04 0) (effects (font (size 1.27 1.27))))
-    (property "Value" "CONN_2_75368" (at 0 -5.04 0) (effects (font (size 1.27 1.27))))
+    (property "Value" "CONN_2_615877" (at 0 -5.04 0) (effects (font (size 1.27 1.27))))
     (property "Footprint" "TAF:TERM_2_P5.08" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (symbol "CONN_2_75368_0_1"
+    (symbol "CONN_2_615877_0_1"
       (rectangle (start -7.62 2.54) (end 7.62 -2.54) (stroke (width 0) (type default)) (fill (type background))))
-    (symbol "CONN_2_75368_1_1"
+    (symbol "CONN_2_615877_1_1"
       (pin passive line (at -10.16 0.000 0) (length 2.540) (name "1" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
       (pin passive line (at 10.16 0.000 180) (length 2.540) (name "2" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
     )
   )
-  (symbol "CONN_6_897276" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
+  (symbol "CONN_6_997368" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
     (property "Reference" "J" (at 0 7.58 0) (effects (font (size 1.27 1.27))))
-    (property "Value" "CONN_6_897276" (at 0 -7.58 0) (effects (font (size 1.27 1.27))))
+    (property "Value" "CONN_6_997368" (at 0 -7.58 0) (effects (font (size 1.27 1.27))))
     (property "Footprint" "TAF:TERM_6_P5.08" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (symbol "CONN_6_897276_0_1"
+    (symbol "CONN_6_997368_0_1"
       (rectangle (start -7.62 5.08) (end 7.62 -5.08) (stroke (width 0) (type default)) (fill (type background))))
-    (symbol "CONN_6_897276_1_1"
+    (symbol "CONN_6_997368_1_1"
       (pin passive line (at -10.16 2.540 0) (length 2.540) (name "1" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
       (pin passive line (at -10.16 0.000 0) (length 2.540) (name "2" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
       (pin passive line (at -10.16 -2.540 0) (length 2.540) (name "3" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))
@@ -51,14 +51,14 @@
       (pin passive line (at 5.08 0.000 180) (length 2.540) (name "2" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
     )
   )
-  (symbol "TUBE_9_22237" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
+  (symbol "TUBE_9_198112" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
     (property "Reference" "V" (at 0 10.12 0) (effects (font (size 1.27 1.27))))
-    (property "Value" "TUBE_9_22237" (at 0 -10.12 0) (effects (font (size 1.27 1.27))))
+    (property "Value" "TUBE_9_198112" (at 0 -10.12 0) (effects (font (size 1.27 1.27))))
     (property "Footprint" "TAF:NOVAL9" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (symbol "TUBE_9_22237_0_1"
+    (symbol "TUBE_9_198112_0_1"
       (rectangle (start -7.62 7.619999999999999) (end 7.62 -7.619999999999999) (stroke (width 0) (type default)) (fill (type background))))
-    (symbol "TUBE_9_22237_1_1"
+    (symbol "TUBE_9_198112_1_1"
       (pin passive line (at -10.16 5.080 0) (length 2.540) (name "A1" (effects (font (size 1.27 1.27)))) (number "6" (effects (font (size 1.27 1.27)))))
       (pin passive line (at -10.16 2.540 0) (length 2.540) (name "G1" (effects (font (size 1.27 1.27)))) (number "7" (effects (font (size 1.27 1.27)))))
       (pin passive line (at -10.16 0.000 0) (length 2.540) (name "K1" (effects (font (size 1.27 1.27)))) (number "8" (effects (font (size 1.27 1.27)))))

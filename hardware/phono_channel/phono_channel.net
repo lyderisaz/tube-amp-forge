@@ -2,7 +2,7 @@
 <export version="E">
   <design>
     <source>/home/runner/work/tube-amp-forge/tube-amp-forge/hardware/phono_channel/phono_channel.kicad_sch</source>
-    <date>2026-12-05T05:56:32</date>
+    <date>2026-12-07T16:21:59</date>
     <tool>Eeschema 10.0.8-10.0.8~ubuntu24.04.1</tool>
     <sheet number="1" name="/" tstamps="/">
       <title_block>
@@ -252,7 +252,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="CONN_2_75368" description=""/>
+      <libsource lib="TAF" part="CONN_2_615877" description=""/>
       <property name="Sheetname" value="phono_channel"/>
       <property name="Sheetfile" value="phono_channel.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -274,7 +274,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="CONN_2_75368" description=""/>
+      <libsource lib="TAF" part="CONN_2_615877" description=""/>
       <property name="Sheetname" value="phono_channel"/>
       <property name="Sheetfile" value="phono_channel.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -296,7 +296,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="CONN_6_897276" description=""/>
+      <libsource lib="TAF" part="CONN_6_997368" description=""/>
       <property name="Sheetname" value="phono_channel"/>
       <property name="Sheetfile" value="phono_channel.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -630,7 +630,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="TUBE_9_22237" description=""/>
+      <libsource lib="TAF" part="TUBE_9_198112" description=""/>
       <property name="Sheetname" value="phono_channel"/>
       <property name="Sheetfile" value="phono_channel.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -659,7 +659,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="TUBE_9_22237" description=""/>
+      <libsource lib="TAF" part="TUBE_9_198112" description=""/>
       <property name="Sheetname" value="phono_channel"/>
       <property name="Sheetfile" value="phono_channel.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -695,10 +695,10 @@
         <pin num="2" name="2" type="passive"/>
       </pins>
     </libpart>
-    <libpart lib="TAF" part="CONN_2_75368">
+    <libpart lib="TAF" part="CONN_2_615877">
       <fields>
         <field name="Reference">J</field>
-        <field name="Value">CONN_2_75368</field>
+        <field name="Value">CONN_2_615877</field>
         <field name="Footprint">TAF:TERM_2_P5.08</field>
         <field name="Datasheet"/>
         <field name="Description"/>
@@ -708,10 +708,10 @@
         <pin num="2" name="2" type="passive"/>
       </pins>
     </libpart>
-    <libpart lib="TAF" part="CONN_6_897276">
+    <libpart lib="TAF" part="CONN_6_997368">
       <fields>
         <field name="Reference">J</field>
-        <field name="Value">CONN_6_897276</field>
+        <field name="Value">CONN_6_997368</field>
         <field name="Footprint">TAF:TERM_6_P5.08</field>
         <field name="Datasheet"/>
         <field name="Description"/>
@@ -751,10 +751,10 @@
         <pin num="2" name="2" type="passive"/>
       </pins>
     </libpart>
-    <libpart lib="TAF" part="TUBE_9_22237">
+    <libpart lib="TAF" part="TUBE_9_198112">
       <fields>
         <field name="Reference">V</field>
-        <field name="Value">TUBE_9_22237</field>
+        <field name="Value">TUBE_9_198112</field>
         <field name="Footprint">TAF:NOVAL9</field>
         <field name="Datasheet"/>
         <field name="Description"/>

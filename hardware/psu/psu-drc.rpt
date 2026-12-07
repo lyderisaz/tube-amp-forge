@@ -1,44 +1,8 @@
 ** Drc report for psu.kicad_pcb **
-** Created on 2026-12-07T16:20:48 **
+** Created on 2026-12-07T16:27:28 **
 ** Report includes: Errors, Warnings, Exclusions **
 
-** Found 77 DRC violations **
-[clearance]: Clearance violation (netclass 'Default' clearance 0.2500 mm; actual 0.2368 mm)
-    Rule: netclass 'Default'; error
-    @(99.3140 mm, 197.6120 mm): Track [/H8N] on F.Cu, length 0.2540 mm
-    @(98.2980 mm, 196.0880 mm): Track [/H8RAW] on F.Cu, length 0.5080 mm
-[clearance]: Clearance violation (netclass 'Default' clearance 0.2500 mm; actual 0.2368 mm)
-    Rule: netclass 'Default'; error
-    @(99.0600 mm, 197.8660 mm): Track [/H8N] on F.Cu, length 0.2540 mm
-    @(98.0440 mm, 196.5960 mm): Track [/H8RAW] on F.Cu, length 0.2540 mm
-[clearance]: Clearance violation (netclass 'Default' clearance 0.2500 mm; actual 0.2368 mm)
-    Rule: netclass 'Default'; error
-    @(99.0600 mm, 198.1200 mm): Track [/H8N] on F.Cu, length 0.2540 mm
-    @(97.7900 mm, 197.1040 mm): Track [/H8RAW] on F.Cu, length 0.5080 mm
-[clearance]: Clearance violation (netclass 'Default' clearance 0.2500 mm; actual 0.2368 mm)
-    Rule: netclass 'Default'; error
-    @(99.5680 mm, 197.6120 mm): Track [/H8N] on F.Cu, length 0.2540 mm
-    @(98.2980 mm, 196.0880 mm): Track [/H8RAW] on F.Cu, length 0.5080 mm
-[clearance]: Clearance violation (netclass 'Default' clearance 0.2500 mm; actual 0.2368 mm)
-    Rule: netclass 'Default'; error
-    @(97.7900 mm, 197.1040 mm): Track [/H8RAW] on F.Cu, length 0.5080 mm
-    @(98.8060 mm, 198.1200 mm): Track [/H8N] on F.Cu, length 0.2540 mm
-[clearance]: Clearance violation (netclass 'Default' clearance 0.2500 mm; actual 0.2368 mm)
-    Rule: netclass 'Default'; error
-    @(97.7900 mm, 196.8500 mm): Track [/H8RAW] on F.Cu, length 0.2540 mm
-    @(99.0600 mm, 198.1200 mm): Track [/H8N] on F.Cu, length 0.2540 mm
-[clearance]: Clearance violation (netclass 'Default' clearance 0.2500 mm; actual 0.2368 mm)
-    Rule: netclass 'Default'; error
-    @(98.0440 mm, 196.8500 mm): Track [/H8RAW] on F.Cu, length 0.2540 mm
-    @(99.3140 mm, 197.8660 mm): Track [/H8N] on F.Cu, length 0.2540 mm
-[clearance]: Clearance violation (netclass 'Default' clearance 0.2500 mm; actual 0.2368 mm)
-    Rule: netclass 'Default'; error
-    @(98.0440 mm, 196.5960 mm): Track [/H8RAW] on F.Cu, length 0.2540 mm
-    @(99.3140 mm, 197.8660 mm): Track [/H8N] on F.Cu, length 0.2540 mm
-[clearance]: Clearance violation (netclass 'Default' clearance 0.2500 mm; actual 0.2368 mm)
-    Rule: netclass 'Default'; error
-    @(98.2980 mm, 196.5960 mm): Track [/H8RAW] on F.Cu, length 0.2540 mm
-    @(99.3140 mm, 197.6120 mm): Track [/H8N] on F.Cu, length 0.2540 mm
+** Found 68 DRC violations **
 [lib_footprint_issues]: The current configuration does not include the footprint library 'TAF'
     Local override; warning
     @(17.5260 mm, 9.9060 mm): Footprint J1

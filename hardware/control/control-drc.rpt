@@ -1,0 +1,159 @@
+** Drc report for control.kicad_pcb **
+** Created on 2026-12-07T16:22:25 **
+** Report includes: Errors, Warnings, Exclusions **
+
+** Found 21 DRC violations **
+[lib_footprint_issues]: The current configuration does not include the footprint library 'TAF'
+    Local override; warning
+    @(12.4460 mm, 9.9060 mm): Footprint J1
+[lib_footprint_issues]: The current configuration does not include the footprint library 'TAF'
+    Local override; warning
+    @(25.1460 mm, 23.1140 mm): Footprint J2
+[lib_footprint_issues]: The current configuration does not include the footprint library 'TAF'
+    Local override; warning
+    @(61.9760 mm, 23.1140 mm): Footprint J3
+[lib_footprint_issues]: The current configuration does not include the footprint library 'TAF'
+    Local override; warning
+    @(99.0600 mm, 23.1140 mm): Footprint J4
+[lib_footprint_issues]: The current configuration does not include the footprint library 'TAF'
+    Local override; warning
+    @(136.9060 mm, 21.5900 mm): Footprint J5
+[lib_footprint_issues]: The current configuration does not include the footprint library 'TAF'
+    Local override; warning
+    @(13.4620 mm, 34.5440 mm): Footprint J6
+[lib_footprint_issues]: The current configuration does not include the footprint library 'TAF'
+    Local override; warning
+    @(32.2580 mm, 34.5440 mm): Footprint J7
+[lib_footprint_issues]: The current configuration does not include the footprint library 'TAF'
+    Local override; warning
+    @(46.9900 mm, 34.5440 mm): Footprint J8
+[lib_footprint_issues]: The current configuration does not include the footprint library 'TAF'
+    Local override; warning
+    @(60.4520 mm, 34.5440 mm): Footprint J9
+[lib_footprint_issues]: The current configuration does not include the footprint library 'TAF'
+    Local override; warning
+    @(31.4960 mm, 9.9060 mm): Footprint U1
+[lib_footprint_issues]: The current configuration does not include the footprint library 'TAF'
+    Local override; warning
+    @(49.0220 mm, 8.3820 mm): Footprint C1
+[lib_footprint_issues]: The current configuration does not include the footprint library 'TAF'
+    Local override; warning
+    @(65.0240 mm, 8.3820 mm): Footprint C2
+[lib_footprint_issues]: The current configuration does not include the footprint library 'TAF'
+    Local override; warning
+    @(14.7320 mm, 45.7200 mm): Footprint A1
+[lib_footprint_issues]: The current configuration does not include the footprint library 'TAF'
+    Local override; warning
+    @(37.3380 mm, 44.4500 mm): Footprint Rsda
+[lib_footprint_issues]: The current configuration does not include the footprint library 'TAF'
+    Local override; warning
+    @(58.4200 mm, 44.4500 mm): Footprint Rscl
+[lib_footprint_issues]: The current configuration does not include the footprint library 'TAF'
+    Local override; warning
+    @(79.5020 mm, 44.4500 mm): Footprint Rrst
+[lib_footprint_issues]: The current configuration does not include the footprint library 'TAF'
+    Local override; warning
+    @(100.8380 mm, 44.4500 mm): Footprint Rtp
+[lib_footprint_issues]: The current configuration does not include the footprint library 'TAF'
+    Local override; warning
+    @(12.1920 mm, 73.4060 mm): Footprint U2
+[lib_footprint_issues]: The current configuration does not include the footprint library 'TAF'
+    Local override; warning
+    @(30.7340 mm, 73.4060 mm): Footprint U3
+[lib_footprint_issues]: The current configuration does not include the footprint library 'TAF'
+    Local override; warning
+    @(12.1920 mm, 109.9820 mm): Footprint U4
+[lib_footprint_issues]: The current configuration does not include the footprint library 'TAF'
+    Local override; warning
+    @(30.7340 mm, 109.9820 mm): Footprint U5
+
+** Found 3 unconnected pads **
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(16.0020 mm, 74.6760 mm): PTH pad 21 [/CTL0] of U2
+    @(126.7460 mm, 21.5900 mm): PTH pad 1 [/CTL0] of J5
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(31.4960 mm, 9.9060 mm): PTH pad 2 [/+5V] of U1
+    @(8.3820 mm, 44.4500 mm): PTH pad 1 [/+5V] of A1
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(34.5440 mm, 82.2960 mm): PTH pad 18 [/MCP_RST] of U3
+    @(22.8600 mm, 82.2960 mm): Track [/MCP_RST] on B.Cu, length 13.2080 mm
+
+** Found 22 Footprint errors **
+[net_conflict]: Pad missing net given by schematic (unconnected-(U2-NC1-Pad11))
+    Local override; warning
+    @(8.3820 mm, 82.2960 mm): PTH pad 11 [<no net>] of U2
+[net_conflict]: Pad missing net given by schematic (unconnected-(U2-NC2-Pad14))
+    Local override; warning
+    @(8.3820 mm, 89.9160 mm): PTH pad 14 [<no net>] of U2
+[net_conflict]: Pad missing net given by schematic (unconnected-(U2-INTB-Pad19))
+    Local override; warning
+    @(16.0020 mm, 79.7560 mm): PTH pad 19 [<no net>] of U2
+[net_conflict]: Pad missing net given by schematic (unconnected-(U2-INTA-Pad20))
+    Local override; warning
+    @(16.0020 mm, 77.2160 mm): PTH pad 20 [<no net>] of U2
+[net_conflict]: Pad missing net given by schematic (unconnected-(U2-GPA7-Pad28))
+    Local override; warning
+    @(16.0020 mm, 56.8960 mm): PTH pad 28 [<no net>] of U2
+[net_conflict]: Pad missing net given by schematic (unconnected-(U3-GPB0-Pad1))
+    Local override; warning
+    @(26.9240 mm, 56.8960 mm): PTH pad 1 [<no net>] of U3
+[net_conflict]: Pad missing net given by schematic (unconnected-(U3-GPB1-Pad2))
+    Local override; warning
+    @(26.9240 mm, 59.4360 mm): PTH pad 2 [<no net>] of U3
+[net_conflict]: Pad missing net given by schematic (unconnected-(U3-GPB2-Pad3))
+    Local override; warning
+    @(26.9240 mm, 61.9760 mm): PTH pad 3 [<no net>] of U3
+[net_conflict]: Pad missing net given by schematic (unconnected-(U3-GPB3-Pad4))
+    Local override; warning
+    @(26.9240 mm, 64.5160 mm): PTH pad 4 [<no net>] of U3
+[net_conflict]: Pad missing net given by schematic (unconnected-(U3-GPB4-Pad5))
+    Local override; warning
+    @(26.9240 mm, 67.0560 mm): PTH pad 5 [<no net>] of U3
+[net_conflict]: Pad missing net given by schematic (unconnected-(U3-GPB5-Pad6))
+    Local override; warning
+    @(26.9240 mm, 69.5960 mm): PTH pad 6 [<no net>] of U3
+[net_conflict]: Pad missing net given by schematic (unconnected-(U3-GPB6-Pad7))
+    Local override; warning
+    @(26.9240 mm, 72.1360 mm): PTH pad 7 [<no net>] of U3
+[net_conflict]: Pad missing net given by schematic (unconnected-(U3-GPB7-Pad8))
+    Local override; warning
+    @(26.9240 mm, 74.6760 mm): PTH pad 8 [<no net>] of U3
+[net_conflict]: Pad missing net given by schematic (unconnected-(U3-NC1-Pad11))
+    Local override; warning
+    @(26.9240 mm, 82.2960 mm): PTH pad 11 [<no net>] of U3
+[net_conflict]: Pad missing net given by schematic (unconnected-(U3-NC2-Pad14))
+    Local override; warning
+    @(26.9240 mm, 89.9160 mm): PTH pad 14 [<no net>] of U3
+[net_conflict]: Pad missing net given by schematic (unconnected-(U3-INTB-Pad19))
+    Local override; warning
+    @(34.5440 mm, 79.7560 mm): PTH pad 19 [<no net>] of U3
+[net_conflict]: Pad missing net given by schematic (unconnected-(U3-INTA-Pad20))
+    Local override; warning
+    @(34.5440 mm, 77.2160 mm): PTH pad 20 [<no net>] of U3
+[net_conflict]: Pad missing net given by schematic (unconnected-(U4-O8-Pad11))
+    Local override; warning
+    @(16.0020 mm, 117.6020 mm): PTH pad 11 [<no net>] of U4
+[net_conflict]: Pad missing net given by schematic (unconnected-(U5-O8-Pad11))
+    Local override; warning
+    @(34.5440 mm, 117.6020 mm): PTH pad 11 [<no net>] of U5
+[net_conflict]: Pad missing net given by schematic (unconnected-(U5-O7-Pad12))
+    Local override; warning
+    @(34.5440 mm, 115.0620 mm): PTH pad 12 [<no net>] of U5
+[net_conflict]: Pad missing net given by schematic (unconnected-(U5-O6-Pad13))
+    Local override; warning
+    @(34.5440 mm, 112.5220 mm): PTH pad 13 [<no net>] of U5
+[net_conflict]: Pad missing net given by schematic (unconnected-(U5-O5-Pad14))
+    Local override; warning
+    @(34.5440 mm, 109.9820 mm): PTH pad 14 [<no net>] of U5
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **

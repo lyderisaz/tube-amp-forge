@@ -2,7 +2,7 @@
 <export version="E">
   <design>
     <source>/home/runner/work/tube-amp-forge/tube-amp-forge/hardware/ladder/ladder.kicad_sch</source>
-    <date>2026-12-05T05:56:26</date>
+    <date>2026-12-07T16:21:18</date>
     <tool>Eeschema 10.0.8-10.0.8~ubuntu24.04.1</tool>
     <sheet number="1" name="/" tstamps="/">
       <title_block>
@@ -32,7 +32,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="CONN_9_612050" description=""/>
+      <libsource lib="TAF" part="CONN_9_219696" description=""/>
       <property name="Sheetname" value="ladder"/>
       <property name="Sheetfile" value="ladder.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -61,7 +61,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="CONN_3_34803" description=""/>
+      <libsource lib="TAF" part="CONN_3_876397" description=""/>
       <property name="Sheetname" value="ladder"/>
       <property name="Sheetfile" value="ladder.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -84,7 +84,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="CONN_3_34803" description=""/>
+      <libsource lib="TAF" part="CONN_3_876397" description=""/>
       <property name="Sheetname" value="ladder"/>
       <property name="Sheetfile" value="ladder.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -107,7 +107,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="RELAY_8_290326" description=""/>
+      <libsource lib="TAF" part="RELAY_8_20414" description=""/>
       <property name="Sheetname" value="ladder"/>
       <property name="Sheetfile" value="ladder.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -135,7 +135,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="RELAY_8_290326" description=""/>
+      <libsource lib="TAF" part="RELAY_8_20414" description=""/>
       <property name="Sheetname" value="ladder"/>
       <property name="Sheetfile" value="ladder.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -163,7 +163,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="RELAY_8_290326" description=""/>
+      <libsource lib="TAF" part="RELAY_8_20414" description=""/>
       <property name="Sheetname" value="ladder"/>
       <property name="Sheetfile" value="ladder.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -191,7 +191,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="RELAY_8_290326" description=""/>
+      <libsource lib="TAF" part="RELAY_8_20414" description=""/>
       <property name="Sheetname" value="ladder"/>
       <property name="Sheetfile" value="ladder.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -219,7 +219,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="RELAY_8_290326" description=""/>
+      <libsource lib="TAF" part="RELAY_8_20414" description=""/>
       <property name="Sheetname" value="ladder"/>
       <property name="Sheetfile" value="ladder.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -247,7 +247,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="RELAY_8_290326" description=""/>
+      <libsource lib="TAF" part="RELAY_8_20414" description=""/>
       <property name="Sheetname" value="ladder"/>
       <property name="Sheetfile" value="ladder.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -275,7 +275,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="RELAY_8_290326" description=""/>
+      <libsource lib="TAF" part="RELAY_8_20414" description=""/>
       <property name="Sheetname" value="ladder"/>
       <property name="Sheetfile" value="ladder.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -303,7 +303,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="RELAY_8_290326" description=""/>
+      <libsource lib="TAF" part="RELAY_8_20414" description=""/>
       <property name="Sheetname" value="ladder"/>
       <property name="Sheetfile" value="ladder.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -331,7 +331,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="RELAY_8_290326" description=""/>
+      <libsource lib="TAF" part="RELAY_8_20414" description=""/>
       <property name="Sheetname" value="ladder"/>
       <property name="Sheetfile" value="ladder.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -359,7 +359,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="RELAY_8_290326" description=""/>
+      <libsource lib="TAF" part="RELAY_8_20414" description=""/>
       <property name="Sheetname" value="ladder"/>
       <property name="Sheetfile" value="ladder.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -387,7 +387,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="RELAY_8_290326" description=""/>
+      <libsource lib="TAF" part="RELAY_8_20414" description=""/>
       <property name="Sheetname" value="ladder"/>
       <property name="Sheetfile" value="ladder.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -415,7 +415,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="RELAY_8_290326" description=""/>
+      <libsource lib="TAF" part="RELAY_8_20414" description=""/>
       <property name="Sheetname" value="ladder"/>
       <property name="Sheetfile" value="ladder.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -443,7 +443,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="RELAY_8_290326" description=""/>
+      <libsource lib="TAF" part="RELAY_8_20414" description=""/>
       <property name="Sheetname" value="ladder"/>
       <property name="Sheetfile" value="ladder.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -471,7 +471,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="RELAY_8_290326" description=""/>
+      <libsource lib="TAF" part="RELAY_8_20414" description=""/>
       <property name="Sheetname" value="ladder"/>
       <property name="Sheetfile" value="ladder.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -1423,7 +1423,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="IC_18_199119" description=""/>
+      <libsource lib="TAF" part="IC_18_848138" description=""/>
       <property name="Sheetname" value="ladder"/>
       <property name="Sheetfile" value="ladder.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -1455,10 +1455,10 @@
     </comp>
   </components>
   <libparts>
-    <libpart lib="TAF" part="CONN_3_34803">
+    <libpart lib="TAF" part="CONN_3_876397">
       <fields>
         <field name="Reference">J</field>
-        <field name="Value">CONN_3_34803</field>
+        <field name="Value">CONN_3_876397</field>
         <field name="Footprint">TAF:TERM_3_P5.08</field>
         <field name="Datasheet"/>
         <field name="Description"/>
@@ -1469,10 +1469,10 @@
         <pin num="3" name="3" type="passive"/>
       </pins>
     </libpart>
-    <libpart lib="TAF" part="CONN_9_612050">
+    <libpart lib="TAF" part="CONN_9_219696">
       <fields>
         <field name="Reference">J</field>
-        <field name="Value">CONN_9_612050</field>
+        <field name="Value">CONN_9_219696</field>
         <field name="Footprint">TAF:HDR_1x9</field>
         <field name="Datasheet"/>
         <field name="Description"/>
@@ -1489,10 +1489,10 @@
         <pin num="9" name="9" type="passive"/>
       </pins>
     </libpart>
-    <libpart lib="TAF" part="IC_18_199119">
+    <libpart lib="TAF" part="IC_18_848138">
       <fields>
         <field name="Reference">U</field>
-        <field name="Value">IC_18_199119</field>
+        <field name="Value">IC_18_848138</field>
         <field name="Footprint">TAF:DIP18</field>
         <field name="Datasheet"/>
         <field name="Description"/>
@@ -1531,10 +1531,10 @@
         <pin num="2" name="2" type="passive"/>
       </pins>
     </libpart>
-    <libpart lib="TAF" part="RELAY_8_290326">
+    <libpart lib="TAF" part="RELAY_8_20414">
       <fields>
         <field name="Reference">K</field>
-        <field name="Value">RELAY_8_290326</field>
+        <field name="Value">RELAY_8_20414</field>
         <field name="Footprint">TAF:RELAY_DPDT_PLACEHOLDER</field>
         <field name="Datasheet"/>
         <field name="Description"/>

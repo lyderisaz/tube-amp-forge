@@ -1,0 +1,3277 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>/home/runner/work/tube-amp-forge/tube-amp-forge/hardware/system/system.kicad_sch</source>
+    <date>2026-12-07T16:19:28</date>
+    <tool>Eeschema 10.0.8-10.0.8~ubuntu24.04.1</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>Tube preamplifier: system schematic (board interconnect, panel, transformer)</title>
+        <company>Tube Amp Forge</company>
+        <rev>1.0</rev>
+        <date>2026-12-05</date>
+        <source>system.kicad_sch</source>
+        <comment number="1" value="Generated from scripts/cad/forge board data; values follow docs/DESIGN_BOOK_v1.0.md"/>
+        <comment number="2" value="Not reviewed for manufacture; placeholder footprints are named PLACEHOLDER in the PCB"/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="CTRL_J1">
+      <value>control J1</value>
+      <footprint>TAF:HDR_1x2</footprint>
+      <fields>
+        <field name="Footprint">TAF:HDR_1x2</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="IC_2_451649" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>967e329b-9d96-5262-9736-1a474114d7b3</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="CTRL_J2">
+      <value>control J2</value>
+      <footprint>TAF:HDR_1x7</footprint>
+      <fields>
+        <field name="Footprint">TAF:HDR_1x7</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="IC_7_979973" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a857a8fc-db23-5a41-83d7-c1c376a3974d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="CTRL_J3">
+      <value>control J3</value>
+      <footprint>TAF:HDR_1x4</footprint>
+      <fields>
+        <field name="Footprint">TAF:HDR_1x4</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="IC_4_792523" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1235d3b2-da06-59e8-8f6f-38bf938fbf8e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="CTRL_J4">
+      <value>control J4</value>
+      <footprint>TAF:HDR_1x7</footprint>
+      <fields>
+        <field name="Footprint">TAF:HDR_1x7</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="IC_7_260796" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3082e423-43b0-5d34-a0c4-540dfae81e9a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="CTRL_J5">
+      <value>control J5</value>
+      <footprint>TAF:HDR_1x9</footprint>
+      <fields>
+        <field name="Footprint">TAF:HDR_1x9</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="IC_9_437765" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3b2bfe87-ce19-500e-a5d4-0961130e5347</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="9"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="CTRL_J6">
+      <value>control J6</value>
+      <footprint>TAF:HDR_1x5</footprint>
+      <fields>
+        <field name="Footprint">TAF:HDR_1x5</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="IC_5_506224" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ec4b02d1-0e68-5722-a85e-dc25e4c1ff89</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="CTRL_J7">
+      <value>control J7</value>
+      <footprint>TAF:HDR_1x3</footprint>
+      <fields>
+        <field name="Footprint">TAF:HDR_1x3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="IC_3_696523" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>502f27ce-0790-5850-b791-c35912380590</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="CTRL_J8">
+      <value>control J8</value>
+      <footprint>TAF:HDR_1x2</footprint>
+      <fields>
+        <field name="Footprint">TAF:HDR_1x2</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="IC_2_873134" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>10a98dd2-d264-54ff-b726-09d61149f766</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="CTRL_J9">
+      <value>control J9</value>
+      <footprint>TAF:HDR_1x2</footprint>
+      <fields>
+        <field name="Footprint">TAF:HDR_1x2</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="IC_2_608085" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a651f662-02bd-5513-9934-a915dea68e5a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="IND_J1">
+      <value>indicators J1</value>
+      <footprint>TAF:HDR_1x3</footprint>
+      <fields>
+        <field name="Footprint">TAF:HDR_1x3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="IC_3_995175" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d784a4db-e277-5995-a696-0dc417b61ddb</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="IND_J2">
+      <value>indicators J2</value>
+      <footprint>TAF:HDR_1x3</footprint>
+      <fields>
+        <field name="Footprint">TAF:HDR_1x3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="IC_3_468805" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a072e9cf-a48c-553c-b951-016626cf135d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="IND_J3">
+      <value>indicators J3</value>
+      <footprint>TAF:HDR_1x3</footprint>
+      <fields>
+        <field name="Footprint">TAF:HDR_1x3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="IC_3_614911" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e2099bf8-8b04-5209-be3e-63601578a029</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="LAD_J1">
+      <value>ladder J1</value>
+      <footprint>TAF:HDR_1x9</footprint>
+      <fields>
+        <field name="Footprint">TAF:HDR_1x9</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="IC_9_437765" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>68073986-f396-5ae5-b4d7-34bc24fafcad</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="9"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="LAD_J2">
+      <value>ladder J2</value>
+      <footprint>TAF:HDR_1x3</footprint>
+      <fields>
+        <field name="Footprint">TAF:HDR_1x3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="IC_3_387027" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b42a3025-80d3-5ea1-944c-2e920cd66c68</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="LAD_J3">
+      <value>ladder J3</value>
+      <footprint>TAF:HDR_1x3</footprint>
+      <fields>
+        <field name="Footprint">TAF:HDR_1x3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="IC_3_27970" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00c8e7cc-add4-5a43-8609-ff1375bef807</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="LINE_L_J1">
+      <value>line_channel J1</value>
+      <footprint>TAF:HDR_1x2</footprint>
+      <fields>
+        <field name="Footprint">TAF:HDR_1x2</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="IC_2_595483" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f3fc0a98-c54e-5da9-a46e-0d9e17456bde</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="LINE_L_J2">
+      <value>line_channel J2</value>
+      <footprint>TAF:HDR_1x2</footprint>
+      <fields>
+        <field name="Footprint">TAF:HDR_1x2</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="IC_2_795019" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>bc22690c-4803-580b-8be9-c72765237245</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="LINE_L_J3">
+      <value>line_channel J3</value>
+      <footprint>TAF:HDR_1x3</footprint>
+      <fields>
+        <field name="Footprint">TAF:HDR_1x3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="IC_3_305716" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3fde7bdc-c501-5bfc-b146-e5d9a22a0217</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="LINE_L_J4">
+      <value>line_channel J4</value>
+      <footprint>TAF:HDR_1x6</footprint>
+      <fields>
+        <field name="Footprint">TAF:HDR_1x6</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="IC_6_69786" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>31d01182-704a-5cd8-8be5-a2e61fe73bfd</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="LINE_L_J5">
+      <value>line_channel J5</value>
+      <footprint>TAF:HDR_1x6</footprint>
+      <fields>
+        <field name="Footprint">TAF:HDR_1x6</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="IC_6_630627" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>679541cb-b92a-5da9-9f14-59e058457415</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="LINE_L_J6">
+      <value>line_channel J6</value>
+      <footprint>TAF:HDR_1x4</footprint>
+      <fields>
+        <field name="Footprint">TAF:HDR_1x4</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="IC_4_697685" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>29da4fde-2354-5422-a7f9-c70281c67d75</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="LINE_L_J7">
+      <value>line_channel J7</value>
+      <footprint>TAF:HDR_1x2</footprint>
+      <fields>
+        <field name="Footprint">TAF:HDR_1x2</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="IC_2_56351" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c5b6a9d6-2060-5929-a896-c0554d8ad557</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="LINE_R_J1">
+      <value>line_channel J1</value>
+      <footprint>TAF:HDR_1x2</footprint>
+      <fields>
+        <field name="Footprint">TAF:HDR_1x2</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="IC_2_595483" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>65b3530f-1308-5b6e-a1e1-cd63a8644393</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="LINE_R_J2">
+      <value>line_channel J2</value>
+      <footprint>TAF:HDR_1x2</footprint>
+      <fields>
+        <field name="Footprint">TAF:HDR_1x2</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="IC_2_795019" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8155d4e8-19b5-5531-86b9-5fb9dbdd4981</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="LINE_R_J3">
+      <value>line_channel J3</value>
+      <footprint>TAF:HDR_1x3</footprint>
+      <fields>
+        <field name="Footprint">TAF:HDR_1x3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="IC_3_305716" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8f7f17a0-b36e-5b13-baf8-0adc83aa5e37</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="LINE_R_J4">
+      <value>line_channel J4</value>
+      <footprint>TAF:HDR_1x6</footprint>
+      <fields>
+        <field name="Footprint">TAF:HDR_1x6</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="IC_6_69786" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>15cd05f9-40fb-5b9b-9b1f-dc277764776c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="LINE_R_J5">
+      <value>line_channel J5</value>
+      <footprint>TAF:HDR_1x6</footprint>
+      <fields>
+        <field name="Footprint">TAF:HDR_1x6</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="IC_6_630627" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6b2a677a-2a42-5f0e-af6a-d71679bd8c95</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="LINE_R_J6">
+      <value>line_channel J6</value>
+      <footprint>TAF:HDR_1x4</footprint>
+      <fields>
+        <field name="Footprint">TAF:HDR_1x4</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="IC_4_697685" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>fb0670bd-a2ec-5b0c-a95d-db5b57959eb8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="LINE_R_J7">
+      <value>line_channel J7</value>
+      <footprint>TAF:HDR_1x2</footprint>
+      <fields>
+        <field name="Footprint">TAF:HDR_1x2</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="IC_2_56351" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>58bafa17-9bc3-5ba6-93c9-d6f857fd12da</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="MC_JL1">
+      <value>mc_input JL1</value>
+      <footprint>TAF:HDR_1x2</footprint>
+      <fields>
+        <field name="Footprint">TAF:HDR_1x2</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="IC_2_542194" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>516f0773-5e31-582c-919b-22267fc69996</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="MC_JL2">
+      <value>mc_input JL2</value>
+      <footprint>TAF:HDR_1x2</footprint>
+      <fields>
+        <field name="Footprint">TAF:HDR_1x2</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="IC_2_700559" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ae44436e-675e-5e81-a70a-32c4c50339c7</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="MC_JR1">
+      <value>mc_input JR1</value>
+      <footprint>TAF:HDR_1x2</footprint>
+      <fields>
+        <field name="Footprint">TAF:HDR_1x2</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="IC_2_490564" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a31411ee-a4c4-5a21-a1b8-b5a45209e445</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="MC_JR2">
+      <value>mc_input JR2</value>
+      <footprint>TAF:HDR_1x2</footprint>
+      <fields>
+        <field name="Footprint">TAF:HDR_1x2</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="IC_2_425542" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ad4e1917-6964-551e-a56e-00960b37b5e3</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="OUT_J1">
+      <value>output_mute J1</value>
+      <footprint>TAF:HDR_1x7</footprint>
+      <fields>
+        <field name="Footprint">TAF:HDR_1x7</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="IC_7_682472" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3880b6bb-8f63-5e04-a167-5d8cd948cb67</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="OUT_J2">
+      <value>output_mute J2</value>
+      <footprint>TAF:HDR_1x3</footprint>
+      <fields>
+        <field name="Footprint">TAF:HDR_1x3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="IC_3_973470" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>84a0dae0-7fda-5c8a-bb7a-ff56c12d4976</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="OUT_J3">
+      <value>output_mute J3</value>
+      <footprint>TAF:HDR_1x3</footprint>
+      <fields>
+        <field name="Footprint">TAF:HDR_1x3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="IC_3_902911" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a257b31b-43eb-55d5-ac87-484e77154dc3</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="OUT_J4">
+      <value>output_mute J4</value>
+      <footprint>TAF:HDR_1x3</footprint>
+      <fields>
+        <field name="Footprint">TAF:HDR_1x3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="IC_3_509182" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8952ee2b-6fd8-5f22-8d93-884c8411fbc7</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="OUT_J5">
+      <value>output_mute J5</value>
+      <footprint>TAF:HDR_1x7</footprint>
+      <fields>
+        <field name="Footprint">TAF:HDR_1x7</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="IC_7_349561" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c1bc27f6-0b4b-5894-91b9-5e1737b7a3d8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="PHONO_L_J1">
+      <value>phono_channel J1</value>
+      <footprint>TAF:HDR_1x2</footprint>
+      <fields>
+        <field name="Footprint">TAF:HDR_1x2</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="IC_2_847046" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>fe04796c-c181-5157-b1f9-aca2d66be4e2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="PHONO_L_J2">
+      <value>phono_channel J2</value>
+      <footprint>TAF:HDR_1x2</footprint>
+      <fields>
+        <field name="Footprint">TAF:HDR_1x2</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="IC_2_93323" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c88aeae7-a3d1-5473-a99d-0e561ee60f28</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="PHONO_L_J3">
+      <value>phono_channel J3</value>
+      <footprint>TAF:HDR_1x6</footprint>
+      <fields>
+        <field name="Footprint">TAF:HDR_1x6</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="IC_6_112945" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6d3c69cc-76db-584a-a3c8-524c6f3235c4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="PHONO_R_J1">
+      <value>phono_channel J1</value>
+      <footprint>TAF:HDR_1x2</footprint>
+      <fields>
+        <field name="Footprint">TAF:HDR_1x2</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="IC_2_847046" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d5c4be95-37c2-5123-aee6-2afa72420828</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="PHONO_R_J2">
+      <value>phono_channel J2</value>
+      <footprint>TAF:HDR_1x2</footprint>
+      <fields>
+        <field name="Footprint">TAF:HDR_1x2</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="IC_2_93323" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>179d4cfe-cfb8-5637-998a-a47e376c2d33</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="PHONO_R_J3">
+      <value>phono_channel J3</value>
+      <footprint>TAF:HDR_1x6</footprint>
+      <fields>
+        <field name="Footprint">TAF:HDR_1x6</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="IC_6_112945" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>602409d6-1ec8-5c2d-9ea9-231bf0a8fad4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="PSU_J1">
+      <value>psu J1</value>
+      <footprint>TAF:HDR_1x3</footprint>
+      <fields>
+        <field name="Footprint">TAF:HDR_1x3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="IC_3_129347" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>595ac4bc-cfb3-5115-992d-9f6c0645a806</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="PSU_J2">
+      <value>psu J2</value>
+      <footprint>TAF:HDR_1x2</footprint>
+      <fields>
+        <field name="Footprint">TAF:HDR_1x2</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="IC_2_867168" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b792e3b4-2634-5a8f-915b-b307cb0ca305</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="PSU_J3">
+      <value>psu J3</value>
+      <footprint>TAF:HDR_1x2</footprint>
+      <fields>
+        <field name="Footprint">TAF:HDR_1x2</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="IC_2_473369" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6c829e89-1ac6-5469-be1f-06a44c7eea1f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="PSU_J4">
+      <value>psu J4</value>
+      <footprint>TAF:HDR_1x2</footprint>
+      <fields>
+        <field name="Footprint">TAF:HDR_1x2</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="IC_2_40060" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e4606280-bee2-50c9-aca6-a0cda7ff86e3</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="PSU_J5">
+      <value>psu J5</value>
+      <footprint>TAF:HDR_1x2</footprint>
+      <fields>
+        <field name="Footprint">TAF:HDR_1x2</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="IC_2_814631" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2402af55-6cf1-59de-809f-f8c6c668db67</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="PSU_J6">
+      <value>psu J6</value>
+      <footprint>TAF:HDR_1x7</footprint>
+      <fields>
+        <field name="Footprint">TAF:HDR_1x7</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="IC_7_211055" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5f557ef4-88f4-5728-96ee-2c442b31c24a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="PSU_J7">
+      <value>psu J7</value>
+      <footprint>TAF:HDR_1x3</footprint>
+      <fields>
+        <field name="Footprint">TAF:HDR_1x3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="IC_3_403056" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>af0ea33d-927b-58ba-a03e-1639acbf6f2e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="PSU_J8">
+      <value>psu J8</value>
+      <footprint>TAF:HDR_1x6</footprint>
+      <fields>
+        <field name="Footprint">TAF:HDR_1x6</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="IC_6_108785" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a09f73b6-4571-52ac-9dbc-199ad72a0da1</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="PSU_J9">
+      <value>psu J9</value>
+      <footprint>TAF:HDR_1x4</footprint>
+      <fields>
+        <field name="Footprint">TAF:HDR_1x4</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="IC_4_582302" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c90a723a-841b-5bd2-aa63-27b861bc93c3</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="P_BT">
+      <value>Bluetooth module audio out</value>
+      <footprint>TAF:TERM_3_P5.08</footprint>
+      <fields>
+        <field name="Footprint">TAF:TERM_3_P5.08</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="CONN_3_374980" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1c99eb2a-17a2-5548-a980-96080875a544</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="P_BTPWR">
+      <value>Bluetooth module power</value>
+      <footprint>TAF:TERM_2_P5.08</footprint>
+      <fields>
+        <field name="Footprint">TAF:TERM_2_P5.08</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="CONN_2_608085" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>329913a8-459c-540c-9c90-8f53986628f8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="P_DIRECT">
+      <value>Front DIRECT switch</value>
+      <footprint>TAF:TERM_2_P5.08</footprint>
+      <fields>
+        <field name="Footprint">TAF:TERM_2_P5.08</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="CONN_2_873134" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>33dfb36c-1bc0-5ee5-aa24-fc9e8814909e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="P_ENC">
+      <value>Front rotary encoder</value>
+      <footprint>TAF:TERM_5_P5.08</footprint>
+      <fields>
+        <field name="Footprint">TAF:TERM_5_P5.08</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="CONN_5_506224" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b94a87cc-32d5-5334-8761-14d77b5a5911</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="P_IR">
+      <value>Front IR receiver</value>
+      <footprint>TAF:TERM_3_P5.08</footprint>
+      <fields>
+        <field name="Footprint">TAF:TERM_3_P5.08</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="CONN_3_696523" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>074f3a42-a57f-5c95-9cd9-5764eac0383c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="P_LINE1">
+      <value>Rear RCA LINE 1 (stereo)</value>
+      <footprint>TAF:TERM_3_P5.08</footprint>
+      <fields>
+        <field name="Footprint">TAF:TERM_3_P5.08</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="CONN_3_26629" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7a279d91-f5a0-5c76-a093-d5190fa00d61</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="P_LINE2">
+      <value>Rear RCA LINE 2 (stereo)</value>
+      <footprint>TAF:TERM_3_P5.08</footprint>
+      <fields>
+        <field name="Footprint">TAF:TERM_3_P5.08</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="CONN_3_738608" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e369d402-1a90-5084-a13d-7a525b92719b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="P_MC">
+      <value>Rear MC phono in (to MC step-up)</value>
+      <footprint>TAF:TERM_4_P5.08</footprint>
+      <fields>
+        <field name="Footprint">TAF:TERM_4_P5.08</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="CONN_4_698516" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>330923f1-6c72-5e99-8f87-77e147a04a88</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="P_MM">
+      <value>Rear RCA MM phono in (use instead of MC)</value>
+      <footprint>TAF:TERM_3_P5.08</footprint>
+      <fields>
+        <field name="Footprint">TAF:TERM_3_P5.08</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="CONN_3_488284" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>cf38cdab-69e6-5999-a307-bacaa5dee923</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="P_OUTRCA">
+      <value>Rear RCA outputs</value>
+      <footprint>TAF:TERM_3_P5.08</footprint>
+      <fields>
+        <field name="Footprint">TAF:TERM_3_P5.08</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="CONN_3_17955" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4dc61f82-0525-56cb-bc2a-cc92a7848dc8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="P_OUTXL">
+      <value>Rear XLR left</value>
+      <footprint>TAF:TERM_3_P5.08</footprint>
+      <fields>
+        <field name="Footprint">TAF:TERM_3_P5.08</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="CONN_3_304395" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1f2a9d0d-a8c3-588d-8bb0-4780900a5041</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="P_OUTXR">
+      <value>Rear XLR right</value>
+      <footprint>TAF:TERM_3_P5.08</footprint>
+      <fields>
+        <field name="Footprint">TAF:TERM_3_P5.08</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="CONN_3_5410" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9c9642e3-b7e7-5ee4-b4b9-a1e608a33c7f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="P_SPARE">
+      <value>Rear spare input</value>
+      <footprint>TAF:TERM_3_P5.08</footprint>
+      <fields>
+        <field name="Footprint">TAF:TERM_3_P5.08</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="CONN_3_982222" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4ac7c0ad-89b1-5248-9b07-771212ebf317</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="P_TONE_L">
+      <value>Front pots L: bass 20k, treble 20k</value>
+      <footprint>TAF:TERM_6_P5.08</footprint>
+      <fields>
+        <field name="Footprint">TAF:TERM_6_P5.08</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="CONN_6_176935" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a9be0dfa-b885-5ef6-933e-a8950825d1fe</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="P_TONE_R">
+      <value>Front pots R: bass 20k, treble 20k</value>
+      <footprint>TAF:TERM_6_P5.08</footprint>
+      <fields>
+        <field name="Footprint">TAF:TERM_6_P5.08</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="CONN_6_874014" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c273638c-5db3-51cb-9713-ca51ec3ca9be</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="P_TXFMR">
+      <value>Mains transformer secondaries -&gt; PSU mai</value>
+      <footprint>TAF:HDR_1x17</footprint>
+      <fields>
+        <field name="Footprint">TAF:HDR_1x17</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="IC_17_327056" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7ecee298-b12e-50a7-8dd9-34e8540526fc</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="9"/>
+            <pin num="10"/>
+            <pin num="11"/>
+            <pin num="12"/>
+            <pin num="13"/>
+            <pin num="14"/>
+            <pin num="15"/>
+            <pin num="16"/>
+            <pin num="17"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="SEL_J1">
+      <value>selector J1</value>
+      <footprint>TAF:HDR_1x3</footprint>
+      <fields>
+        <field name="Footprint">TAF:HDR_1x3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="IC_3_26629" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0d9ca0ef-6617-5469-b575-c092364a271d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="SEL_J2">
+      <value>selector J2</value>
+      <footprint>TAF:HDR_1x3</footprint>
+      <fields>
+        <field name="Footprint">TAF:HDR_1x3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="IC_3_738608" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b9aab699-50b4-5467-83be-3f4bacc78042</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="SEL_J3">
+      <value>selector J3</value>
+      <footprint>TAF:HDR_1x3</footprint>
+      <fields>
+        <field name="Footprint">TAF:HDR_1x3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="IC_3_274577" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f9dcb99d-b4c8-5fae-ab74-a28ddb163f1d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="SEL_J4">
+      <value>selector J4</value>
+      <footprint>TAF:HDR_1x3</footprint>
+      <fields>
+        <field name="Footprint">TAF:HDR_1x3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="IC_3_374980" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2ecd64ef-06b4-579e-8a75-5fbfd644aacf</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="SEL_J5">
+      <value>selector J5</value>
+      <footprint>TAF:HDR_1x3</footprint>
+      <fields>
+        <field name="Footprint">TAF:HDR_1x3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="IC_3_982222" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>14b660d9-e7b9-55e8-8580-91b20e1deebd</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="SEL_J6">
+      <value>selector J6</value>
+      <footprint>TAF:HDR_1x3</footprint>
+      <fields>
+        <field name="Footprint">TAF:HDR_1x3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="IC_3_387027" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6a63162e-c948-5123-86ad-12aa9de5e3f4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="SEL_J7">
+      <value>selector J7</value>
+      <footprint>TAF:HDR_1x7</footprint>
+      <fields>
+        <field name="Footprint">TAF:HDR_1x7</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TAF" part="IC_7_54200" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="hardware/system/system.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>fadcaa54-24f4-513d-8f8e-d55bf8c70c0d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="TAF" part="CONN_2_608085">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">CONN_2_608085</field>
+        <field name="Footprint">TAF:TERM_2_P5.08</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="+5V" type="passive"/>
+        <pin num="2" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="TAF" part="CONN_2_873134">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">CONN_2_873134</field>
+        <field name="Footprint">TAF:TERM_2_P5.08</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="SW_DIRECT" type="passive"/>
+        <pin num="2" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="TAF" part="CONN_3_17955">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">CONN_3_17955</field>
+        <field name="Footprint">TAF:TERM_3_P5.08</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="OUT_RCA_L" type="passive"/>
+        <pin num="2" name="OUT_RCA_R" type="passive"/>
+        <pin num="3" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="TAF" part="CONN_3_26629">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">CONN_3_26629</field>
+        <field name="Footprint">TAF:TERM_3_P5.08</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="LINE1_L" type="passive"/>
+        <pin num="2" name="LINE1_R" type="passive"/>
+        <pin num="3" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="TAF" part="CONN_3_304395">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">CONN_3_304395</field>
+        <field name="Footprint">TAF:TERM_3_P5.08</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="OUT_XL_H" type="passive"/>
+        <pin num="2" name="OUT_XL_C" type="passive"/>
+        <pin num="3" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="TAF" part="CONN_3_374980">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">CONN_3_374980</field>
+        <field name="Footprint">TAF:TERM_3_P5.08</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="BT_L" type="passive"/>
+        <pin num="2" name="BT_R" type="passive"/>
+        <pin num="3" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="TAF" part="CONN_3_488284">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">CONN_3_488284</field>
+        <field name="Footprint">TAF:TERM_3_P5.08</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="PHIN_L" type="passive"/>
+        <pin num="2" name="PHIN_R" type="passive"/>
+        <pin num="3" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="TAF" part="CONN_3_5410">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">CONN_3_5410</field>
+        <field name="Footprint">TAF:TERM_3_P5.08</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="OUT_XR_H" type="passive"/>
+        <pin num="2" name="OUT_XR_C" type="passive"/>
+        <pin num="3" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="TAF" part="CONN_3_696523">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">CONN_3_696523</field>
+        <field name="Footprint">TAF:TERM_3_P5.08</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="IR_OUT" type="passive"/>
+        <pin num="2" name="GND" type="passive"/>
+        <pin num="3" name="+3V3" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="TAF" part="CONN_3_738608">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">CONN_3_738608</field>
+        <field name="Footprint">TAF:TERM_3_P5.08</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="LINE2_L" type="passive"/>
+        <pin num="2" name="LINE2_R" type="passive"/>
+        <pin num="3" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="TAF" part="CONN_3_982222">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">CONN_3_982222</field>
+        <field name="Footprint">TAF:TERM_3_P5.08</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="SP_L" type="passive"/>
+        <pin num="2" name="SP_R" type="passive"/>
+        <pin num="3" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="TAF" part="CONN_4_698516">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">CONN_4_698516</field>
+        <field name="Footprint">TAF:TERM_4_P5.08</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="MC_L" type="passive"/>
+        <pin num="2" name="MCG_L" type="passive"/>
+        <pin num="3" name="MC_R" type="passive"/>
+        <pin num="4" name="MCG_R" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="TAF" part="CONN_5_506224">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">CONN_5_506224</field>
+        <field name="Footprint">TAF:TERM_5_P5.08</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="ENC_A" type="passive"/>
+        <pin num="2" name="ENC_B" type="passive"/>
+        <pin num="3" name="ENC_SW" type="passive"/>
+        <pin num="4" name="+3V3" type="passive"/>
+        <pin num="5" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="TAF" part="CONN_6_176935">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">CONN_6_176935</field>
+        <field name="Footprint">TAF:TERM_6_P5.08</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="TB_L" type="passive"/>
+        <pin num="2" name="BW_L" type="passive"/>
+        <pin num="3" name="BB_L" type="passive"/>
+        <pin num="4" name="TT_L" type="passive"/>
+        <pin num="5" name="TO_L" type="passive"/>
+        <pin num="6" name="TL_L" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="TAF" part="CONN_6_874014">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">CONN_6_874014</field>
+        <field name="Footprint">TAF:TERM_6_P5.08</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="TB_R" type="passive"/>
+        <pin num="2" name="BW_R" type="passive"/>
+        <pin num="3" name="BB_R" type="passive"/>
+        <pin num="4" name="TT_R" type="passive"/>
+        <pin num="5" name="TO_R" type="passive"/>
+        <pin num="6" name="TL_R" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="TAF" part="IC_17_327056">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">IC_17_327056</field>
+        <field name="Footprint">TAF:HDR_1x17</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="HVAC_A" type="passive"/>
+        <pin num="2" name="HVAC_CT" type="passive"/>
+        <pin num="3" name="HVAC_B" type="passive"/>
+        <pin num="4" name="RECT_H1" type="passive"/>
+        <pin num="5" name="RECT_H2" type="passive"/>
+        <pin num="6" name="NEGAC_A" type="passive"/>
+        <pin num="7" name="NEGAC_B" type="passive"/>
+        <pin num="8" name="V12AC_A" type="passive"/>
+        <pin num="9" name="V12AC_B" type="passive"/>
+        <pin num="10" name="HEAT8_A" type="passive"/>
+        <pin num="11" name="HEAT8_B" type="passive"/>
+        <pin num="12" name="HEATA_1" type="passive"/>
+        <pin num="13" name="HEATA_CT" type="passive"/>
+        <pin num="14" name="HEATA_2" type="passive"/>
+        <pin num="15" name="HEATB_1" type="passive"/>
+        <pin num="16" name="HEATB_CT" type="passive"/>
+        <pin num="17" name="HEATB_2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="TAF" part="IC_2_40060">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">IC_2_40060</field>
+        <field name="Footprint">TAF:HDR_1x2</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="V12AC_A" type="passive"/>
+        <pin num="2" name="V12AC_B" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="TAF" part="IC_2_425542">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">IC_2_425542</field>
+        <field name="Footprint">TAF:HDR_1x2</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="MM_R" type="passive"/>
+        <pin num="2" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="TAF" part="IC_2_451649">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">IC_2_451649</field>
+        <field name="Footprint">TAF:HDR_1x2</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="+12V" type="passive"/>
+        <pin num="2" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="TAF" part="IC_2_473369">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">IC_2_473369</field>
+        <field name="Footprint">TAF:HDR_1x2</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="NEGAC_A" type="passive"/>
+        <pin num="2" name="NEGAC_B" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="TAF" part="IC_2_490564">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">IC_2_490564</field>
+        <field name="Footprint">TAF:HDR_1x2</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="MC_R" type="passive"/>
+        <pin num="2" name="MCG_R" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="TAF" part="IC_2_542194">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">IC_2_542194</field>
+        <field name="Footprint">TAF:HDR_1x2</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="MC_L" type="passive"/>
+        <pin num="2" name="MCG_L" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="TAF" part="IC_2_56351">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">IC_2_56351</field>
+        <field name="Footprint">TAF:HDR_1x2</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="+12V" type="passive"/>
+        <pin num="2" name="COIL_DIR" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="TAF" part="IC_2_595483">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">IC_2_595483</field>
+        <field name="Footprint">TAF:HDR_1x2</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="LIN" type="passive"/>
+        <pin num="2" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="TAF" part="IC_2_608085">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">IC_2_608085</field>
+        <field name="Footprint">TAF:HDR_1x2</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="+5V" type="passive"/>
+        <pin num="2" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="TAF" part="IC_2_700559">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">IC_2_700559</field>
+        <field name="Footprint">TAF:HDR_1x2</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="MM_L" type="passive"/>
+        <pin num="2" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="TAF" part="IC_2_795019">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">IC_2_795019</field>
+        <field name="Footprint">TAF:HDR_1x2</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="OUT_RCA" type="passive"/>
+        <pin num="2" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="TAF" part="IC_2_814631">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">IC_2_814631</field>
+        <field name="Footprint">TAF:HDR_1x2</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="HEAT8_A" type="passive"/>
+        <pin num="2" name="HEAT8_B" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="TAF" part="IC_2_847046">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">IC_2_847046</field>
+        <field name="Footprint">TAF:HDR_1x2</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="PH_IN" type="passive"/>
+        <pin num="2" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="TAF" part="IC_2_867168">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">IC_2_867168</field>
+        <field name="Footprint">TAF:HDR_1x2</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="RECT_H1" type="passive"/>
+        <pin num="2" name="RECT_H2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="TAF" part="IC_2_873134">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">IC_2_873134</field>
+        <field name="Footprint">TAF:HDR_1x2</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="SW_DIRECT" type="passive"/>
+        <pin num="2" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="TAF" part="IC_2_93323">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">IC_2_93323</field>
+        <field name="Footprint">TAF:HDR_1x2</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="PH_OUT" type="passive"/>
+        <pin num="2" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="TAF" part="IC_3_129347">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">IC_3_129347</field>
+        <field name="Footprint">TAF:HDR_1x3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="HVAC_A" type="passive"/>
+        <pin num="2" name="HVAC_CT" type="passive"/>
+        <pin num="3" name="HVAC_B" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="TAF" part="IC_3_26629">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">IC_3_26629</field>
+        <field name="Footprint">TAF:HDR_1x3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="LINE1_L" type="passive"/>
+        <pin num="2" name="LINE1_R" type="passive"/>
+        <pin num="3" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="TAF" part="IC_3_274577">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">IC_3_274577</field>
+        <field name="Footprint">TAF:HDR_1x3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="PH_L" type="passive"/>
+        <pin num="2" name="PH_R" type="passive"/>
+        <pin num="3" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="TAF" part="IC_3_27970">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">IC_3_27970</field>
+        <field name="Footprint">TAF:HDR_1x3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="L_OUT" type="passive"/>
+        <pin num="2" name="R_OUT" type="passive"/>
+        <pin num="3" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="TAF" part="IC_3_305716">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">IC_3_305716</field>
+        <field name="Footprint">TAF:HDR_1x3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="XA" type="passive"/>
+        <pin num="2" name="XB" type="passive"/>
+        <pin num="3" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="TAF" part="IC_3_374980">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">IC_3_374980</field>
+        <field name="Footprint">TAF:HDR_1x3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="BT_L" type="passive"/>
+        <pin num="2" name="BT_R" type="passive"/>
+        <pin num="3" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="TAF" part="IC_3_387027">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">IC_3_387027</field>
+        <field name="Footprint">TAF:HDR_1x3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="L_IN" type="passive"/>
+        <pin num="2" name="R_IN" type="passive"/>
+        <pin num="3" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="TAF" part="IC_3_403056">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">IC_3_403056</field>
+        <field name="Footprint">TAF:HDR_1x3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="HEATDC_P" type="passive"/>
+        <pin num="2" name="HEATDC_N" type="passive"/>
+        <pin num="3" name="ELEV" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="TAF" part="IC_3_468805">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">IC_3_468805</field>
+        <field name="Footprint">TAF:HDR_1x3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="HV250" type="passive"/>
+        <pin num="2" name="+12V" type="passive"/>
+        <pin num="3" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="TAF" part="IC_3_509182">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">IC_3_509182</field>
+        <field name="Footprint">TAF:HDR_1x3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="XR_H" type="passive"/>
+        <pin num="2" name="XR_C" type="passive"/>
+        <pin num="3" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="TAF" part="IC_3_614911">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">IC_3_614911</field>
+        <field name="Footprint">TAF:HDR_1x3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="HEB_1" type="passive"/>
+        <pin num="2" name="HEB_2" type="passive"/>
+        <pin num="3" name="ELEV" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="TAF" part="IC_3_696523">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">IC_3_696523</field>
+        <field name="Footprint">TAF:HDR_1x3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="IR_OUT" type="passive"/>
+        <pin num="2" name="GND" type="passive"/>
+        <pin num="3" name="+3V3" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="TAF" part="IC_3_738608">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">IC_3_738608</field>
+        <field name="Footprint">TAF:HDR_1x3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="LINE2_L" type="passive"/>
+        <pin num="2" name="LINE2_R" type="passive"/>
+        <pin num="3" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="TAF" part="IC_3_902911">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">IC_3_902911</field>
+        <field name="Footprint">TAF:HDR_1x3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="XL_H" type="passive"/>
+        <pin num="2" name="XL_C" type="passive"/>
+        <pin num="3" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="TAF" part="IC_3_973470">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">IC_3_973470</field>
+        <field name="Footprint">TAF:HDR_1x3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="RCA_L_OUT" type="passive"/>
+        <pin num="2" name="RCA_R_OUT" type="passive"/>
+        <pin num="3" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="TAF" part="IC_3_982222">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">IC_3_982222</field>
+        <field name="Footprint">TAF:HDR_1x3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="SP_L" type="passive"/>
+        <pin num="2" name="SP_R" type="passive"/>
+        <pin num="3" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="TAF" part="IC_3_995175">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">IC_3_995175</field>
+        <field name="Footprint">TAF:HDR_1x3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="IND_L" type="passive"/>
+        <pin num="2" name="IND_R" type="passive"/>
+        <pin num="3" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="TAF" part="IC_4_582302">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">IC_4_582302</field>
+        <field name="Footprint">TAF:HDR_1x4</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="HEATA_1" type="passive"/>
+        <pin num="2" name="HEATA_2" type="passive"/>
+        <pin num="3" name="HEATB_1" type="passive"/>
+        <pin num="4" name="HEATB_2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="TAF" part="IC_4_697685">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">IC_4_697685</field>
+        <field name="Footprint">TAF:HDR_1x4</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="HLB_1" type="passive"/>
+        <pin num="2" name="HLB_2" type="passive"/>
+        <pin num="3" name="HOA_1" type="passive"/>
+        <pin num="4" name="HOA_2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="TAF" part="IC_4_792523">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">IC_4_792523</field>
+        <field name="Footprint">TAF:HDR_1x4</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="COIL_DIR_L" type="passive"/>
+        <pin num="2" name="COIL_DIR_R" type="passive"/>
+        <pin num="3" name="+12V" type="passive"/>
+        <pin num="4" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="TAF" part="IC_5_506224">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">IC_5_506224</field>
+        <field name="Footprint">TAF:HDR_1x5</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="ENC_A" type="passive"/>
+        <pin num="2" name="ENC_B" type="passive"/>
+        <pin num="3" name="ENC_SW" type="passive"/>
+        <pin num="4" name="+3V3" type="passive"/>
+        <pin num="5" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="TAF" part="IC_6_108785">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">IC_6_108785</field>
+        <field name="Footprint">TAF:HDR_1x6</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="HEATA_1" type="passive"/>
+        <pin num="2" name="HEATA_CT" type="passive"/>
+        <pin num="3" name="HEATA_2" type="passive"/>
+        <pin num="4" name="HEATB_1" type="passive"/>
+        <pin num="5" name="HEATB_CT" type="passive"/>
+        <pin num="6" name="HEATB_2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="TAF" part="IC_6_112945">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">IC_6_112945</field>
+        <field name="Footprint">TAF:HDR_1x6</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="HV250" type="passive"/>
+        <pin num="2" name="HV180" type="passive"/>
+        <pin num="3" name="REF1" type="passive"/>
+        <pin num="4" name="GND" type="passive"/>
+        <pin num="5" name="HEATDC_P" type="passive"/>
+        <pin num="6" name="HEATDC_N" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="TAF" part="IC_6_630627">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">IC_6_630627</field>
+        <field name="Footprint">TAF:HDR_1x6</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="TB" type="passive"/>
+        <pin num="2" name="BW" type="passive"/>
+        <pin num="3" name="BB" type="passive"/>
+        <pin num="4" name="TT" type="passive"/>
+        <pin num="5" name="TO" type="passive"/>
+        <pin num="6" name="TL" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="TAF" part="IC_6_69786">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">IC_6_69786</field>
+        <field name="Footprint">TAF:HDR_1x6</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="HV250" type="passive"/>
+        <pin num="2" name="HV180" type="passive"/>
+        <pin num="3" name="REF1" type="passive"/>
+        <pin num="4" name="REF2" type="passive"/>
+        <pin num="5" name="VNEG150" type="passive"/>
+        <pin num="6" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="TAF" part="IC_7_211055">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">IC_7_211055</field>
+        <field name="Footprint">TAF:HDR_1x7</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="HV250" type="passive"/>
+        <pin num="2" name="HV180" type="passive"/>
+        <pin num="3" name="REF1" type="passive"/>
+        <pin num="4" name="REF2" type="passive"/>
+        <pin num="5" name="VNEG150" type="passive"/>
+        <pin num="6" name="+12V" type="passive"/>
+        <pin num="7" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="TAF" part="IC_7_260796">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">IC_7_260796</field>
+        <field name="Footprint">TAF:HDR_1x7</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="COIL_RCA" type="passive"/>
+        <pin num="2" name="COIL_XL" type="passive"/>
+        <pin num="3" name="COIL_XR" type="passive"/>
+        <pin num="4" name="COIL_MUTE" type="passive"/>
+        <pin num="5" name="TRIP_N" type="passive"/>
+        <pin num="6" name="+12V" type="passive"/>
+        <pin num="7" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="TAF" part="IC_7_349561">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">IC_7_349561</field>
+        <field name="Footprint">TAF:HDR_1x7</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="+12V" type="passive"/>
+        <pin num="2" name="COIL_RCA" type="passive"/>
+        <pin num="3" name="COIL_XL" type="passive"/>
+        <pin num="4" name="COIL_XR" type="passive"/>
+        <pin num="5" name="COIL_MUTE" type="passive"/>
+        <pin num="6" name="TRIP_N" type="passive"/>
+        <pin num="7" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="TAF" part="IC_7_54200">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">IC_7_54200</field>
+        <field name="Footprint">TAF:HDR_1x7</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="+12V" type="passive"/>
+        <pin num="2" name="COIL_SEL0" type="passive"/>
+        <pin num="3" name="COIL_SEL1" type="passive"/>
+        <pin num="4" name="COIL_SEL2" type="passive"/>
+        <pin num="5" name="COIL_SEL3" type="passive"/>
+        <pin num="6" name="COIL_SEL4" type="passive"/>
+        <pin num="7" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="TAF" part="IC_7_682472">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">IC_7_682472</field>
+        <field name="Footprint">TAF:HDR_1x7</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="RCA_L" type="passive"/>
+        <pin num="2" name="RCA_R" type="passive"/>
+        <pin num="3" name="XA_L" type="passive"/>
+        <pin num="4" name="XB_L" type="passive"/>
+        <pin num="5" name="XA_R" type="passive"/>
+        <pin num="6" name="XB_R" type="passive"/>
+        <pin num="7" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="TAF" part="IC_7_979973">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">IC_7_979973</field>
+        <field name="Footprint">TAF:HDR_1x7</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="COIL_SEL0" type="passive"/>
+        <pin num="2" name="COIL_SEL1" type="passive"/>
+        <pin num="3" name="COIL_SEL2" type="passive"/>
+        <pin num="4" name="COIL_SEL3" type="passive"/>
+        <pin num="5" name="COIL_SEL4" type="passive"/>
+        <pin num="6" name="+12V" type="passive"/>
+        <pin num="7" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="TAF" part="IC_9_437765">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">IC_9_437765</field>
+        <field name="Footprint">TAF:HDR_1x9</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="CTL0" type="passive"/>
+        <pin num="2" name="CTL1" type="passive"/>
+        <pin num="3" name="CTL2" type="passive"/>
+        <pin num="4" name="CTL3" type="passive"/>
+        <pin num="5" name="CTL4" type="passive"/>
+        <pin num="6" name="CTL5" type="passive"/>
+        <pin num="7" name="CTL6" type="passive"/>
+        <pin num="8" name="+12V" type="passive"/>
+        <pin num="9" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries/>
+  <nets>
+    <net code="1" name="/+3V3" class="Default">
+      <node ref="CTRL_J6" pin="4" pinfunction="+3V3_4" pintype="passive"/>
+      <node ref="CTRL_J7" pin="3" pinfunction="+3V3_3" pintype="passive"/>
+      <node ref="P_ENC" pin="4" pinfunction="+3V3_4" pintype="passive"/>
+      <node ref="P_IR" pin="3" pinfunction="+3V3_3" pintype="passive"/>
+    </net>
+    <net code="2" name="/+5V" class="Default">
+      <node ref="CTRL_J9" pin="1" pinfunction="+5V_1" pintype="passive"/>
+      <node ref="P_BTPWR" pin="1" pinfunction="+5V_1" pintype="passive"/>
+    </net>
+    <net code="3" name="/+12V" class="Default">
+      <node ref="CTRL_J1" pin="1" pinfunction="+12V_1" pintype="passive"/>
+      <node ref="CTRL_J2" pin="6" pinfunction="+12V_6" pintype="passive"/>
+      <node ref="CTRL_J3" pin="3" pinfunction="+12V_3" pintype="passive"/>
+      <node ref="CTRL_J4" pin="6" pinfunction="+12V_6" pintype="passive"/>
+      <node ref="CTRL_J5" pin="8" pinfunction="+12V_8" pintype="passive"/>
+      <node ref="IND_J2" pin="2" pinfunction="+12V_2" pintype="passive"/>
+      <node ref="LAD_J1" pin="8" pinfunction="+12V_8" pintype="passive"/>
+      <node ref="LINE_L_J7" pin="1" pinfunction="+12V_1" pintype="passive"/>
+      <node ref="LINE_R_J7" pin="1" pinfunction="+12V_1" pintype="passive"/>
+      <node ref="OUT_J5" pin="1" pinfunction="+12V_1" pintype="passive"/>
+      <node ref="PSU_J6" pin="6" pinfunction="+12V_6" pintype="passive"/>
+      <node ref="SEL_J7" pin="1" pinfunction="+12V_1" pintype="passive"/>
+    </net>
+    <net code="4" name="/BB_L" class="Default">
+      <node ref="LINE_L_J5" pin="3" pinfunction="BB_3" pintype="passive"/>
+      <node ref="P_TONE_L" pin="3" pinfunction="BB_L_3" pintype="passive"/>
+    </net>
+    <net code="5" name="/BB_R" class="Default">
+      <node ref="LINE_R_J5" pin="3" pinfunction="BB_3" pintype="passive"/>
+      <node ref="P_TONE_R" pin="3" pinfunction="BB_R_3" pintype="passive"/>
+    </net>
+    <net code="6" name="/BT_L" class="Default">
+      <node ref="P_BT" pin="1" pinfunction="BT_L_1" pintype="passive"/>
+      <node ref="SEL_J4" pin="1" pinfunction="BT_L_1" pintype="passive"/>
+    </net>
+    <net code="7" name="/BT_R" class="Default">
+      <node ref="P_BT" pin="2" pinfunction="BT_R_2" pintype="passive"/>
+      <node ref="SEL_J4" pin="2" pinfunction="BT_R_2" pintype="passive"/>
+    </net>
+    <net code="8" name="/BW_L" class="Default">
+      <node ref="LINE_L_J5" pin="2" pinfunction="BW_2" pintype="passive"/>
+      <node ref="P_TONE_L" pin="2" pinfunction="BW_L_2" pintype="passive"/>
+    </net>
+    <net code="9" name="/BW_R" class="Default">
+      <node ref="LINE_R_J5" pin="2" pinfunction="BW_2" pintype="passive"/>
+      <node ref="P_TONE_R" pin="2" pinfunction="BW_R_2" pintype="passive"/>
+    </net>
+    <net code="10" name="/COIL_DIR_L" class="Default">
+      <node ref="CTRL_J3" pin="1" pinfunction="COIL_DIR_L_1" pintype="passive"/>
+      <node ref="LINE_L_J7" pin="2" pinfunction="COIL_DIR_2" pintype="passive"/>
+    </net>
+    <net code="11" name="/COIL_DIR_R" class="Default">
+      <node ref="CTRL_J3" pin="2" pinfunction="COIL_DIR_R_2" pintype="passive"/>
+      <node ref="LINE_R_J7" pin="2" pinfunction="COIL_DIR_2" pintype="passive"/>
+    </net>
+    <net code="12" name="/COIL_MUTE" class="Default">
+      <node ref="CTRL_J4" pin="4" pinfunction="COIL_MUTE_4" pintype="passive"/>
+      <node ref="OUT_J5" pin="5" pinfunction="COIL_MUTE_5" pintype="passive"/>
+    </net>
+    <net code="13" name="/COIL_RCA" class="Default">
+      <node ref="CTRL_J4" pin="1" pinfunction="COIL_RCA_1" pintype="passive"/>
+      <node ref="OUT_J5" pin="2" pinfunction="COIL_RCA_2" pintype="passive"/>
+    </net>
+    <net code="14" name="/COIL_SEL0" class="Default">
+      <node ref="CTRL_J2" pin="1" pinfunction="COIL_SEL0_1" pintype="passive"/>
+      <node ref="SEL_J7" pin="2" pinfunction="COIL_SEL0_2" pintype="passive"/>
+    </net>
+    <net code="15" name="/COIL_SEL1" class="Default">
+      <node ref="CTRL_J2" pin="2" pinfunction="COIL_SEL1_2" pintype="passive"/>
+      <node ref="SEL_J7" pin="3" pinfunction="COIL_SEL1_3" pintype="passive"/>
+    </net>
+    <net code="16" name="/COIL_SEL2" class="Default">
+      <node ref="CTRL_J2" pin="3" pinfunction="COIL_SEL2_3" pintype="passive"/>
+      <node ref="SEL_J7" pin="4" pinfunction="COIL_SEL2_4" pintype="passive"/>
+    </net>
+    <net code="17" name="/COIL_SEL3" class="Default">
+      <node ref="CTRL_J2" pin="4" pinfunction="COIL_SEL3_4" pintype="passive"/>
+      <node ref="SEL_J7" pin="5" pinfunction="COIL_SEL3_5" pintype="passive"/>
+    </net>
+    <net code="18" name="/COIL_SEL4" class="Default">
+      <node ref="CTRL_J2" pin="5" pinfunction="COIL_SEL4_5" pintype="passive"/>
+      <node ref="SEL_J7" pin="6" pinfunction="COIL_SEL4_6" pintype="passive"/>
+    </net>
+    <net code="19" name="/COIL_XL" class="Default">
+      <node ref="CTRL_J4" pin="2" pinfunction="COIL_XL_2" pintype="passive"/>
+      <node ref="OUT_J5" pin="3" pinfunction="COIL_XL_3" pintype="passive"/>
+    </net>
+    <net code="20" name="/COIL_XR" class="Default">
+      <node ref="CTRL_J4" pin="3" pinfunction="COIL_XR_3" pintype="passive"/>
+      <node ref="OUT_J5" pin="4" pinfunction="COIL_XR_4" pintype="passive"/>
+    </net>
+    <net code="21" name="/CTL0" class="Default">
+      <node ref="CTRL_J5" pin="1" pinfunction="CTL0_1" pintype="passive"/>
+      <node ref="LAD_J1" pin="1" pinfunction="CTL0_1" pintype="passive"/>
+    </net>
+    <net code="22" name="/CTL1" class="Default">
+      <node ref="CTRL_J5" pin="2" pinfunction="CTL1_2" pintype="passive"/>
+      <node ref="LAD_J1" pin="2" pinfunction="CTL1_2" pintype="passive"/>
+    </net>
+    <net code="23" name="/CTL2" class="Default">
+      <node ref="CTRL_J5" pin="3" pinfunction="CTL2_3" pintype="passive"/>
+      <node ref="LAD_J1" pin="3" pinfunction="CTL2_3" pintype="passive"/>
+    </net>
+    <net code="24" name="/CTL3" class="Default">
+      <node ref="CTRL_J5" pin="4" pinfunction="CTL3_4" pintype="passive"/>
+      <node ref="LAD_J1" pin="4" pinfunction="CTL3_4" pintype="passive"/>
+    </net>
+    <net code="25" name="/CTL4" class="Default">
+      <node ref="CTRL_J5" pin="5" pinfunction="CTL4_5" pintype="passive"/>
+      <node ref="LAD_J1" pin="5" pinfunction="CTL4_5" pintype="passive"/>
+    </net>
+    <net code="26" name="/CTL5" class="Default">
+      <node ref="CTRL_J5" pin="6" pinfunction="CTL5_6" pintype="passive"/>
+      <node ref="LAD_J1" pin="6" pinfunction="CTL5_6" pintype="passive"/>
+    </net>
+    <net code="27" name="/CTL6" class="Default">
+      <node ref="CTRL_J5" pin="7" pinfunction="CTL6_7" pintype="passive"/>
+      <node ref="LAD_J1" pin="7" pinfunction="CTL6_7" pintype="passive"/>
+    </net>
+    <net code="28" name="/ELEV" class="Default">
+      <node ref="IND_J3" pin="3" pinfunction="ELEV_3" pintype="passive"/>
+      <node ref="PSU_J7" pin="3" pinfunction="ELEV_3" pintype="passive"/>
+    </net>
+    <net code="29" name="/ENC_A" class="Default">
+      <node ref="CTRL_J6" pin="1" pinfunction="ENC_A_1" pintype="passive"/>
+      <node ref="P_ENC" pin="1" pinfunction="ENC_A_1" pintype="passive"/>
+    </net>
+    <net code="30" name="/ENC_B" class="Default">
+      <node ref="CTRL_J6" pin="2" pinfunction="ENC_B_2" pintype="passive"/>
+      <node ref="P_ENC" pin="2" pinfunction="ENC_B_2" pintype="passive"/>
+    </net>
+    <net code="31" name="/ENC_SW" class="Default">
+      <node ref="CTRL_J6" pin="3" pinfunction="ENC_SW_3" pintype="passive"/>
+      <node ref="P_ENC" pin="3" pinfunction="ENC_SW_3" pintype="passive"/>
+    </net>
+    <net code="32" name="/GND" class="Default">
+      <node ref="CTRL_J1" pin="2" pinfunction="GND_2" pintype="passive"/>
+      <node ref="CTRL_J2" pin="7" pinfunction="GND_7" pintype="passive"/>
+      <node ref="CTRL_J3" pin="4" pinfunction="GND_4" pintype="passive"/>
+      <node ref="CTRL_J4" pin="7" pinfunction="GND_7" pintype="passive"/>
+      <node ref="CTRL_J5" pin="9" pinfunction="GND_9" pintype="passive"/>
+      <node ref="CTRL_J6" pin="5" pinfunction="GND_5" pintype="passive"/>
+      <node ref="CTRL_J7" pin="2" pinfunction="GND_2" pintype="passive"/>
+      <node ref="CTRL_J8" pin="2" pinfunction="GND_2" pintype="passive"/>
+      <node ref="CTRL_J9" pin="2" pinfunction="GND_2" pintype="passive"/>
+      <node ref="IND_J1" pin="3" pinfunction="GND_3" pintype="passive"/>
+      <node ref="IND_J2" pin="3" pinfunction="GND_3" pintype="passive"/>
+      <node ref="LAD_J1" pin="9" pinfunction="GND_9" pintype="passive"/>
+      <node ref="LAD_J2" pin="3" pinfunction="GND_3" pintype="passive"/>
+      <node ref="LAD_J3" pin="3" pinfunction="GND_3" pintype="passive"/>
+      <node ref="LINE_L_J1" pin="2" pinfunction="GND_2" pintype="passive"/>
+      <node ref="LINE_L_J2" pin="2" pinfunction="GND_2" pintype="passive"/>
+      <node ref="LINE_L_J3" pin="3" pinfunction="GND_3" pintype="passive"/>
+      <node ref="LINE_L_J4" pin="6" pinfunction="GND_6" pintype="passive"/>
+      <node ref="LINE_R_J1" pin="2" pinfunction="GND_2" pintype="passive"/>
+      <node ref="LINE_R_J2" pin="2" pinfunction="GND_2" pintype="passive"/>
+      <node ref="LINE_R_J3" pin="3" pinfunction="GND_3" pintype="passive"/>
+      <node ref="LINE_R_J4" pin="6" pinfunction="GND_6" pintype="passive"/>
+      <node ref="MC_JL2" pin="2" pinfunction="GND_2" pintype="passive"/>
+      <node ref="MC_JR2" pin="2" pinfunction="GND_2" pintype="passive"/>
+      <node ref="OUT_J1" pin="7" pinfunction="GND_7" pintype="passive"/>
+      <node ref="OUT_J2" pin="3" pinfunction="GND_3" pintype="passive"/>
+      <node ref="OUT_J3" pin="3" pinfunction="GND_3" pintype="passive"/>
+      <node ref="OUT_J4" pin="3" pinfunction="GND_3" pintype="passive"/>
+      <node ref="OUT_J5" pin="7" pinfunction="GND_7" pintype="passive"/>
+      <node ref="PHONO_L_J1" pin="2" pinfunction="GND_2" pintype="passive"/>
+      <node ref="PHONO_L_J2" pin="2" pinfunction="GND_2" pintype="passive"/>
+      <node ref="PHONO_L_J3" pin="4" pinfunction="GND_4" pintype="passive"/>
+      <node ref="PHONO_R_J1" pin="2" pinfunction="GND_2" pintype="passive"/>
+      <node ref="PHONO_R_J2" pin="2" pinfunction="GND_2" pintype="passive"/>
+      <node ref="PHONO_R_J3" pin="4" pinfunction="GND_4" pintype="passive"/>
+      <node ref="PSU_J6" pin="7" pinfunction="GND_7" pintype="passive"/>
+      <node ref="P_BT" pin="3" pinfunction="GND_3" pintype="passive"/>
+      <node ref="P_BTPWR" pin="2" pinfunction="GND_2" pintype="passive"/>
+      <node ref="P_DIRECT" pin="2" pinfunction="GND_2" pintype="passive"/>
+      <node ref="P_ENC" pin="5" pinfunction="GND_5" pintype="passive"/>
+      <node ref="P_IR" pin="2" pinfunction="GND_2" pintype="passive"/>
+      <node ref="P_LINE1" pin="3" pinfunction="GND_3" pintype="passive"/>
+      <node ref="P_LINE2" pin="3" pinfunction="GND_3" pintype="passive"/>
+      <node ref="P_MM" pin="3" pinfunction="GND_3" pintype="passive"/>
+      <node ref="P_OUTRCA" pin="3" pinfunction="GND_3" pintype="passive"/>
+      <node ref="P_OUTXL" pin="3" pinfunction="GND_3" pintype="passive"/>
+      <node ref="P_OUTXR" pin="3" pinfunction="GND_3" pintype="passive"/>
+      <node ref="P_SPARE" pin="3" pinfunction="GND_3" pintype="passive"/>
+      <node ref="SEL_J1" pin="3" pinfunction="GND_3" pintype="passive"/>
+      <node ref="SEL_J2" pin="3" pinfunction="GND_3" pintype="passive"/>
+      <node ref="SEL_J3" pin="3" pinfunction="GND_3" pintype="passive"/>
+      <node ref="SEL_J4" pin="3" pinfunction="GND_3" pintype="passive"/>
+      <node ref="SEL_J5" pin="3" pinfunction="GND_3" pintype="passive"/>
+      <node ref="SEL_J6" pin="3" pinfunction="GND_3" pintype="passive"/>
+      <node ref="SEL_J7" pin="7" pinfunction="GND_7" pintype="passive"/>
+    </net>
+    <net code="33" name="/HEAT8_A" class="Default">
+      <node ref="PSU_J5" pin="1" pinfunction="HEAT8_A_1" pintype="passive"/>
+      <node ref="P_TXFMR" pin="10" pinfunction="HEAT8_A_10" pintype="passive"/>
+    </net>
+    <net code="34" name="/HEAT8_B" class="Default">
+      <node ref="PSU_J5" pin="2" pinfunction="HEAT8_B_2" pintype="passive"/>
+      <node ref="P_TXFMR" pin="11" pinfunction="HEAT8_B_11" pintype="passive"/>
+    </net>
+    <net code="35" name="/HEATA_1" class="Default">
+      <node ref="LINE_L_J6" pin="3" pinfunction="HOA_1_3" pintype="passive"/>
+      <node ref="LINE_R_J6" pin="3" pinfunction="HOA_1_3" pintype="passive"/>
+      <node ref="PSU_J8" pin="1" pinfunction="HEATA_1_1" pintype="passive"/>
+      <node ref="PSU_J9" pin="1" pinfunction="HEATA_1_1" pintype="passive"/>
+      <node ref="P_TXFMR" pin="12" pinfunction="HEATA_1_12" pintype="passive"/>
+    </net>
+    <net code="36" name="/HEATA_2" class="Default">
+      <node ref="LINE_L_J6" pin="4" pinfunction="HOA_2_4" pintype="passive"/>
+      <node ref="LINE_R_J6" pin="4" pinfunction="HOA_2_4" pintype="passive"/>
+      <node ref="PSU_J8" pin="3" pinfunction="HEATA_2_3" pintype="passive"/>
+      <node ref="PSU_J9" pin="2" pinfunction="HEATA_2_2" pintype="passive"/>
+      <node ref="P_TXFMR" pin="14" pinfunction="HEATA_2_14" pintype="passive"/>
+    </net>
+    <net code="37" name="/HEATA_CT" class="Default">
+      <node ref="PSU_J8" pin="2" pinfunction="HEATA_CT_2" pintype="passive"/>
+      <node ref="P_TXFMR" pin="13" pinfunction="HEATA_CT_13" pintype="passive"/>
+    </net>
+    <net code="38" name="/HEATB_1" class="Default">
+      <node ref="IND_J3" pin="1" pinfunction="HEB_1_1" pintype="passive"/>
+      <node ref="LINE_L_J6" pin="1" pinfunction="HLB_1_1" pintype="passive"/>
+      <node ref="LINE_R_J6" pin="1" pinfunction="HLB_1_1" pintype="passive"/>
+      <node ref="PSU_J8" pin="4" pinfunction="HEATB_1_4" pintype="passive"/>
+      <node ref="PSU_J9" pin="3" pinfunction="HEATB_1_3" pintype="passive"/>
+      <node ref="P_TXFMR" pin="15" pinfunction="HEATB_1_15" pintype="passive"/>
+    </net>
+    <net code="39" name="/HEATB_2" class="Default">
+      <node ref="IND_J3" pin="2" pinfunction="HEB_2_2" pintype="passive"/>
+      <node ref="LINE_L_J6" pin="2" pinfunction="HLB_2_2" pintype="passive"/>
+      <node ref="LINE_R_J6" pin="2" pinfunction="HLB_2_2" pintype="passive"/>
+      <node ref="PSU_J8" pin="6" pinfunction="HEATB_2_6" pintype="passive"/>
+      <node ref="PSU_J9" pin="4" pinfunction="HEATB_2_4" pintype="passive"/>
+      <node ref="P_TXFMR" pin="17" pinfunction="HEATB_2_17" pintype="passive"/>
+    </net>
+    <net code="40" name="/HEATB_CT" class="Default">
+      <node ref="PSU_J8" pin="5" pinfunction="HEATB_CT_5" pintype="passive"/>
+      <node ref="P_TXFMR" pin="16" pinfunction="HEATB_CT_16" pintype="passive"/>
+    </net>
+    <net code="41" name="/HEATDC_N" class="Default">
+      <node ref="PHONO_L_J3" pin="6" pinfunction="HEATDC_N_6" pintype="passive"/>
+      <node ref="PHONO_R_J3" pin="6" pinfunction="HEATDC_N_6" pintype="passive"/>
+      <node ref="PSU_J7" pin="2" pinfunction="HEATDC_N_2" pintype="passive"/>
+    </net>
+    <net code="42" name="/HEATDC_P" class="Default">
+      <node ref="PHONO_L_J3" pin="5" pinfunction="HEATDC_P_5" pintype="passive"/>
+      <node ref="PHONO_R_J3" pin="5" pinfunction="HEATDC_P_5" pintype="passive"/>
+      <node ref="PSU_J7" pin="1" pinfunction="HEATDC_P_1" pintype="passive"/>
+    </net>
+    <net code="43" name="/HV180" class="Default">
+      <node ref="LINE_L_J4" pin="2" pinfunction="HV180_2" pintype="passive"/>
+      <node ref="LINE_R_J4" pin="2" pinfunction="HV180_2" pintype="passive"/>
+      <node ref="PHONO_L_J3" pin="2" pinfunction="HV180_2" pintype="passive"/>
+      <node ref="PHONO_R_J3" pin="2" pinfunction="HV180_2" pintype="passive"/>
+      <node ref="PSU_J6" pin="2" pinfunction="HV180_2" pintype="passive"/>
+    </net>
+    <net code="44" name="/HV250" class="Default">
+      <node ref="IND_J2" pin="1" pinfunction="HV250_1" pintype="passive"/>
+      <node ref="LINE_L_J4" pin="1" pinfunction="HV250_1" pintype="passive"/>
+      <node ref="LINE_R_J4" pin="1" pinfunction="HV250_1" pintype="passive"/>
+      <node ref="PHONO_L_J3" pin="1" pinfunction="HV250_1" pintype="passive"/>
+      <node ref="PHONO_R_J3" pin="1" pinfunction="HV250_1" pintype="passive"/>
+      <node ref="PSU_J6" pin="1" pinfunction="HV250_1" pintype="passive"/>
+    </net>
+    <net code="45" name="/HVAC_A" class="Default">
+      <node ref="PSU_J1" pin="1" pinfunction="HVAC_A_1" pintype="passive"/>
+      <node ref="P_TXFMR" pin="1" pinfunction="HVAC_A_1" pintype="passive"/>
+    </net>
+    <net code="46" name="/HVAC_B" class="Default">
+      <node ref="PSU_J1" pin="3" pinfunction="HVAC_B_3" pintype="passive"/>
+      <node ref="P_TXFMR" pin="3" pinfunction="HVAC_B_3" pintype="passive"/>
+    </net>
+    <net code="47" name="/HVAC_CT" class="Default">
+      <node ref="PSU_J1" pin="2" pinfunction="HVAC_CT_2" pintype="passive"/>
+      <node ref="P_TXFMR" pin="2" pinfunction="HVAC_CT_2" pintype="passive"/>
+    </net>
+    <net code="48" name="/IR_OUT" class="Default">
+      <node ref="CTRL_J7" pin="1" pinfunction="IR_OUT_1" pintype="passive"/>
+      <node ref="P_IR" pin="1" pinfunction="IR_OUT_1" pintype="passive"/>
+    </net>
+    <net code="49" name="/LAD_IN_L" class="Default">
+      <node ref="LAD_J2" pin="1" pinfunction="L_IN_1" pintype="passive"/>
+      <node ref="SEL_J6" pin="1" pinfunction="L_IN_1" pintype="passive"/>
+    </net>
+    <net code="50" name="/LAD_IN_R" class="Default">
+      <node ref="LAD_J2" pin="2" pinfunction="R_IN_2" pintype="passive"/>
+      <node ref="SEL_J6" pin="2" pinfunction="R_IN_2" pintype="passive"/>
+    </net>
+    <net code="51" name="/LAD_OUT_L" class="Default">
+      <node ref="LAD_J3" pin="1" pinfunction="L_OUT_1" pintype="passive"/>
+      <node ref="LINE_L_J1" pin="1" pinfunction="LIN_1" pintype="passive"/>
+    </net>
+    <net code="52" name="/LAD_OUT_R" class="Default">
+      <node ref="LAD_J3" pin="2" pinfunction="R_OUT_2" pintype="passive"/>
+      <node ref="LINE_R_J1" pin="1" pinfunction="LIN_1" pintype="passive"/>
+    </net>
+    <net code="53" name="/LINE1_L" class="Default">
+      <node ref="P_LINE1" pin="1" pinfunction="LINE1_L_1" pintype="passive"/>
+      <node ref="SEL_J1" pin="1" pinfunction="LINE1_L_1" pintype="passive"/>
+    </net>
+    <net code="54" name="/LINE1_R" class="Default">
+      <node ref="P_LINE1" pin="2" pinfunction="LINE1_R_2" pintype="passive"/>
+      <node ref="SEL_J1" pin="2" pinfunction="LINE1_R_2" pintype="passive"/>
+    </net>
+    <net code="55" name="/LINE2_L" class="Default">
+      <node ref="P_LINE2" pin="1" pinfunction="LINE2_L_1" pintype="passive"/>
+      <node ref="SEL_J2" pin="1" pinfunction="LINE2_L_1" pintype="passive"/>
+    </net>
+    <net code="56" name="/LINE2_R" class="Default">
+      <node ref="P_LINE2" pin="2" pinfunction="LINE2_R_2" pintype="passive"/>
+      <node ref="SEL_J2" pin="2" pinfunction="LINE2_R_2" pintype="passive"/>
+    </net>
+    <net code="57" name="/MCG_L" class="Default">
+      <node ref="MC_JL1" pin="2" pinfunction="MCG_L_2" pintype="passive"/>
+      <node ref="P_MC" pin="2" pinfunction="MCG_L_2" pintype="passive"/>
+    </net>
+    <net code="58" name="/MCG_R" class="Default">
+      <node ref="MC_JR1" pin="2" pinfunction="MCG_R_2" pintype="passive"/>
+      <node ref="P_MC" pin="4" pinfunction="MCG_R_4" pintype="passive"/>
+    </net>
+    <net code="59" name="/MC_L" class="Default">
+      <node ref="MC_JL1" pin="1" pinfunction="MC_L_1" pintype="passive"/>
+      <node ref="P_MC" pin="1" pinfunction="MC_L_1" pintype="passive"/>
+    </net>
+    <net code="60" name="/MC_R" class="Default">
+      <node ref="MC_JR1" pin="1" pinfunction="MC_R_1" pintype="passive"/>
+      <node ref="P_MC" pin="3" pinfunction="MC_R_3" pintype="passive"/>
+    </net>
+    <net code="61" name="/NEGAC_A" class="Default">
+      <node ref="PSU_J3" pin="1" pinfunction="NEGAC_A_1" pintype="passive"/>
+      <node ref="P_TXFMR" pin="6" pinfunction="NEGAC_A_6" pintype="passive"/>
+    </net>
+    <net code="62" name="/NEGAC_B" class="Default">
+      <node ref="PSU_J3" pin="2" pinfunction="NEGAC_B_2" pintype="passive"/>
+      <node ref="P_TXFMR" pin="7" pinfunction="NEGAC_B_7" pintype="passive"/>
+    </net>
+    <net code="63" name="/OUT_RCA_L" class="Default">
+      <node ref="IND_J1" pin="1" pinfunction="IND_L_1" pintype="passive"/>
+      <node ref="OUT_J2" pin="1" pinfunction="RCA_L_OUT_1" pintype="passive"/>
+      <node ref="P_OUTRCA" pin="1" pinfunction="OUT_RCA_L_1" pintype="passive"/>
+    </net>
+    <net code="64" name="/OUT_RCA_R" class="Default">
+      <node ref="IND_J1" pin="2" pinfunction="IND_R_2" pintype="passive"/>
+      <node ref="OUT_J2" pin="2" pinfunction="RCA_R_OUT_2" pintype="passive"/>
+      <node ref="P_OUTRCA" pin="2" pinfunction="OUT_RCA_R_2" pintype="passive"/>
+    </net>
+    <net code="65" name="/OUT_XL_C" class="Default">
+      <node ref="OUT_J3" pin="2" pinfunction="XL_C_2" pintype="passive"/>
+      <node ref="P_OUTXL" pin="2" pinfunction="OUT_XL_C_2" pintype="passive"/>
+    </net>
+    <net code="66" name="/OUT_XL_H" class="Default">
+      <node ref="OUT_J3" pin="1" pinfunction="XL_H_1" pintype="passive"/>
+      <node ref="P_OUTXL" pin="1" pinfunction="OUT_XL_H_1" pintype="passive"/>
+    </net>
+    <net code="67" name="/OUT_XR_C" class="Default">
+      <node ref="OUT_J4" pin="2" pinfunction="XR_C_2" pintype="passive"/>
+      <node ref="P_OUTXR" pin="2" pinfunction="OUT_XR_C_2" pintype="passive"/>
+    </net>
+    <net code="68" name="/OUT_XR_H" class="Default">
+      <node ref="OUT_J4" pin="1" pinfunction="XR_H_1" pintype="passive"/>
+      <node ref="P_OUTXR" pin="1" pinfunction="OUT_XR_H_1" pintype="passive"/>
+    </net>
+    <net code="69" name="/PHIN_L" class="Default">
+      <node ref="MC_JL2" pin="1" pinfunction="MM_L_1" pintype="passive"/>
+      <node ref="PHONO_L_J1" pin="1" pinfunction="PH_IN_1" pintype="passive"/>
+      <node ref="P_MM" pin="1" pinfunction="PHIN_L_1" pintype="passive"/>
+    </net>
+    <net code="70" name="/PHIN_R" class="Default">
+      <node ref="MC_JR2" pin="1" pinfunction="MM_R_1" pintype="passive"/>
+      <node ref="PHONO_R_J1" pin="1" pinfunction="PH_IN_1" pintype="passive"/>
+      <node ref="P_MM" pin="2" pinfunction="PHIN_R_2" pintype="passive"/>
+    </net>
+    <net code="71" name="/PHO_L" class="Default">
+      <node ref="PHONO_L_J2" pin="1" pinfunction="PH_OUT_1" pintype="passive"/>
+      <node ref="SEL_J3" pin="1" pinfunction="PH_L_1" pintype="passive"/>
+    </net>
+    <net code="72" name="/PHO_R" class="Default">
+      <node ref="PHONO_R_J2" pin="1" pinfunction="PH_OUT_1" pintype="passive"/>
+      <node ref="SEL_J3" pin="2" pinfunction="PH_R_2" pintype="passive"/>
+    </net>
+    <net code="73" name="/RCA_L" class="Default">
+      <node ref="LINE_L_J2" pin="1" pinfunction="OUT_RCA_1" pintype="passive"/>
+      <node ref="OUT_J1" pin="1" pinfunction="RCA_L_1" pintype="passive"/>
+    </net>
+    <net code="74" name="/RCA_R" class="Default">
+      <node ref="LINE_R_J2" pin="1" pinfunction="OUT_RCA_1" pintype="passive"/>
+      <node ref="OUT_J1" pin="2" pinfunction="RCA_R_2" pintype="passive"/>
+    </net>
+    <net code="75" name="/RECT_H1" class="Default">
+      <node ref="PSU_J2" pin="1" pinfunction="RECT_H1_1" pintype="passive"/>
+      <node ref="P_TXFMR" pin="4" pinfunction="RECT_H1_4" pintype="passive"/>
+    </net>
+    <net code="76" name="/RECT_H2" class="Default">
+      <node ref="PSU_J2" pin="2" pinfunction="RECT_H2_2" pintype="passive"/>
+      <node ref="P_TXFMR" pin="5" pinfunction="RECT_H2_5" pintype="passive"/>
+    </net>
+    <net code="77" name="/REF1" class="Default">
+      <node ref="LINE_L_J4" pin="3" pinfunction="REF1_3" pintype="passive"/>
+      <node ref="LINE_R_J4" pin="3" pinfunction="REF1_3" pintype="passive"/>
+      <node ref="PHONO_L_J3" pin="3" pinfunction="REF1_3" pintype="passive"/>
+      <node ref="PHONO_R_J3" pin="3" pinfunction="REF1_3" pintype="passive"/>
+      <node ref="PSU_J6" pin="3" pinfunction="REF1_3" pintype="passive"/>
+    </net>
+    <net code="78" name="/REF2" class="Default">
+      <node ref="LINE_L_J4" pin="4" pinfunction="REF2_4" pintype="passive"/>
+      <node ref="LINE_R_J4" pin="4" pinfunction="REF2_4" pintype="passive"/>
+      <node ref="PSU_J6" pin="4" pinfunction="REF2_4" pintype="passive"/>
+    </net>
+    <net code="79" name="/SP_L" class="Default">
+      <node ref="P_SPARE" pin="1" pinfunction="SP_L_1" pintype="passive"/>
+      <node ref="SEL_J5" pin="1" pinfunction="SP_L_1" pintype="passive"/>
+    </net>
+    <net code="80" name="/SP_R" class="Default">
+      <node ref="P_SPARE" pin="2" pinfunction="SP_R_2" pintype="passive"/>
+      <node ref="SEL_J5" pin="2" pinfunction="SP_R_2" pintype="passive"/>
+    </net>
+    <net code="81" name="/SW_DIRECT" class="Default">
+      <node ref="CTRL_J8" pin="1" pinfunction="SW_DIRECT_1" pintype="passive"/>
+      <node ref="P_DIRECT" pin="1" pinfunction="SW_DIRECT_1" pintype="passive"/>
+    </net>
+    <net code="82" name="/TB_L" class="Default">
+      <node ref="LINE_L_J5" pin="1" pinfunction="TB_1" pintype="passive"/>
+      <node ref="P_TONE_L" pin="1" pinfunction="TB_L_1" pintype="passive"/>
+    </net>
+    <net code="83" name="/TB_R" class="Default">
+      <node ref="LINE_R_J5" pin="1" pinfunction="TB_1" pintype="passive"/>
+      <node ref="P_TONE_R" pin="1" pinfunction="TB_R_1" pintype="passive"/>
+    </net>
+    <net code="84" name="/TL_L" class="Default">
+      <node ref="LINE_L_J5" pin="6" pinfunction="TL_6" pintype="passive"/>
+      <node ref="P_TONE_L" pin="6" pinfunction="TL_L_6" pintype="passive"/>
+    </net>
+    <net code="85" name="/TL_R" class="Default">
+      <node ref="LINE_R_J5" pin="6" pinfunction="TL_6" pintype="passive"/>
+      <node ref="P_TONE_R" pin="6" pinfunction="TL_R_6" pintype="passive"/>
+    </net>
+    <net code="86" name="/TO_L" class="Default">
+      <node ref="LINE_L_J5" pin="5" pinfunction="TO_5" pintype="passive"/>
+      <node ref="P_TONE_L" pin="5" pinfunction="TO_L_5" pintype="passive"/>
+    </net>
+    <net code="87" name="/TO_R" class="Default">
+      <node ref="LINE_R_J5" pin="5" pinfunction="TO_5" pintype="passive"/>
+      <node ref="P_TONE_R" pin="5" pinfunction="TO_R_5" pintype="passive"/>
+    </net>
+    <net code="88" name="/TRIP_N" class="Default">
+      <node ref="CTRL_J4" pin="5" pinfunction="TRIP_N_5" pintype="passive"/>
+      <node ref="OUT_J5" pin="6" pinfunction="TRIP_N_6" pintype="passive"/>
+    </net>
+    <net code="89" name="/TT_L" class="Default">
+      <node ref="LINE_L_J5" pin="4" pinfunction="TT_4" pintype="passive"/>
+      <node ref="P_TONE_L" pin="4" pinfunction="TT_L_4" pintype="passive"/>
+    </net>
+    <net code="90" name="/TT_R" class="Default">
+      <node ref="LINE_R_J5" pin="4" pinfunction="TT_4" pintype="passive"/>
+      <node ref="P_TONE_R" pin="4" pinfunction="TT_R_4" pintype="passive"/>
+    </net>
+    <net code="91" name="/V12AC_A" class="Default">
+      <node ref="PSU_J4" pin="1" pinfunction="V12AC_A_1" pintype="passive"/>
+      <node ref="P_TXFMR" pin="8" pinfunction="V12AC_A_8" pintype="passive"/>
+    </net>
+    <net code="92" name="/V12AC_B" class="Default">
+      <node ref="PSU_J4" pin="2" pinfunction="V12AC_B_2" pintype="passive"/>
+      <node ref="P_TXFMR" pin="9" pinfunction="V12AC_B_9" pintype="passive"/>
+    </net>
+    <net code="93" name="/VNEG150" class="Default">
+      <node ref="LINE_L_J4" pin="5" pinfunction="VNEG150_5" pintype="passive"/>
+      <node ref="LINE_R_J4" pin="5" pinfunction="VNEG150_5" pintype="passive"/>
+      <node ref="PSU_J6" pin="5" pinfunction="VNEG150_5" pintype="passive"/>
+    </net>
+    <net code="94" name="/XA_L" class="Default">
+      <node ref="LINE_L_J3" pin="1" pinfunction="XA_1" pintype="passive"/>
+      <node ref="OUT_J1" pin="3" pinfunction="XA_L_3" pintype="passive"/>
+    </net>
+    <net code="95" name="/XA_R" class="Default">
+      <node ref="LINE_R_J3" pin="1" pinfunction="XA_1" pintype="passive"/>
+      <node ref="OUT_J1" pin="5" pinfunction="XA_R_5" pintype="passive"/>
+    </net>
+    <net code="96" name="/XB_L" class="Default">
+      <node ref="LINE_L_J3" pin="2" pinfunction="XB_2" pintype="passive"/>
+      <node ref="OUT_J1" pin="4" pinfunction="XB_L_4" pintype="passive"/>
+    </net>
+    <net code="97" name="/XB_R" class="Default">
+      <node ref="LINE_R_J3" pin="2" pinfunction="XB_2" pintype="passive"/>
+      <node ref="OUT_J1" pin="6" pinfunction="XB_R_6" pintype="passive"/>
+    </net>
+  </nets>
+</export>

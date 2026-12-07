@@ -1,0 +1,120 @@
+kind,value,footprint,qty_total,boards_refs
+IC/module,LM393 window comparator,DIP8,6,output_mute:UC1 output_mute:UC2 output_mute:UC3 output_mute:UC4 output_mute:UC5 output_mute:UC6
+IC/module,MCP23017,DIP28,2,control:U2 control:U3
+IC/module,RP2040 module (placeholder header),HDR_2x6,1,control:A1
+IC/module,ULN2803A,DIP18,3,control:U4 control:U5 ladder:U1
+IC/module,dual op-amp (MID buffer),DIP8,1,output_mute:UM
+IC/module,dual op-amp (ideal diode + buffer),DIP8,2,indicators:UL indicators:UR
+IC/module,dual op-amp (two buffered poles),DIP8,6,output_mute:UA1 output_mute:UA2 output_mute:UA3 output_mute:UA4 output_mute:UA5 output_mute:UA6
+capacitor,0.1u,CAP_P7.5,1,indicators:Cr
+capacitor,0.47u,CAP_P10,6,line_channel:Cc1 line_channel:Cc2 line_channel:Cin
+capacitor,100n,CAP_P7.5,2,phono_channel:Cr2
+capacitor,100n,CAP_P5.08,1,output_mute:Cdec0
+capacitor,1u,CAP_P10,2,line_channel:Cc3
+capacitor,1u,CAP_P7.5,2,psu:Cz1 psu:Cz2
+capacitor,1u,CAP_P5.08,14,indicators:CiL indicators:CiR output_mute:Cf1a output_mute:Cf1b output_mute:Cf2a output_mute:Cf2b output_mute:Cf3a output_mute:Cf3b output_mute:Cf4a output_mute:Cf4b output_mute:Cf5a output_mute:Cf5b ...
+capacitor,2.2u,CAP_P7.5,8,line_channel:Cvol phono_channel:Cic phono_channel:Cout selector:CinL selector:CinR
+capacitor,293n,CAP_P10,2,phono_channel:Cr1
+capacitor,2n,CAP_P7.5,4,line_channel:Ct3 line_channel:Ct4
+capacitor,4.7u,CAP_P10,2,line_channel:Cx
+capacitor,50p,CAP_P5.08,2,phono_channel:Cinput
+capacitor,51n,CAP_P7.5,4,line_channel:Ct1 line_channel:Ct2
+capacitor,5p,CAP_P5.08,2,line_channel:Ccomp
+capacitor (polar),1000u,CAP_P7.5_D13,1,psu:C6
+capacitor (polar),100u,CAP_P7.5,1,psu:C5
+capacitor (polar),100u,CAP_P5.08,3,control:C1 control:C2 psu:C7
+capacitor (polar),10u,CAP_P5.08,7,indicators:CdL indicators:CdR indicators:Cm output_mute:Cref psu:C5b psu:Cr1 psu:Cr2
+capacitor (polar),220u,CAP_P7.5,4,line_channel:Cout line_channel:Cout3
+capacitor (polar),22u,CAP_P7.5,12,line_channel:Cb line_channel:Cfb phono_channel:Ccouple1 phono_channel:Ccouple2 phono_channel:Ccouple3 phono_channel:Cout_phono
+capacitor (polar),4700u,CAP_P7.5_D16,1,psu:C8
+capacitor (polar),470u,CAP_P7.5,4,line_channel:CoA line_channel:CoB
+capacitor (polar),470u,CAP_P5.08,2,phono_channel:Ck3
+capacitor (polar),470u,CAP_P10_D25,1,psu:C2
+capacitor (polar),470u,CAP_P7.5_D16,1,psu:Ci1
+capacitor (polar),47u,CAP_P10_D18,1,psu:C1
+capacitor (polar),47u,CAP_P7.5,2,psu:C3 psu:C4
+capacitor (polar),47u,CAP_P5.08,1,psu:Ce1
+connector,2-pin,TERM_2_P5.08,19,control:J1 line_channel:J1 line_channel:J2 line_channel:J7 mc_input:JL1 mc_input:JL2 mc_input:JR1 mc_input:JR2 phono_channel:J1 phono_channel:J2 psu:J2 psu:J3 ...
+connector,2-pin header,HDR_1x2,8,control:J8 control:J9 mc_input:JPL0 mc_input:JPL1 mc_input:JPL2 mc_input:JPR0 mc_input:JPR1 mc_input:JPR2
+connector,3-pin,TERM_3_P5.08,17,indicators:J1 indicators:J2 indicators:J3 ladder:J2 ladder:J3 line_channel:J3 output_mute:J2 output_mute:J3 output_mute:J4 psu:J7 selector:J1 selector:J2 ...
+connector,3-pin,TERM_3_P7.62,1,psu:J1
+connector,3-pin header,HDR_1x3,1,control:J7
+connector,4-pin,TERM_4_P5.08,4,control:J3 line_channel:J6 psu:J9
+connector,5-pin header,HDR_1x5,1,control:J6
+connector,6-pin,TERM_6_P5.08,7,line_channel:J4 line_channel:J5 phono_channel:J3 psu:J8
+connector,7-pin,TERM_7_P5.08,6,control:J2 control:J4 output_mute:J1 output_mute:J5 psu:J6 selector:J7
+connector,9-pin header,HDR_1x9,2,control:J5 ladder:J1
+diode,150V zener 5W,AXIAL_P10.16,1,psu:ZDneg
+diode,1N4007,AXIAL_P10.16,12,psu:Dc1 psu:Dc2 psu:Dc3 psu:Dc4 psu:Dh1 psu:Dh2 psu:Dh3 psu:Dh4 psu:Dn1 psu:Dn2 psu:Dn3 psu:Dn4
+diode,1N4148,AXIAL_P10.16,2,indicators:DhL indicators:DhR
+link (0 ohm),0,AXIAL_P10.16,8,mc_input:RsgL mc_input:RsgR psu:Rct psu:Rea psu:Reb psu:Rh3 psu:Rh4 psu:Rjump
+relay,DPDT signal relay,RELAY_DPDT_PLACEHOLDER,25,ladder:KL0 ladder:KL1 ladder:KL2 ladder:KL3 ladder:KL4 ladder:KL5 ladder:KL6 ladder:KR0 ladder:KR1 ladder:KR2 ladder:KR3 ladder:KR4 ...
+resistor,1.0k,AXIAL_P10.16,1,psu:Rh2
+resistor,1.43k,AXIAL_P10.16,4,ladder:RLs0a ladder:RLs0b ladder:RRs0a ladder:RRs0b
+resistor,1.5Meg,AXIAL_P10.16,2,line_channel:Rt5
+resistor,1.5k,AXIAL_P10.16,4,phono_channel:Rk1 phono_channel:Rk3
+resistor,1.95Meg,AXIAL_P10.16,2,line_channel:Rg4
+resistor,10.2k,AXIAL_P10.16,2,phono_channel:Rr1
+resistor,100,AXIAL_P10.16,2,mc_input:RldL1 mc_input:RldR1
+resistor,100k,AXIAL_P10.16,16,output_mute:Rd1b output_mute:Rd2b output_mute:Rd3b output_mute:Rd4b output_mute:Rd5b output_mute:Rd6b phono_channel:Rload_out phono_channel:Rplate1 psu:Rr1a psu:Rr2a selector:RbtL2 selector:RbtR2 ...
+resistor,105k,AXIAL_P10.16,2,ladder:RLh3 ladder:RRh3
+resistor,10k,AXIAL_P10.16,23,control:Rrst control:Rtp indicators:Rm1 indicators:Rm2 line_channel:Rd1 line_channel:Rgb line_channel:Rin1 line_channel:RkXA line_channel:RkXB line_channel:RpA line_channel:RpB line_channel:Rt1 ...
+resistor,11.3k,AXIAL_P10.16,4,ladder:RLs3a ladder:RLs3b ladder:RRs3a ladder:RRs3b
+resistor,11k,AXIAL_P10.16,4,line_channel:RfA line_channel:Rfb2
+resistor,150,AXIAL_P20.32,1,psu:R1
+resistor,16.2k,AXIAL_P10.16,2,ladder:RLh5 ladder:RRh5
+resistor,160k,AXIAL_P10.16,12,output_mute:Rf1a output_mute:Rf1b output_mute:Rf2a output_mute:Rf2b output_mute:Rf3a output_mute:Rf3b output_mute:Rf4a output_mute:Rf4b output_mute:Rf5a output_mute:Rf5b output_mute:Rf6a output_mute:Rf6b
+resistor,180k,AXIAL_P10.16,2,phono_channel:Rplate3
+resistor,1Meg,AXIAL_P10.16,30,indicators:RbL0 indicators:RbL1 indicators:RbR0 indicators:RbR1 indicators:RgL indicators:RgR indicators:RpL indicators:RpR line_channel:RdA line_channel:RdB line_channel:Rg1 line_channel:Rg2 ...
+resistor,1k,AXIAL_P10.16,9,indicators:RaL indicators:RaR output_mute:Rref2 output_mute:Rref3 psu:Ri1 psu:Rzs psu:Rzs2 selector:RbtL1 selector:RbtR1
+resistor,2.0Meg,AXIAL_P10.16,2,line_channel:RgcDiv
+resistor,2.26k,AXIAL_P10.16,4,line_channel:Rk1 line_channel:Rk2
+resistor,2.52k,AXIAL_P10.16,2,ladder:RLh6 ladder:RRh6
+resistor,2.61k,AXIAL_P15.24,2,indicators:Rs1 indicators:Rs2
+resistor,2.87k,AXIAL_P10.16,4,ladder:RLs1a ladder:RLs1b ladder:RRs1a ladder:RRs1b
+resistor,2.8k,AXIAL_P10.16,2,line_channel:Rkc
+resistor,21.5k,AXIAL_P10.16,4,ladder:RLs4a ladder:RLs4b ladder:RRs4a ladder:RRs4b
+resistor,215k,AXIAL_P10.16,2,ladder:RLh2 ladder:RRh2
+resistor,22,AXIAL_P10.16,4,line_channel:Rbal1 line_channel:Rbal2
+resistor,220k,AXIAL_P10.16,1,psu:Re1
+resistor,240,AXIAL_P10.16,1,psu:Rh1
+resistor,30k,AXIAL_P10.16,5,indicators:RrL indicators:RrR line_channel:Rfb psu:Re2
+resistor,36.5k,AXIAL_P10.16,4,ladder:RLs5a ladder:RLs5b ladder:RRs5a ladder:RRs5b
+resistor,4.7k,AXIAL_P10.16,2,control:Rscl control:Rsda
+resistor,40.2,AXIAL_P10.16,2,mc_input:RldL0 mc_input:RldR0
+resistor,40.2k,AXIAL_P10.16,4,line_channel:Rk3 phono_channel:Rk4
+resistor,432k,AXIAL_P10.16,2,ladder:RLh1 ladder:RRh1
+resistor,47.5k,AXIAL_P10.16,6,ladder:RLh4 ladder:RLs6a ladder:RLs6b ladder:RRh4 ladder:RRs6a ladder:RRs6b
+resistor,47k,AXIAL_P15.24,2,psu:Rz1 psu:Rz2
+resistor,47k,AXIAL_P10.16,1,psu:Rr1b
+resistor,49.3k,AXIAL_P10.16,2,phono_channel:Rload
+resistor,499,AXIAL_P10.16,2,mc_input:RldL2 mc_input:RldR2
+resistor,5.76k,AXIAL_P10.16,4,ladder:RLs2a ladder:RLs2b ladder:RRs2a ladder:RRs2b
+resistor,50k,AXIAL_P10.16,2,line_channel:Rterm
+resistor,560,AXIAL_P15.24,1,psu:Rneg1
+resistor,56k,AXIAL_P10.16,1,psu:Rzz
+resistor,59k,AXIAL_P10.16,2,output_mute:Rref1 output_mute:Rref4
+resistor,6.07k,AXIAL_P10.16,2,line_channel:Rkcc
+resistor,6.8k,AXIAL_P10.16,4,line_channel:Rkb phono_channel:Rk2
+resistor,63k,AXIAL_P10.16,1,psu:Rr2b
+resistor,680,AXIAL_P10.16,2,line_channel:Rt4
+resistor,68k,AXIAL_P10.16,4,line_channel:Rp1 line_channel:Rp2
+resistor,68k,AXIAL_P20.32,2,psu:Rbl1 psu:Rbl2
+resistor,806,AXIAL_P10.16,2,phono_channel:Rr2
+resistor,820k,AXIAL_P10.16,2,psu:Rl1 psu:Rl2
+resistor,866k,AXIAL_P10.16,2,ladder:RLh0 ladder:RRh0
+resistor,9.09k,AXIAL_P10.16,2,line_channel:Rd2
+resistor,900k,AXIAL_P10.16,6,output_mute:Rd1a output_mute:Rd2a output_mute:Rd3a output_mute:Rd4a output_mute:Rd5a output_mute:Rd6a
+semiconductor,"IRF830 type, 500 V, heatsink",TO220_V,1,psu:Q1
+semiconductor,"IRF830 type, heatsink",TO220_V,1,psu:Q2
+semiconductor,L7805 type,TO220_V,1,control:U1
+semiconductor,L7812 type,TO220_V,1,psu:U1
+semiconductor,"LM338 type low-dropout, heatsink",TO220_V,1,psu:U2
+transformer,LL1941 1:16 (placeholder footprint),HDR_2x2,2,mc_input:TL mc_input:TR
+trimmer,TRIM 10k,AXIAL_P10.16,2,indicators:RtL indicators:RtR
+tube,JJ E88CC,NOVAL9,10,line_channel:V1 line_channel:V5 line_channel:V6 line_channel:V7 phono_channel:V1
+tube,JJ ECC83S,NOVAL9,6,line_channel:V2 line_channel:V3 phono_channel:V2
+tube,JJ ECC99,NOVAL9,2,line_channel:V4
+tube/octal,6E5 magic eye,OCTAL8,2,indicators:VL indicators:VR
+tube/octal,JJ 0D3 / VR150,OCTAL8,1,indicators:V0
+tube/octal,JJ GZ34S,OCTAL8,1,psu:V1

@@ -1,4 +1,4 @@
-ERC report (2026-12-07T16:20:47, Encoding UTF8)
+ERC report (2026-12-07T16:28:12, Encoding UTF8)
 Report includes: Errors, Warnings, Exclusions
 
 ***** Sheet /
@@ -22,22 +22,22 @@ Report includes: Errors, Warnings, Exclusions
     @(19.84 mm, 88.48 mm): Symbol J8 Pin 1 [1, Passive, Line]
 [footprint_link_issues]: The current configuration does not include the footprint library 'TAF'
     ; warning
-    @(30.00 mm, 31.81 mm): Symbol J1 [CONN_3_858799]
+    @(30.00 mm, 31.81 mm): Symbol J1 [CONN_3_100598]
 [footprint_link_issues]: The current configuration does not include the footprint library 'TAF'
     ; warning
-    @(30.00 mm, 44.16 mm): Symbol J2 [CONN_2_616305]
+    @(30.00 mm, 44.16 mm): Symbol J2 [CONN_2_492514]
 [footprint_link_issues]: The current configuration does not include the footprint library 'TAF'
     ; warning
-    @(30.00 mm, 55.24 mm): Symbol J3 [CONN_2_616305]
+    @(30.00 mm, 55.24 mm): Symbol J3 [CONN_2_492514]
 [footprint_link_issues]: The current configuration does not include the footprint library 'TAF'
     ; warning
-    @(30.00 mm, 66.32 mm): Symbol J4 [CONN_2_616305]
+    @(30.00 mm, 66.32 mm): Symbol J4 [CONN_2_492514]
 [footprint_link_issues]: The current configuration does not include the footprint library 'TAF'
     ; warning
-    @(30.00 mm, 77.40 mm): Symbol J5 [CONN_2_616305]
+    @(30.00 mm, 77.40 mm): Symbol J5 [CONN_2_492514]
 [footprint_link_issues]: The current configuration does not include the footprint library 'TAF'
     ; warning
-    @(30.00 mm, 91.02 mm): Symbol J8 [CONN_6_499002]
+    @(30.00 mm, 91.02 mm): Symbol J8 [CONN_6_410959]
 [endpoint_off_grid]: Symbol pin or wire end off connection grid
     ; warning
     @(74.84 mm, 30.54 mm): Symbol J6 Pin 1 [1, Passive, Line]
@@ -49,13 +49,13 @@ Report includes: Errors, Warnings, Exclusions
     @(74.84 mm, 62.86 mm): Symbol J9 Pin 1 [1, Passive, Line]
 [footprint_link_issues]: The current configuration does not include the footprint library 'TAF'
     ; warning
-    @(85.00 mm, 34.35 mm): Symbol J6 [CONN_7_113623]
+    @(85.00 mm, 34.35 mm): Symbol J6 [CONN_7_680893]
 [footprint_link_issues]: The current configuration does not include the footprint library 'TAF'
     ; warning
-    @(85.00 mm, 50.51 mm): Symbol J7 [CONN_3_858799]
+    @(85.00 mm, 50.51 mm): Symbol J7 [CONN_3_100598]
 [footprint_link_issues]: The current configuration does not include the footprint library 'TAF'
     ; warning
-    @(85.00 mm, 64.13 mm): Symbol J9 [CONN_4_758485]
+    @(85.00 mm, 64.13 mm): Symbol J9 [CONN_4_22361]
 [endpoint_off_grid]: Symbol pin or wire end off connection grid
     ; warning
     @(129.84 mm, 30.54 mm): Symbol V1 Pin 1 [P1, Passive, Line]
@@ -67,7 +67,7 @@ Report includes: Errors, Warnings, Exclusions
     @(134.92 mm, 55.70 mm): Symbol Rct Pin 1 [1, Passive, Line]
 [footprint_link_issues]: The current configuration does not include the footprint library 'TAF'
     ; warning
-    @(140.00 mm, 34.35 mm): Symbol V1 [TUBE8_8_748447]
+    @(140.00 mm, 34.35 mm): Symbol V1 [TUBE8_8_939027]
 [footprint_link_issues]: The current configuration does not include the footprint library 'TAF'
     ; warning
     @(140.00 mm, 47.70 mm): Symbol Rjump [R]
@@ -139,7 +139,7 @@ Report includes: Errors, Warnings, Exclusions
     @(250.00 mm, 53.00 mm): Symbol Rzs [R]
 [footprint_link_issues]: The current configuration does not include the footprint library 'TAF'
     ; warning
-    @(250.00 mm, 63.81 mm): Symbol Q1 [Q_3_190578]
+    @(250.00 mm, 63.81 mm): Symbol Q1 [Q_3_254382]
 [footprint_link_issues]: The current configuration does not include the footprint library 'TAF'
     ; warning
     @(250.00 mm, 74.62 mm): Symbol Rl1 [R]
@@ -175,7 +175,7 @@ Report includes: Errors, Warnings, Exclusions
     @(305.00 mm, 45.00 mm): Symbol Cz2 [C]
 [footprint_link_issues]: The current configuration does not include the footprint library 'TAF'
     ; warning
-    @(305.00 mm, 55.81 mm): Symbol Q2 [Q_3_190578]
+    @(305.00 mm, 55.81 mm): Symbol Q2 [Q_3_254382]
 [footprint_link_issues]: The current configuration does not include the footprint library 'TAF'
     ; warning
     @(305.00 mm, 66.62 mm): Symbol Rl2 [R]
@@ -346,7 +346,7 @@ Report includes: Errors, Warnings, Exclusions
     @(580.00 mm, 61.00 mm): Symbol C6 [CP]
 [footprint_link_issues]: The current configuration does not include the footprint library 'TAF'
     ; warning
-    @(580.00 mm, 71.81 mm): Symbol U1 [Q_3_290982]
+    @(580.00 mm, 71.81 mm): Symbol U1 [Q_3_267473]
 [footprint_link_issues]: The current configuration does not include the footprint library 'TAF'
     ; warning
     @(580.00 mm, 82.62 mm): Symbol C7 [CP]
@@ -397,7 +397,7 @@ Report includes: Errors, Warnings, Exclusions
     @(635.00 mm, 61.00 mm): Symbol C8 [CP]
 [footprint_link_issues]: The current configuration does not include the footprint library 'TAF'
     ; warning
-    @(635.00 mm, 71.81 mm): Symbol U2 [Q_3_485285]
+    @(635.00 mm, 71.81 mm): Symbol U2 [Q_3_861092]
 [footprint_link_issues]: The current configuration does not include the footprint library 'TAF'
     ; warning
     @(635.00 mm, 82.62 mm): Symbol Rh1 [R]

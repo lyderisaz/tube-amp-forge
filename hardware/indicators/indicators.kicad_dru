@@ -1,0 +1,2 @@
+(version 1)
+(rule "HV0.8_clearance" (condition "A.NetClass == 'HV0.8' || B.NetClass == 'HV0.8'") (constraint clearance (min 0.8mm)))

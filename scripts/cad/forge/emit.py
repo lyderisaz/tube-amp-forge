@@ -38,7 +38,7 @@ def _layout(p):
 def lib_symbol(p, name, prefix=""):
     hw, hh, pos, (x1, y1, x2, y2) = _layout(p)
     ref = {"R": "R", "C": "C", "CP": "C", "TUBE": "V", "TUBE8": "V", "CONN": "J",
-           "RELAY": "K", "Q": "Q", "IC": "U"}[p.ptype]
+           "RELAY": "K", "Q": "Q", "IC": "U", "XFMR": "T"}[p.ptype]
     full = prefix + name
     out = [f'    (symbol "{full}" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)',
            f'      (property "Reference" "{ref}" (at 0 {y1 + 2.5:.2f} 0) {FONT})',

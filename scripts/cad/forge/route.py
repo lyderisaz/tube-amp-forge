@@ -8,7 +8,7 @@ from .lib import get_fp
 G = 0.254            # routing grid, mm (0.01 in)
 
 
-def place(board, width, margin=6.0, gap=5.0, order=None):
+def place(board, width, margin=6.0, gap=5.0, order=None, spacing=1.5):
     """Shelf-pack parts group by group. Returns (x1,y1,x2,y2) outline."""
     groups = {}
     for p in board.parts:
@@ -23,10 +23,10 @@ def place(board, width, margin=6.0, gap=5.0, order=None):
             fp = get_fp(p.fp)
             w, h = 2 * fp["hw"], 2 * fp["hh"]
             if x + w > width - margin and x > margin:
-                x = margin; y += rowh + 2.0; rowh = 0.0
+                x = margin; y += rowh + max(2.0, spacing); rowh = 0.0
             p.x = round((x + w / 2) / G) * G
             p.y = round((y + h / 2) / G) * G
-            x += w + 1.5
+            x += w + spacing
             rowh = max(rowh, h)
         # next group starts on a new shelf
     height = y + rowh + margin
@@ -41,7 +41,7 @@ def _abs_pads(board):
             yield p, pad, by.get(int(pad["n"])), p.x + pad["x"], p.y + pad["y"]
 
 
-def route(board, outline, classes, via_cost=14, verbose=True, max_nodes=900000):
+def route(board, outline, classes, via_cost=14, verbose=True, max_nodes=3000000, first=()):
     """classes: net -> (clearance, width). Default (0.25, 0.3). Returns tracks, vias, failed."""
     x0, y0, x1, y1 = outline
     nx, ny = int(round((x1 - x0) / G)) + 1, int(round((y1 - y0) / G)) + 1
@@ -82,7 +82,7 @@ def route(board, outline, classes, via_cost=14, verbose=True, max_nodes=900000):
         xs = [q[0] for q in pts]; ys = [q[1] for q in pts]
         return (max(xs) - min(xs)) + (max(ys) - min(ys))
     order = sorted([n for n in nets if len(pads_by_net.get(n, [])) >= 2],
-                   key=lambda n: (cls(n)[0] > 0.25, span(n)))
+                   key=lambda n: (n not in first, cls(n)[0] > 0.25, span(n)))
     allcls = sorted({cls(n) for n in nets})
 
     def blocked_for(net):
@@ -95,7 +95,7 @@ def route(board, outline, classes, via_cost=14, verbose=True, max_nodes=900000):
                 out.append(np.zeros((ny, nx), bool)); out.append(np.zeros((ny, nx), bool)); continue
             dist = ndimage.distance_transform_edt(~foreign) * G
             # per-class owner clearance: conservative -> use the larger of the two nets' clearances
-            req = clr + w / 2 + 0.32
+            req = clr + w / 2 + (0.32 if clr > 0.25 else 0.18)
             # HV foreign nets demand their own larger clearance
             maxclr = max(c for c, _ in allcls)
             if maxclr > clr:

@@ -5,6 +5,9 @@ on:
     paths:
       - 'scripts/cad/forge/**'
       - 'scripts/cad/build_board.py'
+      - 'scripts/cad/build_system.py'
+      - 'scripts/cad/build_bom.py'
+      - 'scripts/cad/system.py'
       - '.github/workflows/amp-boards-cad-v1.yml'
 permissions:
   contents: write
@@ -17,7 +20,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        board: [line_channel, phono_channel, ladder, psu]
+        board: [line_channel, phono_channel, ladder, psu, selector, output_mute, control, mc_input, indicators]
     steps:
       - uses: actions/checkout@v4
       - name: Install KiCad 10.0.8 and Python deps
@@ -56,6 +59,40 @@ jobs:
           git add hardware/${{ matrix.board }}
           if ! git diff --cached --quiet; then
             git commit -m "Generate ${{ matrix.board }} schematic/PCB and KiCad checks [skip ci]"
+            for i in 1 2 3 4 5 6; do
+              git pull --rebase origin ${{ github.ref_name }} && git push && break
+              sleep $((RANDOM % 10 + 3))
+            done
+          fi
+  system:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install KiCad 10.0.8, graphviz
+        env:
+          KICAD_DEB_VERSION: 10.0.8~ubuntu24.04.1
+        run: |
+          set -euo pipefail
+          sudo add-apt-repository --yes ppa:kicad/kicad-10.0-releases
+          sudo apt-get -o Acquire::Retries=5 update
+          sudo apt-get -o Acquire::Retries=5 install -y "kicad=${KICAD_DEB_VERSION}" graphviz python3-numpy python3-scipy
+      - name: Generate system schematic, wiring list, block diagram
+        run: python3 scripts/cad/build_system.py hardware/system
+      - name: Netlist and ERC
+        run: |
+          kicad-cli sch export netlist --format kicadxml -o hardware/system/system.net hardware/system/system.kicad_sch
+          kicad-cli sch erc --severity-all -o hardware/system/system-erc.rpt hardware/system/system.kicad_sch || true
+          kicad-cli sch erc --exit-code-violations --severity-error -o /tmp/erc-err.rpt hardware/system/system.kicad_sch
+          kicad-cli sch export pdf -o hardware/system/system-sch.pdf hardware/system/system.kicad_sch || true
+      - name: Aggregated BOM
+        run: python3 scripts/cad/build_bom.py hardware/bom/BOM_cad_v1.0.csv
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add hardware/system hardware/bom
+          if ! git diff --cached --quiet; then
+            git commit -m "Generate system schematic, wiring list and BOM [skip ci]"
             for i in 1 2 3 4 5 6; do
               git pull --rebase origin ${{ github.ref_name }} && git push && break
               sleep $((RANDOM % 10 + 3))

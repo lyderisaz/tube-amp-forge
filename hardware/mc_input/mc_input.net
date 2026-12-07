@@ -2,7 +2,7 @@
 <export version="E">
   <design>
     <source>/home/runner/work/tube-amp-forge/tube-amp-forge/hardware/mc_input/mc_input.kicad_sch</source>
-    <date>2026-12-07T16:20:49</date>
+    <date>2026-12-07T16:26:45</date>
     <tool>Eeschema 10.0.8-10.0.8~ubuntu24.04.1</tool>
     <sheet number="1" name="/" tstamps="/">
       <title_block>
@@ -32,7 +32,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="CONN_2_204584" description=""/>
+      <libsource lib="TAF" part="CONN_2_106902" description=""/>
       <property name="Sheetname" value="mc_input"/>
       <property name="Sheetfile" value="mc_input.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -54,7 +54,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="CONN_2_204584" description=""/>
+      <libsource lib="TAF" part="CONN_2_106902" description=""/>
       <property name="Sheetname" value="mc_input"/>
       <property name="Sheetfile" value="mc_input.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -76,7 +76,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="CONN_2_204584" description=""/>
+      <libsource lib="TAF" part="CONN_2_106902" description=""/>
       <property name="Sheetname" value="mc_input"/>
       <property name="Sheetfile" value="mc_input.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -98,7 +98,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="CONN_2_204584" description=""/>
+      <libsource lib="TAF" part="CONN_2_106902" description=""/>
       <property name="Sheetname" value="mc_input"/>
       <property name="Sheetfile" value="mc_input.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -120,7 +120,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="CONN_2_204584" description=""/>
+      <libsource lib="TAF" part="CONN_2_106902" description=""/>
       <property name="Sheetname" value="mc_input"/>
       <property name="Sheetfile" value="mc_input.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -142,7 +142,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="CONN_2_204584" description=""/>
+      <libsource lib="TAF" part="CONN_2_106902" description=""/>
       <property name="Sheetname" value="mc_input"/>
       <property name="Sheetfile" value="mc_input.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -164,7 +164,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="CONN_2_204584" description=""/>
+      <libsource lib="TAF" part="CONN_2_106902" description=""/>
       <property name="Sheetname" value="mc_input"/>
       <property name="Sheetfile" value="mc_input.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -186,7 +186,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="CONN_2_204584" description=""/>
+      <libsource lib="TAF" part="CONN_2_106902" description=""/>
       <property name="Sheetname" value="mc_input"/>
       <property name="Sheetfile" value="mc_input.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -208,7 +208,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="CONN_2_204584" description=""/>
+      <libsource lib="TAF" part="CONN_2_106902" description=""/>
       <property name="Sheetname" value="mc_input"/>
       <property name="Sheetfile" value="mc_input.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -230,7 +230,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="CONN_2_204584" description=""/>
+      <libsource lib="TAF" part="CONN_2_106902" description=""/>
       <property name="Sheetname" value="mc_input"/>
       <property name="Sheetfile" value="mc_input.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -428,7 +428,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="XFMR_4_97983" description=""/>
+      <libsource lib="TAF" part="XFMR_4_198717" description=""/>
       <property name="Sheetname" value="mc_input"/>
       <property name="Sheetfile" value="mc_input.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -452,7 +452,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="XFMR_4_97983" description=""/>
+      <libsource lib="TAF" part="XFMR_4_198717" description=""/>
       <property name="Sheetname" value="mc_input"/>
       <property name="Sheetfile" value="mc_input.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -470,10 +470,10 @@
     </comp>
   </components>
   <libparts>
-    <libpart lib="TAF" part="CONN_2_204584">
+    <libpart lib="TAF" part="CONN_2_106902">
       <fields>
         <field name="Reference">J</field>
-        <field name="Value">CONN_2_204584</field>
+        <field name="Value">CONN_2_106902</field>
         <field name="Footprint">TAF:TERM_2_P5.08</field>
         <field name="Datasheet"/>
         <field name="Description"/>
@@ -496,10 +496,10 @@
         <pin num="2" name="2" type="passive"/>
       </pins>
     </libpart>
-    <libpart lib="TAF" part="XFMR_4_97983">
+    <libpart lib="TAF" part="XFMR_4_198717">
       <fields>
         <field name="Reference">T</field>
-        <field name="Value">XFMR_4_97983</field>
+        <field name="Value">XFMR_4_198717</field>
         <field name="Footprint">TAF:HDR_2x2</field>
         <field name="Datasheet"/>
         <field name="Description"/>

@@ -1,0 +1,402 @@
+ERC report (2026-12-07T16:20:24, Encoding UTF8)
+Report includes: Errors, Warnings, Exclusions
+
+***** Sheet /
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(19.84 mm, 30.54 mm): Symbol J1 Pin 1 [1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(19.84 mm, 49.24 mm): Symbol J2 Pin 1 [1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(19.84 mm, 62.86 mm): Symbol J3 Pin 1 [1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(19.84 mm, 76.48 mm): Symbol J4 Pin 1 [1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(19.84 mm, 90.10 mm): Symbol J5 Pin 1 [1, Passive, Line]
+[footprint_link_issues]: The current configuration does not include the footprint library 'TAF'
+    ; warning
+    @(30.00 mm, 34.35 mm): Symbol J1 [CONN_7_831006]
+[footprint_link_issues]: The current configuration does not include the footprint library 'TAF'
+    ; warning
+    @(30.00 mm, 50.51 mm): Symbol J2 [CONN_3_285299]
+[footprint_link_issues]: The current configuration does not include the footprint library 'TAF'
+    ; warning
+    @(30.00 mm, 64.13 mm): Symbol J3 [CONN_3_285299]
+[footprint_link_issues]: The current configuration does not include the footprint library 'TAF'
+    ; warning
+    @(30.00 mm, 77.75 mm): Symbol J4 [CONN_3_285299]
+[footprint_link_issues]: The current configuration does not include the footprint library 'TAF'
+    ; warning
+    @(30.00 mm, 93.91 mm): Symbol J5 [CONN_7_831006]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(74.84 mm, 30.54 mm): Symbol K1 Pin 1 [COIL+, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(74.84 mm, 49.24 mm): Symbol K2 Pin 1 [COIL+, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(74.84 mm, 67.94 mm): Symbol K3 Pin 1 [COIL+, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(74.84 mm, 86.64 mm): Symbol K4 Pin 1 [COIL+, Passive, Line]
+[footprint_link_issues]: The current configuration does not include the footprint library 'TAF'
+    ; warning
+    @(85.00 mm, 34.35 mm): Symbol K1 [RELAY_8_689928]
+[footprint_link_issues]: The current configuration does not include the footprint library 'TAF'
+    ; warning
+    @(85.00 mm, 53.05 mm): Symbol K2 [RELAY_8_689928]
+[footprint_link_issues]: The current configuration does not include the footprint library 'TAF'
+    ; warning
+    @(85.00 mm, 71.75 mm): Symbol K3 [RELAY_8_689928]
+[footprint_link_issues]: The current configuration does not include the footprint library 'TAF'
+    ; warning
+    @(85.00 mm, 90.45 mm): Symbol K4 [RELAY_8_689928]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(129.84 mm, 70.54 mm): Symbol UM Pin 1 [OUTA, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(134.92 mm, 29.00 mm): Symbol Rref1 Pin 1 [1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(134.92 mm, 37.00 mm): Symbol Rref2 Pin 1 [1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(134.92 mm, 45.00 mm): Symbol Rref3 Pin 1 [1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(134.92 mm, 53.00 mm): Symbol Rref4 Pin 1 [1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(134.92 mm, 61.00 mm): Symbol Cref Pin 1 [1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(134.92 mm, 87.70 mm): Symbol Rtrip Pin 1 [1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(134.92 mm, 95.70 mm): Symbol Cdec0 Pin 1 [1, Passive, Line]
+[footprint_link_issues]: The current configuration does not include the footprint library 'TAF'
+    ; warning
+    @(140.00 mm, 29.00 mm): Symbol Rref1 [R]
+[footprint_link_issues]: The current configuration does not include the footprint library 'TAF'
+    ; warning
+    @(140.00 mm, 37.00 mm): Symbol Rref2 [R]
+[footprint_link_issues]: The current configuration does not include the footprint library 'TAF'
+    ; warning
+    @(140.00 mm, 45.00 mm): Symbol Rref3 [R]
+[footprint_link_issues]: The current configuration does not include the footprint library 'TAF'
+    ; warning
+    @(140.00 mm, 53.00 mm): Symbol Rref4 [R]
+[footprint_link_issues]: The current configuration does not include the footprint library 'TAF'
+    ; warning
+    @(140.00 mm, 61.00 mm): Symbol Cref [CP]
+[footprint_link_issues]: The current configuration does not include the footprint library 'TAF'
+    ; warning
+    @(140.00 mm, 74.35 mm): Symbol UM [IC_8_365689]
+[footprint_link_issues]: The current configuration does not include the footprint library 'TAF'
+    ; warning
+    @(140.00 mm, 87.70 mm): Symbol Rtrip [R]
+[footprint_link_issues]: The current configuration does not include the footprint library 'TAF'
+    ; warning
+    @(140.00 mm, 95.70 mm): Symbol Cdec0 [C]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(184.84 mm, 78.54 mm): Symbol UA1 Pin 1 [OUTA, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(184.84 mm, 97.24 mm): Symbol UC1 Pin 1 [OUTA, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(189.92 mm, 29.00 mm): Symbol Rd1a Pin 1 [1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(189.92 mm, 37.00 mm): Symbol Rd1b Pin 1 [1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(189.92 mm, 45.00 mm): Symbol Rf1a Pin 1 [1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(189.92 mm, 53.00 mm): Symbol Cf1a Pin 1 [1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(189.92 mm, 61.00 mm): Symbol Rf1b Pin 1 [1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(189.92 mm, 69.00 mm): Symbol Cf1b Pin 1 [1, Passive, Line]
+[footprint_link_issues]: The current configuration does not include the footprint library 'TAF'
+    ; warning
+    @(195.00 mm, 29.00 mm): Symbol Rd1a [R]
+[footprint_link_issues]: The current configuration does not include the footprint library 'TAF'
+    ; warning
+    @(195.00 mm, 37.00 mm): Symbol Rd1b [R]
+[footprint_link_issues]: The current configuration does not include the footprint library 'TAF'
+    ; warning
+    @(195.00 mm, 45.00 mm): Symbol Rf1a [R]
+[footprint_link_issues]: The current configuration does not include the footprint library 'TAF'
+    ; warning
+    @(195.00 mm, 53.00 mm): Symbol Cf1a [C]
+[footprint_link_issues]: The current configuration does not include the footprint library 'TAF'
+    ; warning
+    @(195.00 mm, 61.00 mm): Symbol Rf1b [R]
+[footprint_link_issues]: The current configuration does not include the footprint library 'TAF'
+    ; warning
+    @(195.00 mm, 69.00 mm): Symbol Cf1b [C]
+[footprint_link_issues]: The current configuration does not include the footprint library 'TAF'
+    ; warning
+    @(195.00 mm, 82.35 mm): Symbol UA1 [IC_8_365689]
+[footprint_link_issues]: The current configuration does not include the footprint library 'TAF'
+    ; warning
+    @(195.00 mm, 101.05 mm): Symbol UC1 [IC_8_365689]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(239.84 mm, 78.54 mm): Symbol UA2 Pin 1 [OUTA, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(239.84 mm, 97.24 mm): Symbol UC2 Pin 1 [OUTA, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(244.92 mm, 29.00 mm): Symbol Rd2a Pin 1 [1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(244.92 mm, 37.00 mm): Symbol Rd2b Pin 1 [1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(244.92 mm, 45.00 mm): Symbol Rf2a Pin 1 [1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(244.92 mm, 53.00 mm): Symbol Cf2a Pin 1 [1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(244.92 mm, 61.00 mm): Symbol Rf2b Pin 1 [1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(244.92 mm, 69.00 mm): Symbol Cf2b Pin 1 [1, Passive, Line]
+[footprint_link_issues]: The current configuration does not include the footprint library 'TAF'
+    ; warning
+    @(250.00 mm, 29.00 mm): Symbol Rd2a [R]
+[footprint_link_issues]: The current configuration does not include the footprint library 'TAF'
+    ; warning
+    @(250.00 mm, 37.00 mm): Symbol Rd2b [R]
+[footprint_link_issues]: The current configuration does not include the footprint library 'TAF'
+    ; warning
+    @(250.00 mm, 45.00 mm): Symbol Rf2a [R]
+[footprint_link_issues]: The current configuration does not include the footprint library 'TAF'
+    ; warning
+    @(250.00 mm, 53.00 mm): Symbol Cf2a [C]
+[footprint_link_issues]: The current configuration does not include the footprint library 'TAF'
+    ; warning
+    @(250.00 mm, 61.00 mm): Symbol Rf2b [R]
+[footprint_link_issues]: The current configuration does not include the footprint library 'TAF'
+    ; warning
+    @(250.00 mm, 69.00 mm): Symbol Cf2b [C]
+[footprint_link_issues]: The current configuration does not include the footprint library 'TAF'
+    ; warning
+    @(250.00 mm, 82.35 mm): Symbol UA2 [IC_8_365689]
+[footprint_link_issues]: The current configuration does not include the footprint library 'TAF'
+    ; warning
+    @(250.00 mm, 101.05 mm): Symbol UC2 [IC_8_365689]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(294.84 mm, 78.54 mm): Symbol UA3 Pin 1 [OUTA, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(294.84 mm, 97.24 mm): Symbol UC3 Pin 1 [OUTA, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(299.92 mm, 29.00 mm): Symbol Rd3a Pin 1 [1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(299.92 mm, 37.00 mm): Symbol Rd3b Pin 1 [1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(299.92 mm, 45.00 mm): Symbol Rf3a Pin 1 [1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(299.92 mm, 53.00 mm): Symbol Cf3a Pin 1 [1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(299.92 mm, 61.00 mm): Symbol Rf3b Pin 1 [1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(299.92 mm, 69.00 mm): Symbol Cf3b Pin 1 [1, Passive, Line]
+[footprint_link_issues]: The current configuration does not include the footprint library 'TAF'
+    ; warning
+    @(305.00 mm, 29.00 mm): Symbol Rd3a [R]
+[footprint_link_issues]: The current configuration does not include the footprint library 'TAF'
+    ; warning
+    @(305.00 mm, 37.00 mm): Symbol Rd3b [R]
+[footprint_link_issues]: The current configuration does not include the footprint library 'TAF'
+    ; warning
+    @(305.00 mm, 45.00 mm): Symbol Rf3a [R]
+[footprint_link_issues]: The current configuration does not include the footprint library 'TAF'
+    ; warning
+    @(305.00 mm, 53.00 mm): Symbol Cf3a [C]
+[footprint_link_issues]: The current configuration does not include the footprint library 'TAF'
+    ; warning
+    @(305.00 mm, 61.00 mm): Symbol Rf3b [R]
+[footprint_link_issues]: The current configuration does not include the footprint library 'TAF'
+    ; warning
+    @(305.00 mm, 69.00 mm): Symbol Cf3b [C]
+[footprint_link_issues]: The current configuration does not include the footprint library 'TAF'
+    ; warning
+    @(305.00 mm, 82.35 mm): Symbol UA3 [IC_8_365689]
+[footprint_link_issues]: The current configuration does not include the footprint library 'TAF'
+    ; warning
+    @(305.00 mm, 101.05 mm): Symbol UC3 [IC_8_365689]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(349.84 mm, 78.54 mm): Symbol UA4 Pin 1 [OUTA, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(349.84 mm, 97.24 mm): Symbol UC4 Pin 1 [OUTA, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(354.92 mm, 29.00 mm): Symbol Rd4a Pin 1 [1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(354.92 mm, 37.00 mm): Symbol Rd4b Pin 1 [1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(354.92 mm, 45.00 mm): Symbol Rf4a Pin 1 [1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(354.92 mm, 53.00 mm): Symbol Cf4a Pin 1 [1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(354.92 mm, 61.00 mm): Symbol Rf4b Pin 1 [1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(354.92 mm, 69.00 mm): Symbol Cf4b Pin 1 [1, Passive, Line]
+[footprint_link_issues]: The current configuration does not include the footprint library 'TAF'
+    ; warning
+    @(360.00 mm, 29.00 mm): Symbol Rd4a [R]
+[footprint_link_issues]: The current configuration does not include the footprint library 'TAF'
+    ; warning
+    @(360.00 mm, 37.00 mm): Symbol Rd4b [R]
+[footprint_link_issues]: The current configuration does not include the footprint library 'TAF'
+    ; warning
+    @(360.00 mm, 45.00 mm): Symbol Rf4a [R]
+[footprint_link_issues]: The current configuration does not include the footprint library 'TAF'
+    ; warning
+    @(360.00 mm, 53.00 mm): Symbol Cf4a [C]
+[footprint_link_issues]: The current configuration does not include the footprint library 'TAF'
+    ; warning
+    @(360.00 mm, 61.00 mm): Symbol Rf4b [R]
+[footprint_link_issues]: The current configuration does not include the footprint library 'TAF'
+    ; warning
+    @(360.00 mm, 69.00 mm): Symbol Cf4b [C]
+[footprint_link_issues]: The current configuration does not include the footprint library 'TAF'
+    ; warning
+    @(360.00 mm, 82.35 mm): Symbol UA4 [IC_8_365689]
+[footprint_link_issues]: The current configuration does not include the footprint library 'TAF'
+    ; warning
+    @(360.00 mm, 101.05 mm): Symbol UC4 [IC_8_365689]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(404.84 mm, 78.54 mm): Symbol UA5 Pin 1 [OUTA, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(404.84 mm, 97.24 mm): Symbol UC5 Pin 1 [OUTA, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(409.92 mm, 29.00 mm): Symbol Rd5a Pin 1 [1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(409.92 mm, 37.00 mm): Symbol Rd5b Pin 1 [1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(409.92 mm, 45.00 mm): Symbol Rf5a Pin 1 [1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(409.92 mm, 53.00 mm): Symbol Cf5a Pin 1 [1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(409.92 mm, 61.00 mm): Symbol Rf5b Pin 1 [1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(409.92 mm, 69.00 mm): Symbol Cf5b Pin 1 [1, Passive, Line]
+[footprint_link_issues]: The current configuration does not include the footprint library 'TAF'
+    ; warning
+    @(415.00 mm, 29.00 mm): Symbol Rd5a [R]
+[footprint_link_issues]: The current configuration does not include the footprint library 'TAF'
+    ; warning
+    @(415.00 mm, 37.00 mm): Symbol Rd5b [R]
+[footprint_link_issues]: The current configuration does not include the footprint library 'TAF'
+    ; warning
+    @(415.00 mm, 45.00 mm): Symbol Rf5a [R]
+[footprint_link_issues]: The current configuration does not include the footprint library 'TAF'
+    ; warning
+    @(415.00 mm, 53.00 mm): Symbol Cf5a [C]
+[footprint_link_issues]: The current configuration does not include the footprint library 'TAF'
+    ; warning
+    @(415.00 mm, 61.00 mm): Symbol Rf5b [R]
+[footprint_link_issues]: The current configuration does not include the footprint library 'TAF'
+    ; warning
+    @(415.00 mm, 69.00 mm): Symbol Cf5b [C]
+[footprint_link_issues]: The current configuration does not include the footprint library 'TAF'
+    ; warning
+    @(415.00 mm, 82.35 mm): Symbol UA5 [IC_8_365689]
+[footprint_link_issues]: The current configuration does not include the footprint library 'TAF'
+    ; warning
+    @(415.00 mm, 101.05 mm): Symbol UC5 [IC_8_365689]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(459.84 mm, 78.54 mm): Symbol UA6 Pin 1 [OUTA, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(459.84 mm, 97.24 mm): Symbol UC6 Pin 1 [OUTA, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(464.92 mm, 29.00 mm): Symbol Rd6a Pin 1 [1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(464.92 mm, 37.00 mm): Symbol Rd6b Pin 1 [1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(464.92 mm, 45.00 mm): Symbol Rf6a Pin 1 [1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(464.92 mm, 53.00 mm): Symbol Cf6a Pin 1 [1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(464.92 mm, 61.00 mm): Symbol Rf6b Pin 1 [1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(464.92 mm, 69.00 mm): Symbol Cf6b Pin 1 [1, Passive, Line]
+[footprint_link_issues]: The current configuration does not include the footprint library 'TAF'
+    ; warning
+    @(470.00 mm, 29.00 mm): Symbol Rd6a [R]
+[footprint_link_issues]: The current configuration does not include the footprint library 'TAF'
+    ; warning
+    @(470.00 mm, 37.00 mm): Symbol Rd6b [R]
+[footprint_link_issues]: The current configuration does not include the footprint library 'TAF'
+    ; warning
+    @(470.00 mm, 45.00 mm): Symbol Rf6a [R]
+[footprint_link_issues]: The current configuration does not include the footprint library 'TAF'
+    ; warning
+    @(470.00 mm, 53.00 mm): Symbol Cf6a [C]
+[footprint_link_issues]: The current configuration does not include the footprint library 'TAF'
+    ; warning
+    @(470.00 mm, 61.00 mm): Symbol Rf6b [R]
+[footprint_link_issues]: The current configuration does not include the footprint library 'TAF'
+    ; warning
+    @(470.00 mm, 69.00 mm): Symbol Cf6b [C]
+[footprint_link_issues]: The current configuration does not include the footprint library 'TAF'
+    ; warning
+    @(470.00 mm, 82.35 mm): Symbol UA6 [IC_8_365689]
+[footprint_link_issues]: The current configuration does not include the footprint library 'TAF'
+    ; warning
+    @(470.00 mm, 101.05 mm): Symbol UC6 [IC_8_365689]
+
+ ** ERC messages: 130  Errors 0  Warnings 130
+
+ ** Ignored checks:
+    - Global label only appears once in the schematic
+    - Four connection points are joined together
+    - SPICE model issue
+    - Assigned footprint doesn't match footprint filters

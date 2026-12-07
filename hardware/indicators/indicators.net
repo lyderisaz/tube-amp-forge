@@ -2,7 +2,7 @@
 <export version="E">
   <design>
     <source>/home/runner/work/tube-amp-forge/tube-amp-forge/hardware/indicators/indicators.kicad_sch</source>
-    <date>2026-12-07T16:20:06</date>
+    <date>2026-12-07T16:27:55</date>
     <tool>Eeschema 10.0.8-10.0.8~ubuntu24.04.1</tool>
     <sheet number="1" name="/" tstamps="/">
       <title_block>
@@ -208,7 +208,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="CONN_3_474431" description=""/>
+      <libsource lib="TAF" part="CONN_3_632169" description=""/>
       <property name="Sheetname" value="indicators"/>
       <property name="Sheetfile" value="indicators.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -231,7 +231,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="CONN_3_474431" description=""/>
+      <libsource lib="TAF" part="CONN_3_632169" description=""/>
       <property name="Sheetname" value="indicators"/>
       <property name="Sheetfile" value="indicators.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -254,7 +254,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="CONN_3_474431" description=""/>
+      <libsource lib="TAF" part="CONN_3_632169" description=""/>
       <property name="Sheetname" value="indicators"/>
       <property name="Sheetfile" value="indicators.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -673,7 +673,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="IC_8_818153" description=""/>
+      <libsource lib="TAF" part="IC_8_725235" description=""/>
       <property name="Sheetname" value="indicators"/>
       <property name="Sheetfile" value="indicators.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -701,7 +701,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="IC_8_818153" description=""/>
+      <libsource lib="TAF" part="IC_8_725235" description=""/>
       <property name="Sheetname" value="indicators"/>
       <property name="Sheetfile" value="indicators.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -729,7 +729,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="TUBE8_8_39910" description=""/>
+      <libsource lib="TAF" part="TUBE8_8_531025" description=""/>
       <property name="Sheetname" value="indicators"/>
       <property name="Sheetfile" value="indicators.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -757,7 +757,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="TUBE8_8_39910" description=""/>
+      <libsource lib="TAF" part="TUBE8_8_531025" description=""/>
       <property name="Sheetname" value="indicators"/>
       <property name="Sheetfile" value="indicators.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -785,7 +785,7 @@
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="TAF" part="TUBE8_8_39910" description=""/>
+      <libsource lib="TAF" part="TUBE8_8_531025" description=""/>
       <property name="Sheetname" value="indicators"/>
       <property name="Sheetfile" value="indicators.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -820,10 +820,10 @@
         <pin num="2" name="2" type="passive"/>
       </pins>
     </libpart>
-    <libpart lib="TAF" part="CONN_3_474431">
+    <libpart lib="TAF" part="CONN_3_632169">
       <fields>
         <field name="Reference">J</field>
-        <field name="Value">CONN_3_474431</field>
+        <field name="Value">CONN_3_632169</field>
         <field name="Footprint">TAF:TERM_3_P5.08</field>
         <field name="Datasheet"/>
         <field name="Description"/>
@@ -847,10 +847,10 @@
         <pin num="2" name="2" type="passive"/>
       </pins>
     </libpart>
-    <libpart lib="TAF" part="IC_8_818153">
+    <libpart lib="TAF" part="IC_8_725235">
       <fields>
         <field name="Reference">U</field>
-        <field name="Value">IC_8_818153</field>
+        <field name="Value">IC_8_725235</field>
         <field name="Footprint">TAF:DIP8</field>
         <field name="Datasheet"/>
         <field name="Description"/>
@@ -879,10 +879,10 @@
         <pin num="2" name="2" type="passive"/>
       </pins>
     </libpart>
-    <libpart lib="TAF" part="TUBE8_8_39910">
+    <libpart lib="TAF" part="TUBE8_8_531025">
       <fields>
         <field name="Reference">V</field>
-        <field name="Value">TUBE8_8_39910</field>
+        <field name="Value">TUBE8_8_531025</field>
         <field name="Footprint">TAF:OCTAL8</field>
         <field name="Datasheet"/>
         <field name="Description"/>

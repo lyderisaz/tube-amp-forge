@@ -1,12 +1,12 @@
 (kicad_symbol_lib (version 20250114) (generator "tube_amp_forge") (generator_version "1.0")
-  (symbol "CONN_9_219696" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
+  (symbol "CONN_9_886147" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
     (property "Reference" "J" (at 0 10.12 0) (effects (font (size 1.27 1.27))))
-    (property "Value" "CONN_9_219696" (at 0 -10.12 0) (effects (font (size 1.27 1.27))))
+    (property "Value" "CONN_9_886147" (at 0 -10.12 0) (effects (font (size 1.27 1.27))))
     (property "Footprint" "TAF:HDR_1x9" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (symbol "CONN_9_219696_0_1"
+    (symbol "CONN_9_886147_0_1"
       (rectangle (start -7.62 7.619999999999999) (end 7.62 -7.619999999999999) (stroke (width 0) (type default)) (fill (type background))))
-    (symbol "CONN_9_219696_1_1"
+    (symbol "CONN_9_886147_1_1"
       (pin passive line (at -10.16 5.080 0) (length 2.540) (name "1" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
       (pin passive line (at -10.16 2.540 0) (length 2.540) (name "2" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
       (pin passive line (at -10.16 0.000 0) (length 2.540) (name "3" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))
@@ -18,27 +18,27 @@
       (pin passive line (at 10.16 -3.810 180) (length 2.540) (name "9" (effects (font (size 1.27 1.27)))) (number "9" (effects (font (size 1.27 1.27)))))
     )
   )
-  (symbol "CONN_3_876397" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
+  (symbol "CONN_3_438193" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
     (property "Reference" "J" (at 0 6.31 0) (effects (font (size 1.27 1.27))))
-    (property "Value" "CONN_3_876397" (at 0 -6.31 0) (effects (font (size 1.27 1.27))))
+    (property "Value" "CONN_3_438193" (at 0 -6.31 0) (effects (font (size 1.27 1.27))))
     (property "Footprint" "TAF:TERM_3_P5.08" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (symbol "CONN_3_876397_0_1"
+    (symbol "CONN_3_438193_0_1"
       (rectangle (start -7.62 3.81) (end 7.62 -3.81) (stroke (width 0) (type default)) (fill (type background))))
-    (symbol "CONN_3_876397_1_1"
+    (symbol "CONN_3_438193_1_1"
       (pin passive line (at -10.16 1.270 0) (length 2.540) (name "1" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
       (pin passive line (at -10.16 -1.270 0) (length 2.540) (name "2" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
       (pin passive line (at 10.16 0.000 180) (length 2.540) (name "3" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))
     )
   )
-  (symbol "IC_18_848138" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
+  (symbol "IC_18_374146" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
     (property "Reference" "U" (at 0 15.20 0) (effects (font (size 1.27 1.27))))
-    (property "Value" "IC_18_848138" (at 0 -15.20 0) (effects (font (size 1.27 1.27))))
+    (property "Value" "IC_18_374146" (at 0 -15.20 0) (effects (font (size 1.27 1.27))))
     (property "Footprint" "TAF:DIP18" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (symbol "IC_18_848138_0_1"
+    (symbol "IC_18_374146_0_1"
       (rectangle (start -7.62 12.7) (end 7.62 -12.7) (stroke (width 0) (type default)) (fill (type background))))
-    (symbol "IC_18_848138_1_1"
+    (symbol "IC_18_374146_1_1"
       (pin passive line (at -10.16 10.160 0) (length 2.540) (name "IN1" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
       (pin passive line (at -10.16 7.620 0) (length 2.540) (name "IN2" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
       (pin passive line (at -10.16 5.080 0) (length 2.540) (name "IN3" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))
@@ -59,14 +59,14 @@
       (pin passive line (at 10.16 -10.160 180) (length 2.540) (name "O1" (effects (font (size 1.27 1.27)))) (number "18" (effects (font (size 1.27 1.27)))))
     )
   )
-  (symbol "RELAY_8_20414" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
+  (symbol "RELAY_8_272398" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
     (property "Reference" "K" (at 0 8.85 0) (effects (font (size 1.27 1.27))))
-    (property "Value" "RELAY_8_20414" (at 0 -8.85 0) (effects (font (size 1.27 1.27))))
+    (property "Value" "RELAY_8_272398" (at 0 -8.85 0) (effects (font (size 1.27 1.27))))
     (property "Footprint" "TAF:RELAY_DPDT_PLACEHOLDER" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (symbol "RELAY_8_20414_0_1"
+    (symbol "RELAY_8_272398_0_1"
       (rectangle (start -7.62 6.35) (end 7.62 -6.35) (stroke (width 0) (type default)) (fill (type background))))
-    (symbol "RELAY_8_20414_1_1"
+    (symbol "RELAY_8_272398_1_1"
       (pin passive line (at -10.16 3.810 0) (length 2.540) (name "COIL+" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
       (pin passive line (at -10.16 1.270 0) (length 2.540) (name "COIL-" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
       (pin passive line (at -10.16 -1.270 0) (length 2.540) (name "COM1" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))

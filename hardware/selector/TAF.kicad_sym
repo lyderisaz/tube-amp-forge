@@ -1,12 +1,12 @@
 (kicad_symbol_lib (version 20250114) (generator "tube_amp_forge") (generator_version "1.0")
-  (symbol "CONN_3_836003" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
+  (symbol "CONN_3_569659" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
     (property "Reference" "J" (at 0 6.31 0) (effects (font (size 1.27 1.27))))
-    (property "Value" "CONN_3_836003" (at 0 -6.31 0) (effects (font (size 1.27 1.27))))
+    (property "Value" "CONN_3_569659" (at 0 -6.31 0) (effects (font (size 1.27 1.27))))
     (property "Footprint" "TAF:TERM_3_P5.08" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (symbol "CONN_3_836003_0_1"
+    (symbol "CONN_3_569659_0_1"
       (rectangle (start -7.62 3.81) (end 7.62 -3.81) (stroke (width 0) (type default)) (fill (type background))))
-    (symbol "CONN_3_836003_1_1"
+    (symbol "CONN_3_569659_1_1"
       (pin passive line (at -10.16 1.270 0) (length 2.540) (name "1" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
       (pin passive line (at -10.16 -1.270 0) (length 2.540) (name "2" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
       (pin passive line (at 10.16 0.000 180) (length 2.540) (name "3" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))
@@ -36,14 +36,14 @@
       (pin passive line (at 5.08 0.000 180) (length 2.540) (name "2" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
     )
   )
-  (symbol "CONN_7_588691" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
+  (symbol "CONN_7_970288" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
     (property "Reference" "J" (at 0 8.85 0) (effects (font (size 1.27 1.27))))
-    (property "Value" "CONN_7_588691" (at 0 -8.85 0) (effects (font (size 1.27 1.27))))
+    (property "Value" "CONN_7_970288" (at 0 -8.85 0) (effects (font (size 1.27 1.27))))
     (property "Footprint" "TAF:TERM_7_P5.08" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (symbol "CONN_7_588691_0_1"
+    (symbol "CONN_7_970288_0_1"
       (rectangle (start -7.62 6.35) (end 7.62 -6.35) (stroke (width 0) (type default)) (fill (type background))))
-    (symbol "CONN_7_588691_1_1"
+    (symbol "CONN_7_970288_1_1"
       (pin passive line (at -10.16 3.810 0) (length 2.540) (name "1" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
       (pin passive line (at -10.16 1.270 0) (length 2.540) (name "2" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
       (pin passive line (at -10.16 -1.270 0) (length 2.540) (name "3" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))
@@ -53,14 +53,14 @@
       (pin passive line (at 10.16 -2.540 180) (length 2.540) (name "7" (effects (font (size 1.27 1.27)))) (number "7" (effects (font (size 1.27 1.27)))))
     )
   )
-  (symbol "RELAY_8_624094" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
+  (symbol "RELAY_8_224996" (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
     (property "Reference" "K" (at 0 8.85 0) (effects (font (size 1.27 1.27))))
-    (property "Value" "RELAY_8_624094" (at 0 -8.85 0) (effects (font (size 1.27 1.27))))
+    (property "Value" "RELAY_8_224996" (at 0 -8.85 0) (effects (font (size 1.27 1.27))))
     (property "Footprint" "TAF:RELAY_DPDT_PLACEHOLDER" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (symbol "RELAY_8_624094_0_1"
+    (symbol "RELAY_8_224996_0_1"
       (rectangle (start -7.62 6.35) (end 7.62 -6.35) (stroke (width 0) (type default)) (fill (type background))))
-    (symbol "RELAY_8_624094_1_1"
+    (symbol "RELAY_8_224996_1_1"
       (pin passive line (at -10.16 3.810 0) (length 2.540) (name "COIL+" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
       (pin passive line (at -10.16 1.270 0) (length 2.540) (name "COIL-" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
       (pin passive line (at -10.16 -1.270 0) (length 2.540) (name "COM1" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))
